@@ -12,14 +12,14 @@
             "risposta_corretta": "Charles Frederick Worth"
         },
         {
-            "domanda": "Quale stilista italiano è famoso per i suoi abiti da sposa?",
+            "domanda": "Quale stilista italiano è soprannominato 'Re Giorgio'?",
             "risposte": [
-                "Roberto Cavalli",
-                "Valentino",
-                "Gucci",
-                "Versace"
+                "Giorgio Armani",
+                "Gianni Versace",
+                "Valentino Garavani",
+                "Gianfranco Ferré"
             ],
-            "risposta_corretta": "Valentino"
+            "risposta_corretta": "Giorgio Armani"
         },
         {
             "domanda": "Qual è il simbolo iconico della marca Chanel?",
@@ -82,14 +82,14 @@
             "risposta_corretta": "Coco Chanel"
         },
         {
-            "domanda": "In quale città si tiene la Fashion Week più antica?",
+            "domanda": "In quale città si tenne nel 1943 la 'Press Week', considerata la prima settimana della moda?",
             "risposte": [
+                "New York",
                 "Parigi",
                 "Milano",
-                "New York",
                 "Londra"
             ],
-            "risposta_corretta": "Parigi"
+            "risposta_corretta": "New York"
         },
         {
             "domanda": "Qual è il nome del fondatore di Gucci?",
@@ -102,14 +102,14 @@
             "risposta_corretta": "Guccio Gucci"
         },
         {
-            "domanda": "Chi ha creato la gonna a palloncino?",
+            "domanda": "Quale stilista ha disegnato il celebre corsetto a cono indossato da Madonna nel Blond Ambition Tour del 1990?",
             "risposte": [
-                "Vivienne Westwood",
-                "Pierre Cardin",
-                "Cristóbal Balenciaga",
-                "Christian Lacroix"
+                "Jean Paul Gaultier",
+                "Thierry Mugler",
+                "Gianni Versace",
+                "Vivienne Westwood"
             ],
-            "risposta_corretta": "Pierre Cardin"
+            "risposta_corretta": "Jean Paul Gaultier"
         },
         {
             "domanda": "Quale marchio è noto per i suoi occhiali da sole con logo a medusa?",
@@ -122,14 +122,14 @@
             "risposta_corretta": "Versace"
         },
         {
-            "domanda": "Quale stilista ha lanciato la collezione 'Savage X Fenty'?",
+            "domanda": "Quale casa di moda italiana ha come simbolo un triangolo rovesciato?",
             "risposte": [
-                "Rihanna",
-                "Beyoncé",
-                "Kanye West",
-                "Ariana Grande"
+                "Prada",
+                "Gucci",
+                "Fendi",
+                "Moschino"
             ],
-            "risposta_corretta": "Rihanna"
+            "risposta_corretta": "Prada"
         },
         {
             "domanda": "Quale città è famosa per la produzione di seta in Italia?",
@@ -142,14 +142,14 @@
             "risposta_corretta": "Como"
         },
         {
-            "domanda": "Quale tessuto è ottenuto dalla pianta del cotone?",
+            "domanda": "Da quale animale si ottiene il cashmere?",
             "risposte": [
-                "Lino",
-                "Seta",
-                "Cotone",
-                "Cachemire"
+                "Capra",
+                "Pecora",
+                "Alpaca",
+                "Coniglio"
             ],
-            "risposta_corretta": "Cotone"
+            "risposta_corretta": "Capra"
         },
         {
             "domanda": "Quale stilista è noto per le sue scarpe con la suola rossa?",
@@ -165,51 +165,51 @@
             "domanda": "Quale stilista ha creato il profumo 'Opium'?",
             "risposte": [
                 "Yves Saint Laurent",
-                "Jean-Paul Gaultier",
+                "Jean Paul Gaultier",
                 "Giorgio Armani",
                 "Calvin Klein"
             ],
             "risposta_corretta": "Yves Saint Laurent"
         },
         {
-            "domanda": "Chi è il direttore creativo di Louis Vuitton a partire dal 2021?",
+            "domanda": "Chi è stato il primo direttore creativo di Louis Vuitton, dal 1997?",
             "risposte": [
+                "Marc Jacobs",
                 "Nicolas Ghesquière",
                 "Virgil Abloh",
-                "Marc Jacobs",
                 "Kim Jones"
             ],
-            "risposta_corretta": "Virgil Abloh"
+            "risposta_corretta": "Marc Jacobs"
         },
         {
-            "domanda": "Quale marca è famosa per le sue giacche trapuntate?",
+            "domanda": "Quale marchio di piumini prende il nome dal paese francese di Monestier-de-Clermont?",
             "risposte": [
-                "Burberry",
                 "Moncler",
                 "Canada Goose",
-                "North Face"
+                "The North Face",
+                "Colmar"
             ],
             "risposta_corretta": "Moncler"
         },
         {
-            "domanda": "Quale stilista ha lanciato la propria linea di lingerie nel 2018?",
+            "domanda": "Quale cantante ha fondato nel 2018 il marchio di lingerie Savage X Fenty?",
             "risposte": [
-                "Kylie Jenner",
                 "Rihanna",
-                "Gigi Hadid",
-                "Bella Hadid"
+                "Beyoncé",
+                "Lady Gaga",
+                "Ariana Grande"
             ],
             "risposta_corretta": "Rihanna"
         },
         {
-            "domanda": "Quale designer è famoso per le sue fantasie floreali?",
+            "domanda": "Quale stilista ha lanciato il celebre 'wrap dress' nel 1974?",
             "risposte": [
-                "Alexander McQueen",
-                "Oscar de la Renta",
-                "Gianni Versace",
-                "Dolce & Gabbana"
+                "Diane von Fürstenberg",
+                "Mary Quant",
+                "Donna Karan",
+                "Halston"
             ],
-            "risposta_corretta": "Oscar de la Renta"
+            "risposta_corretta": "Diane von Fürstenberg"
         },
         {
             "domanda": "Qual è il nome del fratello di Donatella Versace, fondatore della casa di moda Versace?",
@@ -232,24 +232,24 @@
             "risposta_corretta": "Fendi"
         },
         {
-            "domanda": "Quale stilista ha lavorato per Givenchy prima di fondare la propria linea?",
+            "domanda": "Quale stilista britannico è stato direttore creativo di Givenchy dal 1996 al 2001?",
             "risposte": [
-                "Jean-Paul Gaultier",
                 "Alexander McQueen",
                 "John Galliano",
-                "Riccardo Tisci"
+                "Riccardo Tisci",
+                "Jean Paul Gaultier"
             ],
             "risposta_corretta": "Alexander McQueen"
         },
         {
-            "domanda": "Quale marchio è noto per il logo a doppia F?",
+            "domanda": "Quale stilista è stato direttore creativo di Chanel dal 1983 fino alla morte, nel 2019?",
             "risposte": [
-                "Fendi",
-                "Ferragamo",
-                "Furla",
-                "Fila"
+                "Karl Lagerfeld",
+                "Tom Ford",
+                "Marc Jacobs",
+                "John Galliano"
             ],
-            "risposta_corretta": "Fendi"
+            "risposta_corretta": "Karl Lagerfeld"
         },
         {
             "domanda": "Quale designer ha creato il famoso vestito nero di Audrey Hepburn in 'Colazione da Tiffany'?",
@@ -262,7 +262,7 @@
             "risposta_corretta": "Hubert de Givenchy"
         },
         {
-            "domanda": "Quale stilista ha inventato la minigonna negli anni '60?",
+            "domanda": "Quale stilista britannica è associata alla diffusione della minigonna negli anni '60?",
             "risposte": [
                 "Mary Quant",
                 "Vivienne Westwood",
@@ -292,10 +292,10 @@
             "risposta_corretta": "Pierre Cardin"
         },
         {
-            "domanda": "Quale stilista ha creato la famosa scarpa con cinturino 'Rockstud'?",
+            "domanda": "Quale stilista ha creato le scarpe con borchie 'Rockstud'?",
             "risposte": [
-                "Manolo Blahnik",
                 "Valentino",
+                "Manolo Blahnik",
                 "Jimmy Choo",
                 "Christian Louboutin"
             ],

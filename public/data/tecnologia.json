@@ -2,14 +2,14 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Qual è il sistema operativo per smartphone più diffuso al mondo?",
+            "domanda": "Chi ha fondato Apple nel 1976 insieme a Steve Wozniak?",
             "risposte": [
-                "Android",
-                "iOS",
-                "Windows Phone",
-                "Symbian"
+                "Steve Jobs",
+                "Bill Gates",
+                "Paul Allen",
+                "Larry Ellison"
             ],
-            "risposta_corretta": "Android"
+            "risposta_corretta": "Steve Jobs"
         },
         {
             "domanda": "Quale componente di un computer memorizza i dati in modo permanente?",
@@ -22,32 +22,32 @@
             "risposta_corretta": "Hard disk"
         },
         {
-            "domanda": "A cosa si riferisce il termine `cloud computing`?",
+            "domanda": "A cosa si riferisce il termine 'cloud computing'?",
             "risposte": [
+                "L'uso di risorse informatiche via internet",
                 "Un tipo di software per computer",
-                "Un servizio di archiviazione dati online",
                 "Un linguaggio di programmazione",
                 "Un sistema operativo per dispositivi mobili"
             ],
-            "risposta_corretta": "Un servizio di archiviazione dati online"
+            "risposta_corretta": "L'uso di risorse informatiche via internet"
         },
         {
-            "domanda": "Quale invenzione ha rivoluzionato la comunicazione all'inizio del XX secolo?",
+            "domanda": "In che anno è stato presentato il primo iPhone?",
             "risposte": [
-                "La televisione",
-                "Il telefono",
-                "Il computer",
-                "La radio"
+                "2007",
+                "2005",
+                "2009",
+                "2010"
             ],
-            "risposta_corretta": "Il telefono"
+            "risposta_corretta": "2007"
         },
         {
-            "domanda": "Qual è il nome del creatore del sistema operativo Windows?",
+            "domanda": "Chi ha fondato Microsoft insieme a Paul Allen?",
             "risposte": [
+                "Bill Gates",
                 "Steve Jobs",
                 "Linus Torvalds",
-                "Bill Gates",
-                "Tim Berners-Lee"
+                "Steve Wozniak"
             ],
             "risposta_corretta": "Bill Gates"
         },
@@ -62,24 +62,24 @@
             "risposta_corretta": "Wi-Fi"
         },
         {
-            "domanda": "Qual è il linguaggio di programmazione più utilizzato per lo sviluppo web?",
+            "domanda": "Quale linguaggio di programmazione è stato creato da Guido van Rossum?",
             "risposte": [
-                "Java",
                 "Python",
-                "C++",
-                "JavaScript"
+                "Java",
+                "C",
+                "Ruby"
             ],
-            "risposta_corretta": "JavaScript"
+            "risposta_corretta": "Python"
         },
         {
-            "domanda": "Quale dispositivo è stato il primo ad essere lanciato sul mercato come smartphone?",
+            "domanda": "Quale dispositivo, lanciato nel 1994, è considerato il primo smartphone della storia?",
             "risposte": [
+                "IBM Simon",
                 "iPhone",
                 "BlackBerry",
-                "HTC Dream",
-                "Palm Pilot"
+                "HTC Dream"
             ],
-            "risposta_corretta": "HTC Dream"
+            "risposta_corretta": "IBM Simon"
         },
         {
             "domanda": "A cosa si riferisce l'acronimo AI?",
@@ -92,14 +92,14 @@
             "risposta_corretta": "Intelligenza Artificiale"
         },
         {
-            "domanda": "Qual è il social network più utilizzato al mondo?",
+            "domanda": "Cosa significa l'acronimo CPU?",
             "risposte": [
-                "Facebook",
-                "Instagram",
-                "Twitter",
-                "TikTok"
+                "Central Processing Unit",
+                "Computer Personal Unit",
+                "Central Program Utility",
+                "Core Processing Unit"
             ],
-            "risposta_corretta": "Facebook"
+            "risposta_corretta": "Central Processing Unit"
         },
         {
             "domanda": "Quale tecnologia permette la visione di immagini tridimensionali senza l'ausilio di occhiali speciali?",
@@ -112,7 +112,7 @@
             "risposta_corretta": "Olografia"
         },
         {
-            "domanda": "Qual è il nome del primo computer in grado di giocare a scacchi ad alto livello?",
+            "domanda": "Come si chiamava il computer IBM che nel 1997 sconfisse il campione del mondo di scacchi Garry Kasparov?",
             "risposte": [
                 "Deep Blue",
                 "Watson",
@@ -122,7 +122,7 @@
             "risposta_corretta": "Deep Blue"
         },
         {
-            "domanda": "A cosa si riferisce il termine `blockchain`?",
+            "domanda": "A cosa si riferisce il termine 'blockchain'?",
             "risposte": [
                 "Un tipo di rete informatica",
                 "Un registro digitale distribuito",
@@ -132,74 +132,74 @@
             "risposta_corretta": "Un registro digitale distribuito"
         },
         {
-            "domanda": "Qual è il nome del sistema operativo per computer più utilizzato al mondo?",
+            "domanda": "Chi ha creato il kernel Linux?",
             "risposte": [
-                "Windows",
-                "macOS",
-                "Linux",
-                "Chrome OS"
+                "Linus Torvalds",
+                "Richard Stallman",
+                "Dennis Ritchie",
+                "Ken Thompson"
             ],
-            "risposta_corretta": "Windows"
+            "risposta_corretta": "Linus Torvalds"
         },
         {
-            "domanda": "Quale tecnologia consente la trasmissione di dati ad alta velocità su brevi distanze?",
+            "domanda": "Quale tecnologia permette di pagare in modalità contactless avvicinando lo smartphone al POS?",
             "risposte": [
+                "NFC",
                 "Bluetooth",
                 "Wi-Fi",
-                "NFC",
                 "Infrarossi"
             ],
             "risposta_corretta": "NFC"
         },
         {
-            "domanda": "Qual è il nome del creatore del motore di ricerca web Google?",
+            "domanda": "Quale azienda ha lanciato nel 1971 il primo microprocessore commerciale, il 4004?",
             "risposte": [
-                "Larry Page e Sergey Brin",
-                "Tim Berners-Lee",
-                "Linus Torvalds",
-                "Mark Zuckerberg"
+                "Intel",
+                "IBM",
+                "Motorola",
+                "Texas Instruments"
             ],
-            "risposta_corretta": "Larry Page e Sergey Brin"
+            "risposta_corretta": "Intel"
         },
         {
-            "domanda": "A cosa si riferisce l'acronimo IoT?",
+            "domanda": "Cosa significa l'acronimo IoT?",
             "risposte": [
                 "Internet of Things",
-                "Intelligenza Artificiale",
-                "Realtà Virtuale",
-                "Cloud Computing"
+                "Internet of Technology",
+                "Integration of Tools",
+                "Internet of Telecommunications"
             ],
             "risposta_corretta": "Internet of Things"
         },
         {
-            "domanda": "Quale supercomputer è stato il primo a raggiungere un exaflop di prestazioni?",
+            "domanda": "Quale supercomputer è stato il primo a superare ufficialmente la soglia di un exaflop?",
             "risposte": [
+                "Frontier",
                 "Summit",
                 "Fugaku",
-                "Frontier",
-                "Lucrezia"
+                "Sierra"
             ],
-            "risposta_corretta": "Summit"
+            "risposta_corretta": "Frontier"
         },
         {
-            "domanda": "Qual è il nome del satellite artificiale che ha permesso la prima mappatura globale della Terra?",
+            "domanda": "Come si chiamava il primo computer elettronico general purpose, completato negli Stati Uniti nel 1945?",
             "risposte": [
-                "Sputnik",
-                "Explorer 1",
-                "Landsat 1",
-                "GPS 1"
+                "ENIAC",
+                "UNIVAC",
+                "Colossus",
+                "Z3"
             ],
-            "risposta_corretta": "Landsat 1"
+            "risposta_corretta": "ENIAC"
         },
         {
-            "domanda": "Qual è il sistema operativo per computer open-source più diffuso?",
+            "domanda": "Quanti bit compongono un byte?",
             "risposte": [
-                "Ubuntu",
-                "Debian",
-                "Fedora",
-                "Mint"
+                "8",
+                "4",
+                "16",
+                "32"
             ],
-            "risposta_corretta": "Ubuntu"
+            "risposta_corretta": "8"
         },
         {
             "domanda": "Quale tecnologia consente di controllare dispositivi elettronici con la mente?",
@@ -212,24 +212,24 @@
             "risposta_corretta": "Interfaccia neurale diretta"
         },
         {
-            "domanda": "Qual è il nome del primo robot ad aver superato il test di Turing?",
+            "domanda": "Chi ha proposto nel 1950 un test per valutare se una macchina sa imitare l'intelligenza umana?",
             "risposte": [
-                "Eugene Goostman",
-                "LaMDA",
-                "Sophia",
-                "Asimo"
+                "Alan Turing",
+                "John von Neumann",
+                "Charles Babbage",
+                "Claude Shannon"
             ],
-            "risposta_corretta": "Eugene Goostman"
+            "risposta_corretta": "Alan Turing"
         },
         {
-            "domanda": "A cosa si riferisce il termine `bioprinting`?",
+            "domanda": "A cosa si riferisce il termine 'bioprinting'?",
             "risposte": [
-                "La stampa di organi umani utilizzando cellule staminali",
-                "La creazione di modelli tridimensionali di tessuti biologici",
-                "L'utilizzo di biomateriali per la stampa 3D",
-                "La stampa di farmaci personalizzati"
+                "Stampa 3D di tessuti con cellule viventi",
+                "Stampa su carta riciclata",
+                "Stampa di etichette biodegradabili",
+                "Stampa di immagini al microscopio"
             ],
-            "risposta_corretta": "La stampa di organi umani utilizzando cellule staminali"
+            "risposta_corretta": "Stampa 3D di tessuti con cellule viventi"
         },
         {
             "domanda": "Qual è il nome del sistema operativo per smartphone sviluppato da Google?",
@@ -252,14 +252,14 @@
             "risposta_corretta": "Traduzione automatica"
         },
         {
-            "domanda": "Qual è il nome del social network basato su immagini e video?",
+            "domanda": "Quale azienda produce la console per videogiochi PlayStation?",
             "risposte": [
-                "Instagram",
-                "TikTok",
-                "Snapchat",
-                "Pinterest"
+                "Sony",
+                "Nintendo",
+                "Sega",
+                "Microsoft"
             ],
-            "risposta_corretta": "Instagram"
+            "risposta_corretta": "Sony"
         },
         {
             "domanda": "A cosa si riferisce l'acronimo VR?",
@@ -282,24 +282,24 @@
             "risposta_corretta": "macOS"
         },
         {
-            "domanda": "Quale tecnologia consente la connessione a internet tramite onde radio?",
+            "domanda": "Cosa significa l'acronimo RAM?",
             "risposte": [
-                "Wi-Fi",
-                "Bluetooth",
-                "GPS",
-                "LTE"
+                "Random Access Memory",
+                "Read Access Memory",
+                "Rapid Access Memory",
+                "Remote Access Memory"
             ],
-            "risposta_corretta": "LTE"
+            "risposta_corretta": "Random Access Memory"
         },
         {
-            "domanda": "Qual è il nome del browser web più utilizzato al mondo?",
+            "domanda": "Cosa significa la sigla USB?",
             "risposte": [
-                "Google Chrome",
-                "Safari",
-                "Microsoft Edge",
-                "Mozilla Firefox"
+                "Universal Serial Bus",
+                "Universal System Bus",
+                "Unified Serial Bus",
+                "Universal Signal Board"
             ],
-            "risposta_corretta": "Google Chrome"
+            "risposta_corretta": "Universal Serial Bus"
         }
     ]
 }

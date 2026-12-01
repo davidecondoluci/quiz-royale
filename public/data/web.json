@@ -22,14 +22,14 @@
             "risposta_corretta": "HTML"
         },
         {
-            "domanda": "Qual è il motore di ricerca più utilizzato al mondo?",
+            "domanda": "Quale azienda ha sviluppato il motore di ricerca Bing?",
             "risposte": [
-                "Bing",
+                "Microsoft",
+                "Google",
                 "Yahoo",
-                "DuckDuckGo",
-                "Google"
+                "Apple"
             ],
-            "risposta_corretta": "Google"
+            "risposta_corretta": "Microsoft"
         },
         {
             "domanda": "Cosa significa l'acronimo URL?",
@@ -42,31 +42,31 @@
             "risposta_corretta": "Uniform Resource Locator"
         },
         {
-            "domanda": "Qual è il servizio web che consente l'invio e la ricezione di e-mail?",
+            "domanda": "Quale protocollo viene utilizzato per inviare le e-mail?",
             "risposte": [
-                "FTP",
                 "SMTP",
-                "POP3",
-                "HTTP"
+                "FTP",
+                "HTTP",
+                "SSH"
             ],
             "risposta_corretta": "SMTP"
         },
         {
-            "domanda": "Quale protocollo di trasferimento viene utilizzato per scaricare file dal web?",
+            "domanda": "Cosa significa l'acronimo FTP?",
             "risposte": [
-                "HTTP",
-                "FTP",
-                "SMTP",
-                "POP3"
+                "File Transfer Protocol",
+                "Fast Transfer Protocol",
+                "File Transmission Process",
+                "Free Transfer Protocol"
             ],
-            "risposta_corretta": "FTP"
+            "risposta_corretta": "File Transfer Protocol"
         },
         {
-            "domanda": "Qual è il linguaggio di programmazione utilizzato per creare siti web interattivi?",
+            "domanda": "Quale linguaggio di programmazione viene eseguito dal browser per rendere interattive le pagine web?",
             "risposte": [
+                "JavaScript",
                 "HTML",
                 "CSS",
-                "JavaScript",
                 "PHP"
             ],
             "risposta_corretta": "JavaScript"
@@ -82,7 +82,7 @@
             "risposta_corretta": "World Wide Web"
         },
         {
-            "domanda": "Qual è il nome del sistema di indirizzi web che utilizza numeri IP?",
+            "domanda": "Quale sistema traduce i nomi di dominio (es. www.esempio.it) in indirizzi IP?",
             "risposte": [
                 "DNS",
                 "HTTP",
@@ -92,44 +92,44 @@
             "risposta_corretta": "DNS"
         },
         {
-            "domanda": "Qual è il servizio web che consente la condivisione di contenuti multimediali?",
+            "domanda": "Quale piattaforma di condivisione video, fondata nel 2005, è stata acquistata da Google nel 2006?",
             "risposte": [
                 "YouTube",
-                "Facebook",
-                "Twitter",
-                "Instagram"
+                "Vimeo",
+                "Dailymotion",
+                "Twitch"
             ],
             "risposta_corretta": "YouTube"
         },
         {
-            "domanda": "Quale di questi non è un linguaggio di programmazione web comune?",
+            "domanda": "Quale linguaggio si usa per definire lo stile grafico (colori, font, layout) di una pagina web?",
             "risposte": [
-                "Java",
-                "Python",
-                "C#",
-                "HTML"
+                "CSS",
+                "HTML",
+                "SQL",
+                "PHP"
             ],
-            "risposta_corretta": "HTML"
+            "risposta_corretta": "CSS"
         },
         {
-            "domanda": "Come si chiama un sito web che fornisce informazioni e risorse su un argomento specifico?",
+            "domanda": "Come si chiama un sito aggiornato regolarmente con articoli (post) mostrati dal più recente al più vecchio?",
             "risposte": [
                 "Blog",
                 "Forum",
                 "Wiki",
-                "Social Network"
+                "Portale"
             ],
             "risposta_corretta": "Blog"
         },
         {
-            "domanda": "Qual è il servizio web che consente di inviare messaggi istantanei ad altri utenti?",
+            "domanda": "Quale azienda ha acquisito WhatsApp nel 2014?",
             "risposte": [
-                "Email",
-                "SMS",
-                "WhatsApp",
-                "Skype"
+                "Facebook",
+                "Google",
+                "Microsoft",
+                "Apple"
             ],
-            "risposta_corretta": "WhatsApp"
+            "risposta_corretta": "Facebook"
         },
         {
             "domanda": "Cosa significa l'acronimo HTTPS?",
@@ -152,22 +152,22 @@
             "risposta_corretta": "Browser"
         },
         {
-            "domanda": "Come si chiama un collegamento ipertestuale che indirizza a un'altra pagina web?",
+            "domanda": "Quale tag HTML si usa per creare un collegamento ipertestuale?",
             "risposte": [
-                "Parola chiave",
-                "Hashtag",
-                "Permalink",
-                "Ancora"
+                "<a>",
+                "<link>",
+                "<href>",
+                "<p>"
             ],
-            "risposta_corretta": "Ancora"
+            "risposta_corretta": "<a>"
         },
         {
-            "domanda": "Qual è il servizio web che consente di condividere foto e video?",
+            "domanda": "Quale social network è nato nel 2010 come app per condividere foto in formato quadrato?",
             "risposte": [
-                "YouTube",
-                "Facebook",
-                "Twitter",
-                "Instagram"
+                "Instagram",
+                "Pinterest",
+                "Snapchat",
+                "Flickr"
             ],
             "risposta_corretta": "Instagram"
         },
@@ -194,12 +194,12 @@
         {
             "domanda": "Come si chiama un software che blocca le pubblicità sui siti web?",
             "risposte": [
+                "Ad blocker",
                 "Antivirus",
                 "Firewall",
-                "AdBlock",
                 "VPN"
             ],
-            "risposta_corretta": "AdBlock"
+            "risposta_corretta": "Ad blocker"
         },
         {
             "domanda": "Quale di questi non è un formato di immagine comune per il web?",
@@ -212,24 +212,24 @@
             "risposta_corretta": "PDF"
         },
         {
-            "domanda": "Come si chiama un sito web che consente di acquistare prodotti online?",
+            "domanda": "Come si chiama un sito di e-commerce in cui molti venditori diversi offrono i propri prodotti?",
             "risposte": [
-                "Social Network",
                 "Marketplace",
+                "Social network",
                 "Forum",
                 "Blog"
             ],
             "risposta_corretta": "Marketplace"
         },
         {
-            "domanda": "Qual è il servizio web che consente di effettuare videochiamate?",
+            "domanda": "Cosa si intende per 'phishing'?",
             "risposte": [
-                "Email",
-                "SMS",
-                "WhatsApp",
-                "Zoom"
+                "Una truffa per rubare dati personali",
+                "Un formato di compressione delle immagini",
+                "Un protocollo di rete",
+                "Una tecnica di ottimizzazione SEO"
             ],
-            "risposta_corretta": "Zoom"
+            "risposta_corretta": "Una truffa per rubare dati personali"
         },
         {
             "domanda": "Cosa significa l'acronimo API?",
@@ -242,14 +242,14 @@
             "risposta_corretta": "Application Programming Interface"
         },
         {
-            "domanda": "Qual è il nome del linguaggio di markup utilizzato per formattare il testo web?",
+            "domanda": "Chi è considerato l'inventore del World Wide Web?",
             "risposte": [
-                "Python",
-                "Java",
-                "HTML",
-                "C++"
+                "Tim Berners-Lee",
+                "Vint Cerf",
+                "Bill Gates",
+                "Marc Andreessen"
             ],
-            "risposta_corretta": "HTML"
+            "risposta_corretta": "Tim Berners-Lee"
         },
         {
             "domanda": "Come si chiama un software che gestisce i contenuti di un sito web?",
@@ -262,34 +262,34 @@
             "risposta_corretta": "CMS"
         },
         {
-            "domanda": "Qual è il servizio web che consente di condividere brevi messaggi di testo?",
+            "domanda": "Quale social network, oggi chiamato X, era famoso per i messaggi brevi chiamati 'tweet'?",
             "risposte": [
-                "YouTube",
-                "Facebook",
                 "Twitter",
-                "Instagram"
+                "Tumblr",
+                "Facebook",
+                "Threads"
             ],
             "risposta_corretta": "Twitter"
         },
         {
             "domanda": "Cosa significa il termine 'open source' nel contesto del software?",
             "risposte": [
+                "Software con codice sorgente pubblico",
                 "Software gratuito",
-                "Software con codice sorgente pubblicamente accessibile",
                 "Software sviluppato da Google",
                 "Software senza copyright"
             ],
-            "risposta_corretta": "Software con codice sorgente pubblicamente accessibile"
+            "risposta_corretta": "Software con codice sorgente pubblico"
         },
         {
-            "domanda": "Qual è il nome del protocollo di comunicazione utilizzato per trasferire file via email?",
+            "domanda": "Quale protocollo permette di scaricare le e-mail dal server al proprio dispositivo?",
             "risposte": [
-                "HTTP",
-                "FTP",
+                "POP3",
                 "SMTP",
-                "POP3"
+                "FTP",
+                "HTTP"
             ],
-            "risposta_corretta": "SMTP"
+            "risposta_corretta": "POP3"
         },
         {
             "domanda": "Come si chiama un motore di ricerca che fornisce risultati anonimi?",

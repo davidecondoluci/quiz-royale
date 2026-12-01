@@ -2,27 +2,27 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "In quale città è nato il compositore Giuseppe Verdi?",
+            "domanda": "In quale città è nato Wolfgang Amadeus Mozart?",
             "risposte": [
-                "Milano",
-                "Parma",
-                "Torino",
-                "Genova"
+                "Vienna",
+                "Salisburgo",
+                "Praga",
+                "Monaco di Baviera"
             ],
-            "risposta_corretta": "Parma"
+            "risposta_corretta": "Salisburgo"
         },
         {
-            "domanda": "Qual è il nome del famoso quartetto d'archi inglese fondato nel 1961?",
+            "domanda": "Quale compositore ha scritto \"Le quattro stagioni\"?",
             "risposte": [
-                "Amici della Musica",
-                "Quartetto Italiano",
-                "Quartetto Chigiano",
-                "Quartetto Emerson"
+                "Antonio Vivaldi",
+                "Arcangelo Corelli",
+                "Tomaso Albinoni",
+                "Alessandro Scarlatti"
             ],
-            "risposta_corretta": "Quartetto Emerson"
+            "risposta_corretta": "Antonio Vivaldi"
         },
         {
-            "domanda": "Quale strumento a fiato è caratterizzato da un suono acuto e penetrante?",
+            "domanda": "Quale strumento ad ancia doppia dà il \"la\" per l'accordatura dell'orchestra?",
             "risposte": [
                 "Oboe",
                 "Clarinetto",
@@ -32,7 +32,7 @@
             "risposta_corretta": "Oboe"
         },
         {
-            "domanda": "A quale periodo storico si fa riferimento con il termine 'Barocco' nella musica?",
+            "domanda": "A quale secolo si fa principalmente riferimento con il termine \"Barocco\" nella musica?",
             "risposte": [
                 "Seicento",
                 "Ottocento",
@@ -42,17 +42,17 @@
             "risposta_corretta": "Seicento"
         },
         {
-            "domanda": "Quale celeberrimo cantante italiano è soprannominato il 'Re del Tenore'?",
+            "domanda": "Quale tenore era soprannominato \"il re del do di petto\"?",
             "risposte": [
                 "Luciano Pavarotti",
                 "Andrea Bocelli",
                 "José Carreras",
-                "Placido Domingo"
+                "Plácido Domingo"
             ],
             "risposta_corretta": "Luciano Pavarotti"
         },
         {
-            "domanda": "Qual è il genere musicale che ha avuto origine a New Orleans alla fine del XIX secolo?",
+            "domanda": "Quale genere musicale ha avuto origine a New Orleans tra la fine del XIX e l'inizio del XX secolo?",
             "risposte": [
                 "Jazz",
                 "Rock",
@@ -62,17 +62,17 @@
             "risposta_corretta": "Jazz"
         },
         {
-            "domanda": "Quale opera lirica di Gioachino Rossini narra la storia d'amore tra il barbiere Figaro e la cameriera Susanna?",
+            "domanda": "Quale opera di Gioachino Rossini ha come protagonista il barbiere Figaro?",
             "risposte": [
-                "Il Barbiere di Siviglia",
+                "Il barbiere di Siviglia",
                 "La Cenerentola",
-                "L'Italiana in Algeri",
+                "L'italiana in Algeri",
                 "Guglielmo Tell"
             ],
-            "risposta_corretta": "Il Barbiere di Siviglia"
+            "risposta_corretta": "Il barbiere di Siviglia"
         },
         {
-            "domanda": "Quale strumento musicale è caratterizzato da una tastiera e da un sistema di corde percusse con martelletti?",
+            "domanda": "Quale strumento musicale è caratterizzato da una tastiera e da corde percosse da martelletti?",
             "risposte": [
                 "Pianoforte",
                 "Chitarra",
@@ -82,37 +82,37 @@
             "risposta_corretta": "Pianoforte"
         },
         {
-            "domanda": "A quale compositore si attribuisce la creazione della celebre 'Marcia Nuziale' dal Sogno di una notte di mezza estate?",
+            "domanda": "Quale compositore ha scritto la celebre \"Marcia nuziale\" del \"Sogno di una notte di mezza estate\"?",
             "risposte": [
                 "Ludwig van Beethoven",
-                "Felix Mendelssohn Bartholdy",
+                "Felix Mendelssohn",
                 "Wolfgang Amadeus Mozart",
                 "Giuseppe Verdi"
             ],
-            "risposta_corretta": "Felix Mendelssohn Bartholdy"
+            "risposta_corretta": "Felix Mendelssohn"
         },
         {
-            "domanda": "Quale genere musicale combina elementi di rock, funk, soul e rhythm and blues?",
+            "domanda": "Quale genere musicale, nato nel Bronx negli anni '70, si basa su testi in rima recitati su una base ritmica?",
             "risposte": [
                 "Disco",
                 "Metal",
-                "Hip Hop",
+                "Hip hop",
                 "Reggae"
             ],
-            "risposta_corretta": "Disco"
+            "risposta_corretta": "Hip hop"
         },
         {
-            "domanda": "In quale periodo storico è fiorito il genere musicale 'Madrigale'?",
+            "domanda": "In quale periodo storico il madrigale polifonico ebbe la sua massima fioritura?",
             "risposte": [
-                "Medioevo",
                 "Rinascimento",
-                "Barocco",
-                "Classicismo"
+                "Classicismo",
+                "Romanticismo",
+                "Novecento"
             ],
             "risposta_corretta": "Rinascimento"
         },
         {
-            "domanda": "Quale strumento a corda è caratterizzato da un manico lungo e da un corpo a forma di pera, usato nel Rinascimento?",
+            "domanda": "Quale strumento a corda, con manico corto piegato all'indietro e cassa a forma di pera, era molto diffuso nel Rinascimento?",
             "risposte": [
                 "Violino",
                 "Liuto",
@@ -122,47 +122,47 @@
             "risposta_corretta": "Liuto"
         },
         {
-            "domanda": "Quale compositore italiano è considerato il padre della musica sinfonica?",
+            "domanda": "Quale compositore austriaco è considerato il \"padre della sinfonia\"?",
             "risposte": [
-                "Antonio Vivaldi",
-                "Alessandro Scarlatti",
-                "Giovanni Battista Pergolesi",
-                "Luigi Boccherini"
+                "Joseph Haydn",
+                "Wolfgang Amadeus Mozart",
+                "Franz Schubert",
+                "Anton Bruckner"
             ],
-            "risposta_corretta": "Giovanni Battista Pergolesi"
+            "risposta_corretta": "Joseph Haydn"
         },
         {
-            "domanda": "A quale opera lirica si ispira il celebre film 'Pretty Woman'?",
+            "domanda": "Quale opera lirica fa da sfondo a una celebre scena del film \"Pretty Woman\"?",
             "risposte": [
                 "Madama Butterfly",
                 "La Bohème",
-                "La Traviata",
+                "La traviata",
                 "Turandot"
             ],
-            "risposta_corretta": "La Traviata"
+            "risposta_corretta": "La traviata"
         },
         {
-            "domanda": "Quale genere musicale è caratterizzato da ritmi sincopati e da improvvisazioni?",
+            "domanda": "Quale genere musicale, nato tra gli afroamericani del Sud degli Stati Uniti, si basa tipicamente su una struttura di dodici battute?",
             "risposte": [
-                "Jazz",
                 "Blues",
-                "Rock and Roll",
-                "Pop"
+                "Jazz",
+                "Gospel",
+                "Country"
             ],
-            "risposta_corretta": "Jazz"
+            "risposta_corretta": "Blues"
         },
         {
-            "domanda": "Quale strumento a percussione è composto da due piatti metallici uniti da un perno centrale?",
+            "domanda": "Quale strumento a percussione è formato da lamine di legno di diversa lunghezza suonate con le bacchette?",
             "risposte": [
                 "Timpani",
                 "Xilofono",
                 "Vibrafono",
                 "Piatti"
             ],
-            "risposta_corretta": "Piatti"
+            "risposta_corretta": "Xilofono"
         },
         {
-            "domanda": "A quale compositore americano si deve la creazione del musical 'West Side Story'?",
+            "domanda": "Quale compositore americano ha scritto la musica del musical \"West Side Story\"?",
             "risposte": [
                 "George Gershwin",
                 "Leonard Bernstein",
@@ -172,7 +172,7 @@
             "risposta_corretta": "Leonard Bernstein"
         },
         {
-            "domanda": "Quale genere musicale è nato in Giamaica negli anni '50 e si basa su ritmi sincopati e testi che affrontano tematiche sociali?",
+            "domanda": "Quale genere musicale giamaicano, nato alla fine degli anni '60, ha in Bob Marley il suo esponente più famoso?",
             "risposte": [
                 "Reggae",
                 "Ska",
@@ -182,7 +182,7 @@
             "risposta_corretta": "Reggae"
         },
         {
-            "domanda": "Quale celeberrima band inglese ha rivoluzionato il panorama musicale negli anni '60 con il loro sound innovativo?",
+            "domanda": "Quale band inglese ha pubblicato l'album \"Abbey Road\" nel 1969?",
             "risposte": [
                 "The Beatles",
                 "The Rolling Stones",
@@ -192,17 +192,17 @@
             "risposta_corretta": "The Beatles"
         },
         {
-            "domanda": "A quale strumento a fiato è legato il nome del virtuoso jazzista Louis Armstrong?",
+            "domanda": "A quale strumento a fiato è legato il nome del jazzista Louis Armstrong?",
             "risposte": [
                 "Tromba",
                 "Clarinetto",
-                "Saxofono",
+                "Sassofono",
                 "Trombone"
             ],
             "risposta_corretta": "Tromba"
         },
         {
-            "domanda": "Quale compositore tedesco è noto per le sue sinfonie e per i suoi brani per pianoforte?",
+            "domanda": "Quale compositore tedesco scrisse la Nona Sinfonia, con l'\"Inno alla gioia\", quando era ormai sordo?",
             "risposte": [
                 "Ludwig van Beethoven",
                 "Johann Sebastian Bach",
@@ -212,37 +212,37 @@
             "risposta_corretta": "Ludwig van Beethoven"
         },
         {
-            "domanda": "Qual è il nome del famoso coro di voci bianche fondato a Vienna nel 1947?",
+            "domanda": "Come si chiama il celebre coro di voci bianche di Vienna, fondato nel 1498?",
             "risposte": [
-                "Wiener Philharmoniker",
                 "Wiener Sängerknaben",
-                "Mozarteum Orchester Salzburg",
-                "ORF Vienna Radio Symphony Orchestra"
+                "Thomanerchor",
+                "Regensburger Domspatzen",
+                "Tölzer Knabenchor"
             ],
             "risposta_corretta": "Wiener Sängerknaben"
         },
         {
-            "domanda": "Quale strumento musicale è caratterizzato da un manico lungo e da una tastiera con corde pizzicate?",
+            "domanda": "Quante corde ha una chitarra classica standard?",
             "risposte": [
-                "Chitarra",
-                "Basso",
-                "Mandolino",
-                "Ukulele"
+                "4",
+                "5",
+                "6",
+                "8"
             ],
-            "risposta_corretta": "Chitarra"
+            "risposta_corretta": "6"
         },
         {
-            "domanda": "A quale periodo storico si fa riferimento con il termine 'Romanticismo' nella musica?",
+            "domanda": "A quale secolo si fa principalmente riferimento con il termine \"Romanticismo\" nella musica?",
             "risposte": [
                 "Ottocento",
-                "Novecento",
-                "Ventesimo secolo",
-                "Ventunesimo secolo"
+                "Seicento",
+                "Settecento",
+                "Novecento"
             ],
             "risposta_corretta": "Ottocento"
         },
         {
-            "domanda": "Quale celeberrima cantante italiana è conosciuta come la 'Regina della Lirica'?",
+            "domanda": "Quale celebre soprano era soprannominata \"la Divina\"?",
             "risposte": [
                 "Renata Tebaldi",
                 "Montserrat Caballé",
@@ -252,27 +252,27 @@
             "risposta_corretta": "Maria Callas"
         },
         {
-            "domanda": "Qual è il genere musicale che ha avuto origine negli Stati Uniti negli anni '50 e si caratterizza da un ritmo binario marcato e da testi spesso incentrati sull'amore?",
+            "domanda": "Quale genere musicale, nato negli Stati Uniti negli anni '50, ebbe tra i suoi pionieri Elvis Presley e Chuck Berry?",
             "risposte": [
-                "Rock and Roll",
+                "Rock and roll",
                 "Pop",
                 "Country",
-                "Rhythm and Blues"
+                "Rhythm and blues"
             ],
-            "risposta_corretta": "Rock and Roll"
+            "risposta_corretta": "Rock and roll"
         },
         {
-            "domanda": "Quale opera lirica di Giuseppe Verdi narra la storia di un trovatore innamorato di una donna promessa sposa a un altro?",
+            "domanda": "Quale opera di Giuseppe Verdi contiene il celebre coro \"Va, pensiero\"?",
             "risposte": [
-                "Il Trovatore",
+                "Nabucco",
+                "Aida",
                 "Rigoletto",
-                "La Traviata",
-                "Aida"
+                "Il trovatore"
             ],
-            "risposta_corretta": "Il Trovatore"
+            "risposta_corretta": "Nabucco"
         },
         {
-            "domanda": "Quale strumento a percussione è composto da una serie di tamburi di diverse dimensioni?",
+            "domanda": "Quale strumento, tipico del rock, è un insieme di tamburi e piatti suonato da un solo musicista?",
             "risposte": [
                 "Batteria",
                 "Timpani",
@@ -282,24 +282,24 @@
             "risposta_corretta": "Batteria"
         },
         {
-            "domanda": "A quale compositore francese si deve la creazione del balletto 'Il Lago dei Cigni'?",
+            "domanda": "Quale compositore russo ha scritto il balletto \"Il lago dei cigni\"?",
             "risposte": [
-                "Georges Bizet",
-                "Charles Gounod",
-                "Hector Berlioz",
-                "Pyotr Ilyich Tchaikovsky"
+                "Igor' Stravinskij",
+                "Sergej Prokof'ev",
+                "Nikolaj Rimskij-Korsakov",
+                "Pëtr Il'ič Čajkovskij"
             ],
-            "risposta_corretta": "Pyotr Ilyich Tchaikovsky"
+            "risposta_corretta": "Pëtr Il'ič Čajkovskij"
         },
         {
-            "domanda": "Quale genere musicale combina elementi di funk, disco e soul, ed è nato negli Stati Uniti negli anni '70?",
+            "domanda": "Quale cantante è soprannominato \"il padrino del soul\" ed è considerato uno dei padri del funk?",
             "risposte": [
-                "Funk",
-                "Soul",
-                "Disco",
-                "Hip Hop"
+                "James Brown",
+                "Ray Charles",
+                "Marvin Gaye",
+                "Stevie Wonder"
             ],
-            "risposta_corretta": "Funk"
+            "risposta_corretta": "James Brown"
         }
     ]
 }

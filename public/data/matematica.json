@@ -2,14 +2,14 @@
     "playerImage": "/img/player_magic_wand.webp",
     "questions": [
         {
-            "domanda": "Quanto fa 2 + 2?",
+            "domanda": "Quanti lati ha un esagono?",
             "risposte": [
-                "3",
-                "4",
                 "5",
-                "6"
+                "6",
+                "7",
+                "8"
             ],
-            "risposta_corretta": "4"
+            "risposta_corretta": "6"
         },
         {
             "domanda": "Qual è la radice quadrata di 144?",
@@ -32,24 +32,24 @@
             "risposta_corretta": "35"
         },
         {
-            "domanda": "Qual è il risultato di 8 - 3?",
-            "risposte": [
-                "3",
-                "4",
-                "5",
-                "6"
-            ],
-            "risposta_corretta": "5"
-        },
-        {
-            "domanda": "Quanto fa 9 / 3?",
+            "domanda": "Qual è il minimo comune multiplo di 4 e 6?",
             "risposte": [
                 "2",
-                "3",
-                "4",
-                "5"
+                "10",
+                "12",
+                "24"
             ],
-            "risposta_corretta": "3"
+            "risposta_corretta": "12"
+        },
+        {
+            "domanda": "Quanti gradi misura un angolo retto?",
+            "risposte": [
+                "45°",
+                "90°",
+                "180°",
+                "360°"
+            ],
+            "risposta_corretta": "90°"
         },
         {
             "domanda": "Qual è il risultato di 3^2?",
@@ -104,22 +104,22 @@
         {
             "domanda": "Quanto fa 3/4 + 1/4?",
             "risposte": [
+                "1",
                 "1/2",
-                "2/4",
                 "3/4",
-                "4/4"
+                "4/16"
             ],
-            "risposta_corretta": "4/4"
+            "risposta_corretta": "1"
         },
         {
-            "domanda": "Qual è il numero pi greco (π) approssimato?",
+            "domanda": "Qual è il valore di π arrotondato alla seconda cifra decimale?",
             "risposte": [
-                "3.14",
-                "3.141",
-                "3.1415",
-                "3.14159"
+                "3,12",
+                "3,14",
+                "3,16",
+                "3,41"
             ],
-            "risposta_corretta": "3.14159"
+            "risposta_corretta": "3,14"
         },
         {
             "domanda": "Quanto fa 7^2?",
@@ -162,14 +162,14 @@
             "risposta_corretta": "55"
         },
         {
-            "domanda": "Quanto fa 25 / 5?",
+            "domanda": "Qual è il massimo comun divisore di 12 e 18?",
             "risposte": [
+                "2",
                 "3",
-                "4",
-                "5",
-                "6"
+                "6",
+                "9"
             ],
-            "risposta_corretta": "5"
+            "risposta_corretta": "6"
         },
         {
             "domanda": "Qual è la radice cubica di 27?",
@@ -182,24 +182,24 @@
             "risposta_corretta": "3"
         },
         {
-            "domanda": "Quanto fa 100 - 60?",
+            "domanda": "Qual è il primo numero primo maggiore di 7?",
             "risposte": [
-                "30",
-                "40",
-                "50",
-                "60"
+                "8",
+                "9",
+                "11",
+                "13"
             ],
-            "risposta_corretta": "40"
+            "risposta_corretta": "11"
         },
         {
-            "domanda": "Qual è il doppio di 18?",
+            "domanda": "Quanto fa (-3) × (-4)?",
             "risposte": [
-                "32",
-                "34",
-                "36",
-                "38"
+                "-12",
+                "12",
+                "-7",
+                "7"
             ],
-            "risposta_corretta": "36"
+            "risposta_corretta": "12"
         },
         {
             "domanda": "Quanto fa 11 * 4?",
@@ -212,14 +212,14 @@
             "risposta_corretta": "44"
         },
         {
-            "domanda": "Qual è il risultato di 9^2?",
+            "domanda": "Quanto fa 0,5 + 0,25?",
             "risposte": [
-                "71",
-                "81",
-                "91",
-                "101"
+                "0,3",
+                "0,525",
+                "0,7",
+                "0,75"
             ],
-            "risposta_corretta": "81"
+            "risposta_corretta": "0,75"
         },
         {
             "domanda": "Quanto fa 2 * 3 * 4?",
@@ -252,14 +252,14 @@
             "risposta_corretta": "54"
         },
         {
-            "domanda": "Qual è il quadrato di 7?",
+            "domanda": "Quanto fa il 25% di 80?",
             "risposte": [
-                "45",
-                "48",
-                "49",
-                "52"
+                "15",
+                "20",
+                "25",
+                "40"
             ],
-            "risposta_corretta": "49"
+            "risposta_corretta": "20"
         },
         {
             "domanda": "Quanto fa 18 / 6?",
@@ -292,14 +292,14 @@
             "risposta_corretta": "15"
         },
         {
-            "domanda": "Qual è il risultato di 10 - 6 * 2?",
+            "domanda": "Qual è il risultato di 10 - 6 × 2?",
             "risposte": [
+                "-2",
                 "2",
                 "4",
-                "6",
                 "8"
             ],
-            "risposta_corretta": "2"
+            "risposta_corretta": "-2"
         }
     ]
 }

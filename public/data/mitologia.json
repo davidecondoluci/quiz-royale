@@ -64,9 +64,9 @@
         {
             "domanda": "Quale dio norreno è conosciuto come il dio del tuono?",
             "risposte": [
-                "Loki",
-                "Odin",
                 "Thor",
+                "Loki",
+                "Odino",
                 "Baldr"
             ],
             "risposta_corretta": "Thor"
@@ -132,11 +132,11 @@
             "risposta_corretta": "Ares"
         },
         {
-            "domanda": "Quale creatura mitologica custodiva il Labirinto di Creta?",
+            "domanda": "Quale creatura mitologica era rinchiusa nel Labirinto di Creta?",
             "risposte": [
+                "Minotauro",
                 "Sfinge",
                 "Grifone",
-                "Minotauro",
                 "Chimera"
             ],
             "risposta_corretta": "Minotauro"
@@ -152,14 +152,14 @@
             "risposta_corretta": "Mercurio"
         },
         {
-            "domanda": "Chi è la dea greca dell'amore e della bellezza?",
+            "domanda": "Chi aprì il vaso che conteneva tutti i mali del mondo?",
             "risposte": [
-                "Era",
-                "Atena",
-                "Afrodite",
-                "Artemide"
+                "Pandora",
+                "Elena",
+                "Medea",
+                "Arianna"
             ],
-            "risposta_corretta": "Afrodite"
+            "risposta_corretta": "Pandora"
         },
         {
             "domanda": "Chi è il dio greco della musica, delle arti e della profezia?",
@@ -192,24 +192,24 @@
             "risposta_corretta": "Vulcano"
         },
         {
-            "domanda": "Quale dea egizia è rappresentata con le corna di mucca e il disco solare?",
+            "domanda": "Quale dea egizia era raffigurata con la testa di gatto?",
             "risposte": [
-                "Iside",
                 "Bastet",
                 "Hathor",
+                "Iside",
                 "Maat"
             ],
-            "risposta_corretta": "Hathor"
+            "risposta_corretta": "Bastet"
         },
         {
             "domanda": "Chi è il dio norreno della saggezza e della conoscenza?",
             "risposte": [
+                "Odino",
                 "Thor",
                 "Loki",
-                "Odin",
                 "Freyr"
             ],
-            "risposta_corretta": "Odin"
+            "risposta_corretta": "Odino"
         },
         {
             "domanda": "Quale creatura mitologica è famosa per le sue sfide di enigmi?",
@@ -242,12 +242,12 @@
             "risposta_corretta": "Euridice"
         },
         {
-            "domanda": "Quale dio greco è associato al sole, oltre ad Apollo?",
+            "domanda": "Quale divinità greca personificava il Sole e guidava il carro solare attraverso il cielo?",
             "risposte": [
-                "Zeus",
-                "Ermes",
                 "Helios",
-                "Ares"
+                "Selene",
+                "Eos",
+                "Ermes"
             ],
             "risposta_corretta": "Helios"
         },
@@ -284,15 +284,15 @@
         {
             "domanda": "Chi è il dio greco dei sogni?",
             "risposte": [
-                "Hypnos",
+                "Morfeo",
+                "Ipno",
                 "Thanatos",
-                "Morpheus",
                 "Crono"
             ],
-            "risposta_corretta": "Morpheus"
+            "risposta_corretta": "Morfeo"
         },
         {
-            "domanda": "Quale creatura mitologica ha ucciso il padre e sposato la madre?",
+            "domanda": "Quale personaggio del mito greco uccise il padre e sposò la madre senza saperlo?",
             "risposte": [
                 "Edipo",
                 "Teseo",

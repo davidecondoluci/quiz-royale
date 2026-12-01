@@ -12,14 +12,14 @@
             "risposta_corretta": "Prodotto Interno Lordo"
         },
         {
-            "domanda": "Qual è la principale funzione della Banca Centrale?",
+            "domanda": "Qual è l'obiettivo principale della Banca Centrale Europea?",
             "risposte": [
-                "Gestire il debito pubblico",
-                "Stampare denaro",
-                "Regolare l'inflazione",
-                "Emettere obbligazioni"
+                "Mantenere la stabilità dei prezzi",
+                "Ridurre la disoccupazione",
+                "Finanziare i governi nazionali",
+                "Gestire il debito pubblico"
             ],
-            "risposta_corretta": "Regolare l'inflazione"
+            "risposta_corretta": "Mantenere la stabilità dei prezzi"
         },
         {
             "domanda": "Cos'è l'inflazione?",
@@ -154,12 +154,12 @@
         {
             "domanda": "Che cosa rappresenta il debito pubblico?",
             "risposte": [
-                "Il totale delle obbligazioni emesse dalle aziende",
-                "Il totale dei prestiti concessi alle famiglie",
-                "Il totale delle obbligazioni emesse dallo stato",
-                "Il totale dei risparmi dei cittadini"
+                "L'insieme dei debiti accumulati dallo Stato",
+                "L'insieme dei debiti delle imprese private",
+                "L'insieme dei prestiti concessi alle famiglie",
+                "L'insieme dei risparmi dei cittadini"
             ],
-            "risposta_corretta": "Il totale delle obbligazioni emesse dallo stato"
+            "risposta_corretta": "L'insieme dei debiti accumulati dallo Stato"
         },
         {
             "domanda": "Cos'è il libero scambio?",
@@ -192,14 +192,14 @@
             "risposta_corretta": "La vendita di imprese statali a privati"
         },
         {
-            "domanda": "Cos'è una barriera tariffaria?",
+            "domanda": "Cosa indica l'espressione 'bear market' (mercato dell'orso)?",
             "risposte": [
-                "Una restrizione sul commercio internazionale imposta sotto forma di tariffe",
-                "Una tassa sui prodotti interni",
-                "Un incentivo fiscale per le esportazioni",
-                "Un divieto totale di importazioni"
+                "Un mercato in calo prolungato",
+                "Un mercato in crescita prolungata",
+                "Un mercato stabile",
+                "Un mercato chiuso agli stranieri"
             ],
-            "risposta_corretta": "Una restrizione sul commercio internazionale imposta sotto forma di tariffe"
+            "risposta_corretta": "Un mercato in calo prolungato"
         },
         {
             "domanda": "Cos'è la stagflazione?",
@@ -234,12 +234,12 @@
         {
             "domanda": "Che cos'è una politica fiscale espansiva?",
             "risposte": [
-                "Una riduzione della spesa pubblica",
-                "Un aumento delle tasse",
-                "Un aumento della spesa pubblica e/o una riduzione delle tasse",
-                "Un aumento dei tassi di interesse"
+                "Più spesa pubblica e/o meno tasse",
+                "Meno spesa pubblica e/o più tasse",
+                "Un aumento dei tassi di interesse",
+                "Una riduzione della moneta in circolo"
             ],
-            "risposta_corretta": "Un aumento della spesa pubblica e/o una riduzione delle tasse"
+            "risposta_corretta": "Più spesa pubblica e/o meno tasse"
         },
         {
             "domanda": "Che cos'è il capitalismo?",
@@ -282,24 +282,24 @@
             "risposta_corretta": "La relazione tra inflazione e tasso di disoccupazione"
         },
         {
-            "domanda": "Che cos'è un monopolio?",
+            "domanda": "Chi è l'autore de 'La ricchezza delle nazioni' (1776), considerato il padre dell'economia politica moderna?",
             "risposte": [
-                "Un mercato con molti venditori",
-                "Un mercato con un solo venditore",
-                "Un mercato con pochi venditori",
-                "Un mercato senza venditori"
+                "Adam Smith",
+                "John Maynard Keynes",
+                "Karl Marx",
+                "David Ricardo"
             ],
-            "risposta_corretta": "Un mercato con un solo venditore"
+            "risposta_corretta": "Adam Smith"
         },
         {
-            "domanda": "Che cos'è il protezionismo?",
+            "domanda": "Che cos'è un'obbligazione in finanza?",
             "risposte": [
-                "La promozione del libero scambio",
-                "L'imposizione di tariffe e restrizioni sulle importazioni",
-                "La riduzione delle barriere commerciali",
-                "La liberalizzazione del mercato del lavoro"
+                "Un titolo di debito emesso da un ente",
+                "Una quota di proprietà di un'azienda",
+                "Un contratto assicurativo sulla vita",
+                "Un conto di deposito vincolato"
             ],
-            "risposta_corretta": "L'imposizione di tariffe e restrizioni sulle importazioni"
+            "risposta_corretta": "Un titolo di debito emesso da un ente"
         }
     ]
 }

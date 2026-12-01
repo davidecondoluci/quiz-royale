@@ -2,17 +2,17 @@
     "playerImage": "/img/player_pan.webp",
     "questions": [
         {
-            "domanda": "Quale film ha vinto l'Oscar per il miglior film nel 1994?",
+            "domanda": "Quale film ha vinto l'Oscar al miglior film alla cerimonia del 1995?",
             "risposte": [
                 "Forrest Gump",
                 "Pulp Fiction",
-                "Il Re Leone",
+                "Il re leone",
                 "Le ali della libertà"
             ],
             "risposta_corretta": "Forrest Gump"
         },
         {
-            "domanda": "Chi ha interpretato il ruolo di Jack Dawson in Titanic?",
+            "domanda": "Chi ha interpretato il ruolo di Jack Dawson in \"Titanic\"?",
             "risposte": [
                 "Leonardo DiCaprio",
                 "Brad Pitt",
@@ -22,27 +22,27 @@
             "risposta_corretta": "Leonardo DiCaprio"
         },
         {
-            "domanda": "Quale film ha segnato il debutto alla regia di Quentin Tarantino?",
+            "domanda": "Quale film, uscito nel 1992, ha segnato il debutto alla regia di Quentin Tarantino?",
             "risposte": [
                 "Pulp Fiction",
-                "Le Iene",
+                "Le iene",
                 "Kill Bill",
                 "Bastardi senza gloria"
             ],
-            "risposta_corretta": "Le Iene"
+            "risposta_corretta": "Le iene"
         },
         {
-            "domanda": "In quale film Tom Hanks ha interpretato un giovane con un QI di 75?",
+            "domanda": "In quale film Tom Hanks interpreta un uomo naufragato su un'isola deserta?",
             "risposte": [
                 "Philadelphia",
-                "Forrest Gump",
                 "Cast Away",
-                "Big"
+                "Big",
+                "Il miglio verde"
             ],
-            "risposta_corretta": "Forrest Gump"
+            "risposta_corretta": "Cast Away"
         },
         {
-            "domanda": "Chi ha diretto il film Il Padrino?",
+            "domanda": "Chi ha diretto il film \"Il padrino\"?",
             "risposte": [
                 "Martin Scorsese",
                 "Francis Ford Coppola",
@@ -52,7 +52,7 @@
             "risposta_corretta": "Francis Ford Coppola"
         },
         {
-            "domanda": "Quale film ha reso famosa la frase 'Hasta la vista, baby'?",
+            "domanda": "Quale film ha reso famosa la frase \"Hasta la vista, baby\"?",
             "risposte": [
                 "Rambo",
                 "Die Hard",
@@ -62,7 +62,7 @@
             "risposta_corretta": "Terminator 2: Il giorno del giudizio"
         },
         {
-            "domanda": "Chi ha vinto l'Oscar per la miglior attrice nel 2001 per il film Erin Brockovich?",
+            "domanda": "Chi ha vinto l'Oscar come miglior attrice protagonista per il film \"Erin Brockovich\"?",
             "risposte": [
                 "Julia Roberts",
                 "Meryl Streep",
@@ -72,7 +72,7 @@
             "risposta_corretta": "Julia Roberts"
         },
         {
-            "domanda": "Qual è il nome del personaggio interpretato da Keanu Reeves in Matrix?",
+            "domanda": "Qual è il nome del personaggio interpretato da Keanu Reeves in \"Matrix\"?",
             "risposte": [
                 "Neo",
                 "Morpheus",
@@ -82,17 +82,17 @@
             "risposta_corretta": "Neo"
         },
         {
-            "domanda": "Quale film d'animazione Disney è uscito nel 1991 e racconta la storia di una giovane donna che si innamora di una bestia?",
+            "domanda": "Quale film d'animazione Disney, uscito nel 1991, racconta la storia di una giovane donna che si innamora di una bestia?",
             "risposte": [
-                "La Bella e la Bestia",
+                "La bella e la bestia",
                 "Aladdin",
-                "Il Re Leone",
-                "La Sirenetta"
+                "Il re leone",
+                "La sirenetta"
             ],
-            "risposta_corretta": "La Bella e la Bestia"
+            "risposta_corretta": "La bella e la bestia"
         },
         {
-            "domanda": "Chi ha interpretato il Joker nel film Il Cavaliere Oscuro del 2008?",
+            "domanda": "Chi ha interpretato il Joker nel film \"Il cavaliere oscuro\" del 2008?",
             "risposte": [
                 "Jack Nicholson",
                 "Joaquin Phoenix",
@@ -102,17 +102,17 @@
             "risposta_corretta": "Heath Ledger"
         },
         {
-            "domanda": "Quale film ha vinto il primo Oscar per il miglior film straniero per l'Italia?",
+            "domanda": "Quale film di Giuseppe Tornatore ha vinto l'Oscar come miglior film straniero?",
             "risposte": [
                 "La dolce vita",
                 "Nuovo Cinema Paradiso",
                 "La vita è bella",
-                "Otto e mezzo"
+                "La grande bellezza"
             ],
-            "risposta_corretta": "La vita è bella"
+            "risposta_corretta": "Nuovo Cinema Paradiso"
         },
         {
-            "domanda": "Chi ha diretto il film Inception?",
+            "domanda": "Chi ha diretto il film \"Inception\"?",
             "risposte": [
                 "Christopher Nolan",
                 "Steven Spielberg",
@@ -122,7 +122,7 @@
             "risposta_corretta": "Christopher Nolan"
         },
         {
-            "domanda": "Qual è il titolo del film di animazione della Pixar del 2003 che ha come protagonisti due pesci pagliaccio?",
+            "domanda": "Qual è il titolo del film d'animazione Pixar del 2003 che ha come protagonisti due pesci pagliaccio?",
             "risposte": [
                 "A Bug's Life - Megaminimondo",
                 "Toy Story",
@@ -132,7 +132,7 @@
             "risposta_corretta": "Alla ricerca di Nemo"
         },
         {
-            "domanda": "Chi ha interpretato il ruolo di Lara Croft nel film Tomb Raider del 2001?",
+            "domanda": "Chi ha interpretato il ruolo di Lara Croft nel film \"Tomb Raider\" del 2001?",
             "risposte": [
                 "Angelina Jolie",
                 "Scarlett Johansson",
@@ -146,10 +146,10 @@
             "risposte": [
                 "La finestra sul cortile",
                 "Intrigo internazionale",
-                "Psycho",
+                "Psyco",
                 "Gli uccelli"
             ],
-            "risposta_corretta": "Psycho"
+            "risposta_corretta": "Psyco"
         },
         {
             "domanda": "Quale attore ha interpretato il ruolo di Iron Man nel Marvel Cinematic Universe?",
@@ -162,7 +162,7 @@
             "risposta_corretta": "Robert Downey Jr."
         },
         {
-            "domanda": "Chi ha vinto l'Oscar per il miglior attore protagonista nel 2020 per il film Joker?",
+            "domanda": "Chi ha vinto l'Oscar come miglior attore protagonista alla cerimonia del 2020 per il film \"Joker\"?",
             "risposte": [
                 "Leonardo DiCaprio",
                 "Brad Pitt",
@@ -172,7 +172,7 @@
             "risposta_corretta": "Joaquin Phoenix"
         },
         {
-            "domanda": "Qual è il titolo originale del film La città incantata di Hayao Miyazaki?",
+            "domanda": "Con quale titolo internazionale in inglese è conosciuto il film di Hayao Miyazaki \"La città incantata\"?",
             "risposte": [
                 "My Neighbor Totoro",
                 "Spirited Away",
@@ -182,7 +182,7 @@
             "risposta_corretta": "Spirited Away"
         },
         {
-            "domanda": "Chi ha diretto il film Schindler's List?",
+            "domanda": "Chi ha diretto il film \"Schindler's List\"?",
             "risposte": [
                 "Martin Scorsese",
                 "Steven Spielberg",
@@ -194,7 +194,7 @@
         {
             "domanda": "Quale film del 1976 ha come protagonista un pugile di Philadelphia di nome Rocky Balboa?",
             "risposte": [
-                "Raging Bull",
+                "Toro scatenato",
                 "Rocky",
                 "Cinderella Man",
                 "Million Dollar Baby"
@@ -202,7 +202,7 @@
             "risposta_corretta": "Rocky"
         },
         {
-            "domanda": "Quale attrice ha interpretato il ruolo principale in Colazione da Tiffany?",
+            "domanda": "Quale attrice ha interpretato il ruolo principale in \"Colazione da Tiffany\"?",
             "risposte": [
                 "Audrey Hepburn",
                 "Marilyn Monroe",
@@ -212,7 +212,7 @@
             "risposta_corretta": "Audrey Hepburn"
         },
         {
-            "domanda": "Chi ha interpretato il personaggio di Gollum nella trilogia de Il Signore degli Anelli?",
+            "domanda": "Chi ha interpretato il personaggio di Gollum nella trilogia de \"Il Signore degli Anelli\"?",
             "risposte": [
                 "Andy Serkis",
                 "Elijah Wood",
@@ -222,7 +222,7 @@
             "risposta_corretta": "Andy Serkis"
         },
         {
-            "domanda": "Quale film del 1999 ha come protagonista un giovane ragazzo che vede persone morte?",
+            "domanda": "Quale film del 1999 ha come protagonista un bambino che vede le persone morte?",
             "risposte": [
                 "Il sesto senso",
                 "Fight Club",
@@ -242,7 +242,7 @@
             "risposta_corretta": "Harry Potter e la pietra filosofale"
         },
         {
-            "domanda": "Chi ha interpretato il ruolo del Capitano Jack Sparrow nella saga dei Pirati dei Caraibi?",
+            "domanda": "Chi ha interpretato il ruolo del capitano Jack Sparrow nella saga \"Pirati dei Caraibi\"?",
             "risposte": [
                 "Orlando Bloom",
                 "Johnny Depp",
@@ -252,7 +252,7 @@
             "risposta_corretta": "Johnny Depp"
         },
         {
-            "domanda": "Quale film ha vinto l'Oscar per il miglior film nel 2020?",
+            "domanda": "Quale film ha vinto l'Oscar al miglior film alla cerimonia del 2020?",
             "risposte": [
                 "Joker",
                 "C'era una volta a... Hollywood",
@@ -262,7 +262,7 @@
             "risposta_corretta": "Parasite"
         },
         {
-            "domanda": "Chi ha diretto il film Alien del 1979?",
+            "domanda": "Chi ha diretto il film \"Alien\" del 1979?",
             "risposte": [
                 "James Cameron",
                 "Ridley Scott",
@@ -276,15 +276,15 @@
             "risposte": [
                 "La La Land",
                 "Flashdance",
-                "Il Cigno Nero",
+                "Il cigno nero",
                 "Billy Elliot"
             ],
-            "risposta_corretta": "Il Cigno Nero"
+            "risposta_corretta": "Il cigno nero"
         },
         {
-            "domanda": "Qual è il titolo originale del film La La Land?",
+            "domanda": "Quale film musicale di Damien Chazelle del 2016 racconta la storia d'amore tra un pianista jazz e un'aspirante attrice a Los Angeles?",
             "risposte": [
-                "The Great Showman",
+                "The Greatest Showman",
                 "La La Land",
                 "Whiplash",
                 "Moonlight"
@@ -292,7 +292,7 @@
             "risposta_corretta": "La La Land"
         },
         {
-            "domanda": "Quale film di Christopher Nolan racconta la storia di un mago ossessionato dal superare il suo rivale?",
+            "domanda": "Quale film di Christopher Nolan racconta la rivalità tra due illusionisti nella Londra di fine Ottocento?",
             "risposte": [
                 "Inception",
                 "Interstellar",

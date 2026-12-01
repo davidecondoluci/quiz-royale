@@ -2,12 +2,12 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Qual è il primo veicolo a motore prodotto in serie?",
+            "domanda": "Quale veicolo, brevettato nel 1886, è considerato la prima automobile moderna?",
             "risposte": [
-                "Ford Model T",
                 "Benz Patent-Motorwagen",
-                "Toyota Corolla",
-                "Volkswagen Beetle"
+                "Ford Model T",
+                "Fiat 3½ HP",
+                "Peugeot Type 3"
             ],
             "risposta_corretta": "Benz Patent-Motorwagen"
         },
@@ -42,21 +42,21 @@
             "risposta_corretta": "Ford"
         },
         {
-            "domanda": "Chi è l'attuale CEO di Tesla?",
+            "domanda": "Da quale inventore prende il nome la casa automobilistica Tesla?",
             "risposte": [
-                "Elon Musk",
-                "Jeff Bezos",
-                "Mark Zuckerberg",
-                "Tim Cook"
+                "Nikola Tesla",
+                "Thomas Edison",
+                "Alessandro Volta",
+                "Michael Faraday"
             ],
-            "risposta_corretta": "Elon Musk"
+            "risposta_corretta": "Nikola Tesla"
         },
         {
-            "domanda": "Quando è stata fondata la Ferrari?",
+            "domanda": "In che anno è stata prodotta la prima auto con il marchio Ferrari, la 125 S?",
             "risposte": [
-                "1939",
                 "1947",
-                "1955",
+                "1929",
+                "1952",
                 "1962"
             ],
             "risposta_corretta": "1947"
@@ -102,74 +102,74 @@
             "risposta_corretta": "Kiichiro Toyoda"
         },
         {
-            "domanda": "Quale è l'auto più venduta di tutti i tempi?",
+            "domanda": "Quale casa automobilistica ha come logo un tridente?",
             "risposte": [
-                "Toyota Corolla",
-                "Volkswagen Golf",
-                "Ford F-Series",
-                "Honda Civic"
+                "Maserati",
+                "Alfa Romeo",
+                "Lancia",
+                "Lamborghini"
             ],
-            "risposta_corretta": "Toyota Corolla"
+            "risposta_corretta": "Maserati"
         },
         {
-            "domanda": "Chi ha inventato il primo airbag funzionante?",
+            "domanda": "Quale casa automobilistica ha introdotto per prima, nel 1959, la cintura di sicurezza a tre punti?",
             "risposte": [
-                "General Motors",
                 "Volvo",
                 "Mercedes-Benz",
+                "Saab",
                 "Ford"
             ],
-            "risposta_corretta": "Mercedes-Benz"
+            "risposta_corretta": "Volvo"
         },
         {
-            "domanda": "Quale è stata la prima auto ad avere un sistema di navigazione GPS integrato?",
+            "domanda": "Cosa significa l'acronimo FIAT?",
             "risposte": [
-                "Toyota Prius",
-                "Honda Accord",
-                "Cadillac Seville",
-                "Ford Taurus"
+                "Fabbrica Italiana Automobili Torino",
+                "Federazione Italiana Automobili Torino",
+                "Fabbrica Industriale Automobili Torino",
+                "Fabbrica Italiana Autoveicoli Trasporti"
             ],
-            "risposta_corretta": "Honda Accord"
+            "risposta_corretta": "Fabbrica Italiana Automobili Torino"
         },
         {
-            "domanda": "Chi ha progettato la Ferrari Enzo?",
+            "domanda": "Chi ha disegnato la prima serie della Volkswagen Golf (1974)?",
             "risposte": [
-                "Enzo Ferrari",
+                "Giorgetto Giugiaro",
+                "Marcello Gandini",
+                "Sergio Pininfarina",
+                "Walter de Silva"
+            ],
+            "risposta_corretta": "Giorgetto Giugiaro"
+        },
+        {
+            "domanda": "Quale casa automobilistica chiama 'quattro' il proprio sistema di trazione integrale?",
+            "risposte": [
+                "Audi",
+                "BMW",
+                "Mercedes-Benz",
+                "Subaru"
+            ],
+            "risposta_corretta": "Audi"
+        },
+        {
+            "domanda": "Quale carrozzeria ha disegnato la Ferrari Testarossa?",
+            "risposte": [
                 "Pininfarina",
-                "Ferdinand Porsche",
-                "Giugiaro"
+                "Bertone",
+                "Italdesign",
+                "Zagato"
             ],
             "risposta_corretta": "Pininfarina"
         },
         {
-            "domanda": "Quale auto è stata introdotta con la tecnologia 'Quattro'?",
+            "domanda": "Quale Bugatti, presentata nel 2005, è stata la prima auto di serie a superare i 1000 CV?",
             "risposte": [
-                "BMW M3",
-                "Audi A8",
-                "Mercedes-Benz S-Class",
-                "Porsche 911"
+                "Veyron",
+                "Chiron",
+                "EB110",
+                "Divo"
             ],
-            "risposta_corretta": "Audi A8"
-        },
-        {
-            "domanda": "Chi ha disegnato la Ferrari Testarossa?",
-            "risposte": [
-                "Sergio Pininfarina",
-                "Enzo Ferrari",
-                "Marcello Gandini",
-                "Giorgetto Giugiaro"
-            ],
-            "risposta_corretta": "Marcello Gandini"
-        },
-        {
-            "domanda": "Quale automobile ha il record della velocità massima di produzione?",
-            "risposte": [
-                "Bugatti Veyron",
-                "Koenigsegg Agera RS",
-                "Hennessey Venom GT",
-                "SSC Tuatara"
-            ],
-            "risposta_corretta": "SSC Tuatara"
+            "risposta_corretta": "Veyron"
         },
         {
             "domanda": "Chi ha fondato la casa automobilistica 'Lamborghini'?",
@@ -202,34 +202,34 @@
             "risposta_corretta": "Rudolf Diesel"
         },
         {
-            "domanda": "Quale è stato il primo veicolo a guidatore centrale prodotto in serie?",
+            "domanda": "Quale supercar degli anni '90 è famosa per il posto di guida centrale con due passeggeri ai lati?",
             "risposte": [
                 "McLaren F1",
-                "Ferrari F40",
-                "Porsche 959",
-                "Lamborghini Countach"
+                "Ferrari F50",
+                "Bugatti EB110",
+                "Jaguar XJ220"
             ],
             "risposta_corretta": "McLaren F1"
         },
         {
             "domanda": "Chi ha disegnato la Lamborghini Miura?",
             "risposte": [
-                "Giorgetto Giugiaro",
                 "Marcello Gandini",
+                "Giorgetto Giugiaro",
                 "Sergio Pininfarina",
-                "Bertone"
+                "Leonardo Fioravanti"
             ],
             "risposta_corretta": "Marcello Gandini"
         },
         {
-            "domanda": "Quale auto è stata introdotta come 'la macchina più veloce del mondo' nel 1987?",
+            "domanda": "Quale Ferrari fu presentata nel 1987 per celebrare i 40 anni della casa di Maranello?",
             "risposte": [
-                "Ferrari F40",
-                "Porsche 959",
-                "Lamborghini Countach",
-                "Ferrari Testarossa"
+                "F40",
+                "F50",
+                "Testarossa",
+                "288 GTO"
             ],
-            "risposta_corretta": "Ferrari F40"
+            "risposta_corretta": "F40"
         },
         {
             "domanda": "Chi è stato il fondatore della casa automobilistica 'Pagani'?",
@@ -242,14 +242,14 @@
             "risposta_corretta": "Horacio Pagani"
         },
         {
-            "domanda": "Quale automobilista ha vinto più titoli di campione del mondo di Formula 1?",
+            "domanda": "In quale paese ha sede la casa automobilistica Škoda?",
             "risposte": [
-                "Michael Schumacher",
-                "Lewis Hamilton",
-                "Ayrton Senna",
-                "Sebastian Vettel"
+                "Repubblica Ceca",
+                "Polonia",
+                "Slovacchia",
+                "Ungheria"
             ],
-            "risposta_corretta": "Michael Schumacher"
+            "risposta_corretta": "Repubblica Ceca"
         },
         {
             "domanda": "Qual è stato il primo modello di auto prodotto dalla BMW?",
@@ -262,24 +262,24 @@
             "risposta_corretta": "BMW 3/15"
         },
         {
-            "domanda": "Chi ha inventato il sistema di iniezione diretta di carburante 'Direct Injection'?",
+            "domanda": "In quale comune ha sede la Lamborghini?",
             "risposte": [
-                "Bosch",
-                "Denso",
-                "Magneti Marelli",
-                "Delphi"
+                "Sant'Agata Bolognese",
+                "Maranello",
+                "Modena",
+                "Torino"
             ],
-            "risposta_corretta": "Bosch"
+            "risposta_corretta": "Sant'Agata Bolognese"
         },
         {
-            "domanda": "Quale auto è stata introdotta come 'la prima supercar ibrida'?",
+            "domanda": "Quale è stata la prima auto ibrida prodotta in grande serie, lanciata nel 1997?",
             "risposte": [
-                "Ferrari LaFerrari",
-                "Porsche 918 Spyder",
-                "McLaren P1",
-                "Bugatti Chiron"
+                "Toyota Prius",
+                "Honda Insight",
+                "Lexus RX 400h",
+                "Chevrolet Volt"
             ],
-            "risposta_corretta": "Ferrari LaFerrari"
+            "risposta_corretta": "Toyota Prius"
         },
         {
             "domanda": "Chi è stato il fondatore della casa automobilistica 'Bentley'?",
@@ -292,14 +292,14 @@
             "risposta_corretta": "Walter Owen Bentley"
         },
         {
-            "domanda": "Quale è stata la prima auto a superare la velocità di 100 mph (160 km/h)?",
+            "domanda": "Quale casa automobilistica produce i modelli 'Giulia' e 'Stelvio'?",
             "risposte": [
-                "Mercedes-Simplex 60 hp",
-                "Daimler Stahlradwagen",
-                "Ford Model T",
-                "Oldsmobile Curved Dash"
+                "Alfa Romeo",
+                "Lancia",
+                "Maserati",
+                "Fiat"
             ],
-            "risposta_corretta": "Mercedes-Simplex 60 hp"
+            "risposta_corretta": "Alfa Romeo"
         }
     ]
 }

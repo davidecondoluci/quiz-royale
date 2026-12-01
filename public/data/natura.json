@@ -22,14 +22,14 @@
             "risposta_corretta": "Aurora boreale"
         },
         {
-            "domanda": "Quale di questi ecosistemi non contiene alberi?",
+            "domanda": "Come si chiama la vegetazione di arbusti sempreverdi (lentisco, mirto, corbezzolo) tipica delle coste italiane?",
             "risposte": [
-                "Foresta pluviale",
-                "Savana",
-                "Deserto",
-                "Tundra"
+                "Macchia mediterranea",
+                "Taiga",
+                "Steppa",
+                "Savana"
             ],
-            "risposta_corretta": "Deserto"
+            "risposta_corretta": "Macchia mediterranea"
         },
         {
             "domanda": "Quale di queste rocce è di origine sedimentaria?",
@@ -62,14 +62,14 @@
             "risposta_corretta": "Muffa"
         },
         {
-            "domanda": "Quale di queste forze non contribuisce all'erosione del suolo?",
+            "domanda": "Quale agente naturale ha scavato le valli a U tipiche delle Alpi?",
             "risposte": [
-                "Acqua",
+                "Ghiacciai",
+                "Fiumi",
                 "Vento",
-                "Ghiaccio",
-                "Calore"
+                "Onde del mare"
             ],
-            "risposta_corretta": "Calore"
+            "risposta_corretta": "Ghiacciai"
         },
         {
             "domanda": "Quale di questi periodi geologici è il più recente?",
@@ -82,34 +82,34 @@
             "risposta_corretta": "Cenozoico"
         },
         {
-            "domanda": "Quale di questi organismi è fotosintetico?",
+            "domanda": "Quale di questi organismi NON è in grado di fare la fotosintesi?",
             "risposte": [
                 "Fungo",
                 "Alga",
                 "Felce",
-                "Batterio"
+                "Muschio"
             ],
-            "risposta_corretta": "Alga"
+            "risposta_corretta": "Fungo"
         },
         {
-            "domanda": "Quale di queste foreste è la più grande al mondo?",
+            "domanda": "Qual è la foresta pluviale tropicale più grande del mondo?",
             "risposte": [
-                "Amazzonica",
-                "Boreale",
-                "Conifera",
-                "Pluviale"
+                "Foresta amazzonica",
+                "Foresta del Congo",
+                "Foresta del Borneo",
+                "Foresta di Daintree"
             ],
-            "risposta_corretta": "Amazzonica"
+            "risposta_corretta": "Foresta amazzonica"
         },
         {
-            "domanda": "Quale di questi animali è il più veloce in terra?",
+            "domanda": "Come si chiama il trasporto del polline da un fiore all'altro?",
             "risposte": [
-                "Ghepardo",
-                "Leone",
-                "Elefante",
-                "Struzzo"
+                "Impollinazione",
+                "Germinazione",
+                "Traspirazione",
+                "Disseminazione"
             ],
-            "risposta_corretta": "Ghepardo"
+            "risposta_corretta": "Impollinazione"
         },
         {
             "domanda": "Quale di questi fenomeni atmosferici è caratterizzato da forti venti e piogge torrenziali?",
@@ -142,12 +142,12 @@
             "risposta_corretta": "Diamante"
         },
         {
-            "domanda": "Quale di questi gas è responsabile dell'effetto serra?",
+            "domanda": "Qual è il principale gas serra prodotto dalla combustione dei combustibili fossili?",
             "risposte": [
                 "Ossigeno",
                 "Azoto",
                 "Anidride carbonica",
-                "Metano"
+                "Argon"
             ],
             "risposta_corretta": "Anidride carbonica"
         },
@@ -192,32 +192,32 @@
             "risposta_corretta": "Escherichia coli"
         },
         {
-            "domanda": "Quale di queste foreste ospita la maggior biodiversità di specie vegetali e animali?",
+            "domanda": "Quale foresta delle regioni fredde dell'emisfero nord è dominata dalle conifere?",
             "risposte": [
-                "Amazzonica",
-                "Boreale",
-                "Conifera",
-                "Pluviale"
+                "Taiga",
+                "Macchia mediterranea",
+                "Savana",
+                "Foresta pluviale"
             ],
-            "risposta_corretta": "Amazzonica"
+            "risposta_corretta": "Taiga"
         },
         {
-            "domanda": "Quale di questi animali è il più grande insetto volante?",
+            "domanda": "Come si chiama la trasformazione di un bruco in farfalla?",
             "risposte": [
-                "Farfalla monarca",
-                "Scarabeo stercorario",
-                "Libellula gigante",
-                "Locusta migratoria"
+                "Metamorfosi",
+                "Muta",
+                "Mitosi",
+                "Germinazione"
             ],
-            "risposta_corretta": "Libellula gigante"
+            "risposta_corretta": "Metamorfosi"
         },
         {
             "domanda": "Quale di questi fenomeni naturali è causato dal movimento delle placche tettoniche?",
             "risposte": [
                 "Terremoti",
-                "Vulcani",
                 "Maree",
-                "Uragani"
+                "Uragani",
+                "Aurore polari"
             ],
             "risposta_corretta": "Terremoti"
         },
@@ -236,10 +236,10 @@
             "risposte": [
                 "Granito",
                 "Calcare",
-                "Scisto",
+                "Basalto",
                 "Marmo"
             ],
-            "risposta_corretta": "Scisto"
+            "risposta_corretta": "Marmo"
         },
         {
             "domanda": "Quale di questi gas è essenziale per la respirazione cellulare?",
@@ -252,22 +252,22 @@
             "risposta_corretta": "Ossigeno"
         },
         {
-            "domanda": "Quale di questi organismi è un predatore?",
+            "domanda": "Come si chiamano gli organismi che producono da sé il proprio nutrimento, alla base della catena alimentare?",
             "risposte": [
-                "Leone",
-                "Zebra",
-                "Aquila",
-                "Serpente"
+                "Produttori",
+                "Consumatori",
+                "Decompositori",
+                "Predatori"
             ],
-            "risposta_corretta": "Leone"
+            "risposta_corretta": "Produttori"
         },
         {
-            "domanda": "Quale di queste correnti oceaniche è la più potente?",
+            "domanda": "Quale corrente oceanica rende più mite il clima dell'Europa nord-occidentale?",
             "risposte": [
                 "Corrente del Golfo",
                 "Corrente delle Canarie",
-                "Corrente Kuroshio",
-                "Corrente del Perù"
+                "Corrente di Humboldt",
+                "Corrente del Labrador"
             ],
             "risposta_corretta": "Corrente del Golfo"
         },
@@ -282,24 +282,24 @@
             "risposta_corretta": "Mesozoico"
         },
         {
-            "domanda": "Quale di questi organismi è un fungo?",
+            "domanda": "Quale parte del fungo, formata da filamenti sotterranei, assorbe i nutrienti?",
             "risposte": [
-                "Quercia",
-                "Escherichia coli",
-                "Muffa",
-                "Balena"
+                "Micelio",
+                "Cappello",
+                "Lamelle",
+                "Gambo"
             ],
-            "risposta_corretta": "Muffa"
+            "risposta_corretta": "Micelio"
         },
         {
-            "domanda": "Quale di queste foreste è considerata un polmone verde del pianeta?",
+            "domanda": "Come si chiama il processo con cui le piante rilasciano vapore acqueo attraverso le foglie?",
             "risposte": [
-                "Amazzonica",
-                "Boreale",
-                "Conifera",
-                "Pluviale"
+                "Traspirazione",
+                "Fotosintesi",
+                "Impollinazione",
+                "Germinazione"
             ],
-            "risposta_corretta": "Amazzonica"
+            "risposta_corretta": "Traspirazione"
         }
     ]
 }

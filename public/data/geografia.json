@@ -12,14 +12,14 @@
             "risposta_corretta": "Roma"
         },
         {
-            "domanda": "Qual è il fiume più lungo del mondo?",
+            "domanda": "Qual è il fiume più lungo d'Italia?",
             "risposte": [
-                "Nilo",
-                "Amazzonia",
-                "Yangtze",
-                "Mississippi"
+                "Po",
+                "Tevere",
+                "Adige",
+                "Arno"
             ],
-            "risposta_corretta": "Amazzonia"
+            "risposta_corretta": "Po"
         },
         {
             "domanda": "Qual è il monte più alto del mondo?",
@@ -52,24 +52,24 @@
             "risposta_corretta": "Parigi"
         },
         {
-            "domanda": "Qual è il lago più grande del mondo?",
+            "domanda": "Quale lago, nonostante il nome, è il più esteso del mondo?",
             "risposte": [
-                "Lago Vittoria",
-                "Lago Superiore",
                 "Mar Caspio",
-                "Lago Michigan"
+                "Mar Morto",
+                "Lago Superiore",
+                "Lago Vittoria"
             ],
             "risposta_corretta": "Mar Caspio"
         },
         {
-            "domanda": "Quale città è conosciuta come la 'Città della Canzone'?",
+            "domanda": "Quale stretto separa la Sicilia dalla Calabria?",
             "risposte": [
-                "Vienna",
-                "Parigi",
-                "New York",
-                "Napoli"
+                "Stretto di Messina",
+                "Stretto di Gibilterra",
+                "Stretto di Bonifacio",
+                "Canale d'Otranto"
             ],
-            "risposta_corretta": "Napoli"
+            "risposta_corretta": "Stretto di Messina"
         },
         {
             "domanda": "Qual è il paese più grande del mondo per superficie?",
@@ -112,24 +112,24 @@
             "risposta_corretta": "Canberra"
         },
         {
-            "domanda": "Qual è il deserto più grande del mondo?",
+            "domanda": "Qual è il deserto caldo più esteso del mondo?",
             "risposte": [
-                "Deserto del Gobi",
                 "Deserto del Sahara",
+                "Deserto del Gobi",
                 "Deserto del Kalahari",
-                "Deserto del Namib"
+                "Deserto arabico"
             ],
             "risposta_corretta": "Deserto del Sahara"
         },
         {
-            "domanda": "Qual è la città più popolosa del mondo?",
+            "domanda": "Quale stato è interamente circondato dal territorio del Sudafrica?",
             "risposte": [
-                "New York",
-                "Tokyo",
-                "Mumbai",
-                "Shanghai"
+                "Lesotho",
+                "Eswatini",
+                "Botswana",
+                "Namibia"
             ],
-            "risposta_corretta": "Tokyo"
+            "risposta_corretta": "Lesotho"
         },
         {
             "domanda": "Quale fiume attraversa Londra?",
@@ -142,11 +142,11 @@
             "risposta_corretta": "Tamesi"
         },
         {
-            "domanda": "Quale mare bagna l'Italia a est?",
+            "domanda": "Quale mare bagna la costa orientale dell'Italia da Trieste a Otranto?",
             "risposte": [
+                "Mar Adriatico",
                 "Mar Ligure",
                 "Mar Tirreno",
-                "Mar Adriatico",
                 "Mar Ionio"
             ],
             "risposta_corretta": "Mar Adriatico"
@@ -224,12 +224,12 @@
         {
             "domanda": "Qual è la capitale dell'Egitto?",
             "risposte": [
-                "Cairo",
+                "Il Cairo",
                 "Alessandria",
                 "Luxor",
                 "Giza"
             ],
-            "risposta_corretta": "Cairo"
+            "risposta_corretta": "Il Cairo"
         },
         {
             "domanda": "Quale catena montuosa separa l'Europa dall'Asia?",
@@ -252,24 +252,24 @@
             "risposta_corretta": "Brasilia"
         },
         {
-            "domanda": "Qual è la lingua ufficiale del Messico?",
+            "domanda": "Qual è la lingua più parlata in Messico?",
             "risposte": [
+                "Spagnolo",
                 "Inglese",
                 "Francese",
-                "Portoghese",
-                "Spagnolo"
+                "Portoghese"
             ],
             "risposta_corretta": "Spagnolo"
         },
         {
-            "domanda": "Quale paese ha la maggiore popolazione?",
+            "domanda": "In quale paese si trova la città di Marrakech?",
             "risposte": [
-                "Stati Uniti",
-                "India",
-                "Cina",
-                "Indonesia"
+                "Marocco",
+                "Algeria",
+                "Tunisia",
+                "Egitto"
             ],
-            "risposta_corretta": "Cina"
+            "risposta_corretta": "Marocco"
         },
         {
             "domanda": "Quale città è conosciuta come la 'Grande Mela'?",
@@ -292,12 +292,12 @@
             "risposta_corretta": "Mosca"
         },
         {
-            "domanda": "Quale stato italiano è conosciuto come la 'Repubblica dei Dogi'?",
+            "domanda": "Quale antica repubblica marinara era detta 'la Serenissima'?",
             "risposte": [
                 "Venezia",
                 "Genova",
                 "Pisa",
-                "Napoli"
+                "Amalfi"
             ],
             "risposta_corretta": "Venezia"
         }

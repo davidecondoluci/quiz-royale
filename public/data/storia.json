@@ -2,12 +2,12 @@
     "playerImage": "/img/player_sword.webp",
     "questions": [
         {
-            "domanda": "Quale evento segnò la fine della Prima Guerra Mondiale?",
+            "domanda": "Quale trattato di pace del 1919 fu imposto alla Germania dopo la Prima guerra mondiale?",
             "risposte": [
                 "Trattato di Versailles",
-                "Pace di Westphalia",
+                "Pace di Westfalia",
                 "Conferenza di Yalta",
-                "Accordo di Monaco"
+                "Accordi di Monaco"
             ],
             "risposta_corretta": "Trattato di Versailles"
         },
@@ -32,14 +32,14 @@
             "risposta_corretta": "1789"
         },
         {
-            "domanda": "Qual è stato il risultato della Battaglia di Stalingrado?",
+            "domanda": "Quale fu l'esito della Battaglia di Stalingrado (1942-1943)?",
             "risposte": [
-                "Vittoria dell'Asse",
-                "Vittoria degli Alleati",
+                "Vittoria sovietica",
+                "Vittoria tedesca",
                 "Stallo",
-                "Cessate il fuoco"
+                "Armistizio"
             ],
-            "risposta_corretta": "Vittoria degli Alleati"
+            "risposta_corretta": "Vittoria sovietica"
         },
         {
             "domanda": "Chi era il leader della Germania nazista durante la Seconda Guerra Mondiale?",
@@ -62,7 +62,7 @@
             "risposta_corretta": "Filadelfia"
         },
         {
-            "domanda": "Chi ha scoperto l'America?",
+            "domanda": "Chi guidò la spedizione che nel 1492 raggiunse le Americhe per conto della Spagna?",
             "risposte": [
                 "Cristoforo Colombo",
                 "Amerigo Vespucci",
@@ -72,12 +72,12 @@
             "risposta_corretta": "Cristoforo Colombo"
         },
         {
-            "domanda": "Qual è stata la causa principale della Guerra Civile Americana?",
+            "domanda": "Qual è stata la causa principale della Guerra di secessione americana?",
             "risposte": [
                 "La schiavitù",
                 "La tassazione senza rappresentanza",
-                "Le dispute territoriali",
-                "Le tensioni politiche"
+                "L'acquisto della Louisiana",
+                "La guerra con il Messico"
             ],
             "risposta_corretta": "La schiavitù"
         },
@@ -92,22 +92,22 @@
             "risposta_corretta": "Cleopatra"
         },
         {
-            "domanda": "Qual era la capitale dell'Impero Romano d'Occidente prima della sua caduta?",
+            "domanda": "Quale città era la capitale dell'Impero romano d'Occidente al momento della sua caduta nel 476?",
             "risposte": [
+                "Ravenna",
                 "Roma",
-                "Costantinopoli",
-                "Atene",
-                "Cartagine"
+                "Milano",
+                "Costantinopoli"
             ],
-            "risposta_corretta": "Roma"
+            "risposta_corretta": "Ravenna"
         },
         {
-            "domanda": "Qual è stata la dinastia regnante in Inghilterra durante il Rinascimento inglese?",
+            "domanda": "A quale dinastia apparteneva la regina Elisabetta I d'Inghilterra?",
             "risposte": [
                 "Tudor",
                 "Stuart",
                 "Plantageneti",
-                "Hanoveriani"
+                "Hannover"
             ],
             "risposta_corretta": "Tudor"
         },
@@ -142,22 +142,22 @@
             "risposta_corretta": "7 dicembre 1941"
         },
         {
-            "domanda": "Quale evento segna l'inizio del Medioevo?",
+            "domanda": "In quale anno Carlo Magno fu incoronato imperatore a Roma?",
             "risposte": [
-                "La scoperta dell'America",
-                "La caduta dell'Impero Romano d'Occidente",
-                "La Riforma Protestante",
-                "La Guerra dei Cent'Anni"
+                "800",
+                "768",
+                "814",
+                "962"
             ],
-            "risposta_corretta": "La caduta dell'Impero Romano d'Occidente"
+            "risposta_corretta": "800"
         },
         {
-            "domanda": "Quando è stata fondata l'antica città di Roma?",
+            "domanda": "Secondo la tradizione, in quale anno fu fondata Roma?",
             "risposte": [
                 "753 a.C.",
                 "509 a.C.",
                 "1000 a.C.",
-                "200 a.C."
+                "476 a.C."
             ],
             "risposta_corretta": "753 a.C."
         },
@@ -182,44 +182,44 @@
             "risposta_corretta": "Zhu Yuanzhang"
         },
         {
-            "domanda": "Quale evento segnò l'inizio della Rivoluzione Industriale in Gran Bretagna?",
+            "domanda": "In quale paese ebbe inizio la Rivoluzione industriale nel XVIII secolo?",
             "risposte": [
-                "L'invenzione della macchina a vapore",
-                "La Rivoluzione Francese",
-                "La scoperta dell'elettricità",
-                "La fondazione dell'Impero britannico"
+                "Gran Bretagna",
+                "Francia",
+                "Germania",
+                "Stati Uniti"
             ],
-            "risposta_corretta": "L'invenzione della macchina a vapore"
+            "risposta_corretta": "Gran Bretagna"
         },
         {
-            "domanda": "Chi fu il principale artefice dell'Unità d'Italia?",
+            "domanda": "Chi guidò la Spedizione dei Mille nel 1860?",
             "risposte": [
                 "Giuseppe Garibaldi",
                 "Camillo Benso di Cavour",
-                "Vittorio Emanuele II",
-                "Giuseppe Mazzini"
+                "Giuseppe Mazzini",
+                "Vittorio Emanuele II"
             ],
-            "risposta_corretta": "Camillo Benso di Cavour"
+            "risposta_corretta": "Giuseppe Garibaldi"
         },
         {
-            "domanda": "Chi ha guidato la Rivoluzione Russa del 1917?",
+            "domanda": "Chi guidò i bolscevichi nella Rivoluzione d'ottobre del 1917?",
             "risposte": [
                 "Vladimir Lenin",
                 "Joseph Stalin",
-                "Leon Trotsky",
+                "Nicola II",
                 "Nikita Khrushchev"
             ],
             "risposta_corretta": "Vladimir Lenin"
         },
         {
-            "domanda": "Qual è stato il risultato della Guerra dei Cent'Anni?",
+            "domanda": "Quale regno uscì vincitore dalla Guerra dei Cent'anni?",
             "risposte": [
-                "Vittoria dell'Inghilterra",
-                "Vittoria della Francia",
-                "Stallo",
-                "Conflitto risolto da trattati di pace"
+                "Francia",
+                "Inghilterra",
+                "Scozia",
+                "Castiglia"
             ],
-            "risposta_corretta": "Conflitto risolto da trattati di pace"
+            "risposta_corretta": "Francia"
         },
         {
             "domanda": "Chi è stato il primo imperatore romano?",
@@ -232,22 +232,22 @@
             "risposta_corretta": "Augusto"
         },
         {
-            "domanda": "Quale evento ha segnato la fine dell'Impero Ottomano?",
+            "domanda": "Chi fondò la Repubblica di Turchia nel 1923, dopo la fine dell'Impero ottomano?",
             "risposte": [
-                "Trattato di Versailles",
-                "Trattato di Sèvres",
-                "Pace di Westphalia",
-                "Accordo di Monaco"
+                "Mustafa Kemal Atatürk",
+                "Enver Pascià",
+                "İsmet İnönü",
+                "Solimano il Magnifico"
             ],
-            "risposta_corretta": "Trattato di Sèvres"
+            "risposta_corretta": "Mustafa Kemal Atatürk"
         },
         {
-            "domanda": "Chi era il famoso esploratore portoghese che circumnavigò la Terra?",
+            "domanda": "Quale navigatore portoghese guidò la prima spedizione di circumnavigazione del globo (1519-1522)?",
             "risposte": [
                 "Ferdinando Magellano",
                 "Vasco da Gama",
-                "Amerigo Vespucci",
-                "Henry Hudson"
+                "Bartolomeu Dias",
+                "Pedro Álvares Cabral"
             ],
             "risposta_corretta": "Ferdinando Magellano"
         },
@@ -262,44 +262,44 @@
             "risposta_corretta": "Atene"
         },
         {
-            "domanda": "Qual era la principale causa della Rivoluzione Americana?",
+            "domanda": "Come è passato alla storia l'episodio del 1773 in cui i coloni americani gettarono in mare il tè britannico?",
             "risposte": [
-                "La tassazione senza rappresentanza",
-                "La ribellione dei coloni",
-                "La conquista della Nuova Inghilterra",
-                "L'intervento straniero"
+                "Boston Tea Party",
+                "Massacro di Boston",
+                "Battaglia di Lexington",
+                "Stamp Act"
             ],
-            "risposta_corretta": "La tassazione senza rappresentanza"
+            "risposta_corretta": "Boston Tea Party"
         },
         {
             "domanda": "Qual era il nome della politica di segregazione razziale in Sudafrica?",
             "risposte": [
                 "Apartheid",
                 "Jim Crow",
-                "Segregazione",
-                "Distinzione"
+                "Lebensraum",
+                "Glasnost"
             ],
             "risposta_corretta": "Apartheid"
         },
         {
-            "domanda": "Chi era il leader della resistenza francese durante la Seconda Guerra Mondiale?",
+            "domanda": "Chi guidò la Francia libera dall'esilio a Londra durante la Seconda guerra mondiale?",
             "risposte": [
                 "Charles de Gaulle",
                 "Philippe Pétain",
-                "Henri Philippe Pétain",
-                "Jean Moulin"
+                "Jean Moulin",
+                "Pierre Laval"
             ],
             "risposta_corretta": "Charles de Gaulle"
         },
         {
-            "domanda": "Qual è stato il principale obiettivo delle Crociate?",
+            "domanda": "Quale città era l'obiettivo principale della Prima crociata?",
             "risposte": [
-                "Riconquistare Gerusalemme",
-                "Espandere l'influenza cristiana",
-                "Conquistare l'Egitto",
-                "Accumulare ricchezze"
+                "Gerusalemme",
+                "Costantinopoli",
+                "Il Cairo",
+                "Damasco"
             ],
-            "risposta_corretta": "Riconquistare Gerusalemme"
+            "risposta_corretta": "Gerusalemme"
         }
     ]
 }

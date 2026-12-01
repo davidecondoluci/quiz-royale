@@ -2,17 +2,17 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Qual è il nome completo del personaggio principale di 'Breaking Bad'?",
+            "domanda": "In quale serie TV i membri della famiglia Roy si contendono il controllo del colosso mediatico Waystar Royco?",
             "risposte": [
-                "Walter White",
-                "Jesse Pinkman",
-                "Saul Goodman",
-                "Hank Schrader"
+                "Succession",
+                "Billions",
+                "Industry",
+                "Dallas"
             ],
-            "risposta_corretta": "Walter White"
+            "risposta_corretta": "Succession"
         },
         {
-            "domanda": "In quale città è ambientata la serie 'Friends'?",
+            "domanda": "In quale città è ambientata la serie \"Friends\"?",
             "risposte": [
                 "Los Angeles",
                 "New York",
@@ -22,7 +22,7 @@
             "risposta_corretta": "New York"
         },
         {
-            "domanda": "Quale attore interpreta il ruolo di Sherlock Holmes nella serie 'Sherlock' della BBC?",
+            "domanda": "Quale attore interpreta il ruolo di Sherlock Holmes nella serie \"Sherlock\" della BBC?",
             "risposte": [
                 "Robert Downey Jr.",
                 "Benedict Cumberbatch",
@@ -32,7 +32,7 @@
             "risposta_corretta": "Benedict Cumberbatch"
         },
         {
-            "domanda": "Qual è il nome della città immaginaria in cui è ambientata 'Stranger Things'?",
+            "domanda": "Qual è il nome della città immaginaria in cui è ambientata \"Stranger Things\"?",
             "risposte": [
                 "Springfield",
                 "Hawkins",
@@ -42,17 +42,17 @@
             "risposta_corretta": "Hawkins"
         },
         {
-            "domanda": "Qual è il nome del trono conteso nella serie 'Game of Thrones'?",
+            "domanda": "Come si chiama il pub dove si ritrovano i protagonisti di \"How I Met Your Mother\"?",
             "risposte": [
-                "Trono di Spade",
-                "Trono di Diamante",
-                "Trono di Fuoco",
-                "Trono di Ghiaccio"
+                "MacLaren's",
+                "Central Perk",
+                "Paddy's Pub",
+                "Moe's"
             ],
-            "risposta_corretta": "Trono di Spade"
+            "risposta_corretta": "MacLaren's"
         },
         {
-            "domanda": "In quale anno è stata trasmessa la prima stagione di 'The Sopranos'?",
+            "domanda": "In quale anno è stata trasmessa la prima stagione de \"I Soprano\"?",
             "risposte": [
                 "1999",
                 "2001",
@@ -62,7 +62,7 @@
             "risposta_corretta": "1999"
         },
         {
-            "domanda": "Chi è l'assassino nella prima stagione di 'True Detective'?",
+            "domanda": "Chi è l'assassino nella prima stagione di \"True Detective\"?",
             "risposte": [
                 "Rust Cohle",
                 "Marty Hart",
@@ -72,17 +72,17 @@
             "risposta_corretta": "Errol Childress"
         },
         {
-            "domanda": "Quale serie TV è ambientata a Westeros?",
+            "domanda": "In quale serie TV sudcoreana alcune persone piene di debiti partecipano a giochi per bambini dall'esito mortale per vincere un enorme premio in denaro?",
             "risposte": [
-                "Vikings",
-                "Game of Thrones",
-                "The Witcher",
-                "Merlin"
+                "Squid Game",
+                "Alice in Borderland",
+                "Black Mirror",
+                "Sweet Home"
             ],
-            "risposta_corretta": "Game of Thrones"
+            "risposta_corretta": "Squid Game"
         },
         {
-            "domanda": "Quale serie TV segue le vicende di un pubblicitario negli anni '60?",
+            "domanda": "Quale serie TV segue le vicende di un pubblicitario di New York negli anni '60?",
             "risposte": [
                 "Mad Men",
                 "Suits",
@@ -92,7 +92,7 @@
             "risposta_corretta": "Mad Men"
         },
         {
-            "domanda": "Quale personaggio di 'Friends' è un paleontologo?",
+            "domanda": "Quale personaggio di \"Friends\" è un paleontologo?",
             "risposte": [
                 "Ross Geller",
                 "Chandler Bing",
@@ -112,7 +112,7 @@
             "risposta_corretta": "Orange Is the New Black"
         },
         {
-            "domanda": "Chi interpreta Walter White in 'Breaking Bad'?",
+            "domanda": "Chi interpreta Walter White in \"Breaking Bad\"?",
             "risposte": [
                 "Bryan Cranston",
                 "Aaron Paul",
@@ -142,24 +142,24 @@
             "risposta_corretta": "The Big Bang Theory"
         },
         {
-            "domanda": "Qual è il nome dell'alieno protagonista della serie 'Doctor Who'?",
+            "domanda": "Come si chiama l'alieno protagonista della serie \"Doctor Who\"?",
             "risposte": [
-                "The Doctor",
-                "The Master",
-                "The Professor",
-                "The Traveler"
+                "Il Dottore",
+                "Il Maestro",
+                "Il Professore",
+                "Il Viaggiatore"
             ],
-            "risposta_corretta": "The Doctor"
+            "risposta_corretta": "Il Dottore"
         },
         {
-            "domanda": "Quale serie TV è basata sui libri di George R.R. Martin?",
+            "domanda": "Quale serie TV racconta le vicende di una famiglia di gangster di Birmingham negli anni successivi alla Prima guerra mondiale?",
             "risposte": [
-                "The Expanse",
-                "Game of Thrones",
-                "His Dark Materials",
-                "The Witcher"
+                "Peaky Blinders",
+                "Boardwalk Empire",
+                "Gangs of London",
+                "Taboo"
             ],
-            "risposta_corretta": "Game of Thrones"
+            "risposta_corretta": "Peaky Blinders"
         },
         {
             "domanda": "Quale serie TV segue le vicende di un gruppo di sopravvissuti in un mondo post-apocalittico infestato da zombie?",
@@ -172,7 +172,7 @@
             "risposta_corretta": "The Walking Dead"
         },
         {
-            "domanda": "Quale attore interpreta il ruolo di Tyrion Lannister in 'Game of Thrones'?",
+            "domanda": "Quale attore interpreta il ruolo di Tyrion Lannister in \"Il Trono di Spade\"?",
             "risposte": [
                 "Sean Bean",
                 "Peter Dinklage",
@@ -192,17 +192,17 @@
             "risposta_corretta": "Sons of Anarchy"
         },
         {
-            "domanda": "Qual è il nome della scuola di magia frequentata dai protagonisti di 'Buffy l'ammazzavampiri'?",
+            "domanda": "Come si chiama il liceo frequentato dalla protagonista di \"Buffy l'ammazzavampiri\"?",
             "risposte": [
                 "Sunnydale High",
-                "Hogwarts",
-                "Salem Academy",
+                "West Beverly High",
+                "Rydell High",
                 "Mystic Falls High"
             ],
             "risposta_corretta": "Sunnydale High"
         },
         {
-            "domanda": "In quale serie TV i protagonisti viaggiano attraverso diverse epoche storiche per salvare il mondo?",
+            "domanda": "In quale serie TV una squadra viaggia nel passato con una macchina del tempo per impedire che la storia degli Stati Uniti venga alterata?",
             "risposte": [
                 "Timeless",
                 "Stranger Things",
@@ -212,7 +212,7 @@
             "risposta_corretta": "Timeless"
         },
         {
-            "domanda": "Quale serie TV segue le vicende di una famiglia disfunzionale che gestisce un motel fatiscente?",
+            "domanda": "Quale serie TV racconta di una ricca famiglia caduta in rovina che è costretta a trasferirsi in un motel di una sperduta cittadina?",
             "risposte": [
                 "Schitt's Creek",
                 "Arrested Development",
@@ -222,14 +222,14 @@
             "risposta_corretta": "Schitt's Creek"
         },
         {
-            "domanda": "In quale serie TV compare il personaggio di Eleven?",
+            "domanda": "In quale serie TV spagnola una banda guidata dal Professore assalta la Zecca di Stato di Madrid?",
             "risposte": [
-                "Dark",
-                "Stranger Things",
-                "The OA",
-                "Black Mirror"
+                "La casa di carta",
+                "Élite",
+                "Narcos",
+                "Dark"
             ],
-            "risposta_corretta": "Stranger Things"
+            "risposta_corretta": "La casa di carta"
         },
         {
             "domanda": "Quale serie TV segue le indagini di una squadra speciale dell'FBI che analizza il comportamento criminale?",
@@ -242,27 +242,27 @@
             "risposta_corretta": "Criminal Minds"
         },
         {
-            "domanda": "In quale serie TV compare il personaggio di Don Draper?",
+            "domanda": "Quale serie TV è ambientata negli uffici della Dunder Mifflin di Scranton?",
             "risposte": [
-                "The Sopranos",
-                "Mad Men",
-                "Breaking Bad",
-                "Better Call Saul"
+                "The Office",
+                "Parks and Recreation",
+                "Brooklyn Nine-Nine",
+                "Scrubs"
             ],
-            "risposta_corretta": "Mad Men"
+            "risposta_corretta": "The Office"
         },
         {
-            "domanda": "Qual è il nome dell'isola su cui si svolge la serie 'Lost'?",
+            "domanda": "In quale serie TV i sopravvissuti del volo Oceanic 815 si ritrovano su un'isola misteriosa?",
             "risposte": [
-                "Isola di Fraser",
-                "Isola di Sorna",
-                "Isola di Ellis",
-                "Isola Misteriosa"
+                "Lost",
+                "Manifest",
+                "The Leftovers",
+                "Fringe"
             ],
-            "risposta_corretta": "Isola Misteriosa"
+            "risposta_corretta": "Lost"
         },
         {
-            "domanda": "Quale serie TV segue le vicende di una famiglia moderna e mista?",
+            "domanda": "In quale serie TV compaiono i personaggi di Phil Dunphy e Jay Pritchett?",
             "risposte": [
                 "Full House",
                 "The Middle",
@@ -282,7 +282,7 @@
             "risposta_corretta": "Gilmore Girls"
         },
         {
-            "domanda": "Quale serie TV segue le vicende di un gruppo di studenti di liceo a Beverly Hills?",
+            "domanda": "Quale serie TV degli anni '90 segue le vicende dei gemelli Brandon e Brenda Walsh?",
             "risposte": [
                 "Beverly Hills, 90210",
                 "The O.C.",
@@ -292,12 +292,12 @@
             "risposta_corretta": "Beverly Hills, 90210"
         },
         {
-            "domanda": "Quale serie TV britannica racconta la storia della famiglia reale inglese dalla seconda guerra mondiale ad oggi?",
+            "domanda": "Quale serie TV britannica racconta il regno della regina Elisabetta II?",
             "risposte": [
                 "Downton Abbey",
                 "The Crown",
                 "Victoria",
-                "Peaky Blinders"
+                "The Tudors"
             ],
             "risposta_corretta": "The Crown"
         }

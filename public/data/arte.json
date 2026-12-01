@@ -12,22 +12,22 @@
             "risposta_corretta": "Leonardo da Vinci"
         },
         {
-            "domanda": "Qual è il periodo artistico di Pablo Picasso?",
+            "domanda": "Chi ha affrescato \"La scuola di Atene\" nelle Stanze Vaticane?",
             "risposte": [
-                "Cubismo",
-                "Rinascimento",
-                "Neoclassicismo",
-                "Barocco"
+                "Raffaello Sanzio",
+                "Perugino",
+                "Pinturicchio",
+                "Giotto"
             ],
-            "risposta_corretta": "Cubismo"
+            "risposta_corretta": "Raffaello Sanzio"
         },
         {
-            "domanda": "Chi ha scolpito il David?",
+            "domanda": "Chi ha scolpito il David conservato alla Galleria dell'Accademia di Firenze?",
             "risposte": [
                 "Michelangelo",
-                "Bernini",
-                "Canova",
-                "Donatello"
+                "Benvenuto Cellini",
+                "Antonio Canova",
+                "Giambologna"
             ],
             "risposta_corretta": "Michelangelo"
         },
@@ -42,17 +42,17 @@
             "risposta_corretta": "Madrid"
         },
         {
-            "domanda": "Quale artista è famoso per il suo periodo blu?",
+            "domanda": "Chi ha affrescato la Cappella degli Scrovegni a Padova?",
             "risposte": [
-                "Vincent van Gogh",
-                "Claude Monet",
-                "Pablo Picasso",
-                "Salvador Dalí"
+                "Giotto",
+                "Cimabue",
+                "Duccio di Buoninsegna",
+                "Masaccio"
             ],
-            "risposta_corretta": "Pablo Picasso"
+            "risposta_corretta": "Giotto"
         },
         {
-            "domanda": "Chi ha dipinto 'La notte stellata'?",
+            "domanda": "Chi ha dipinto \"La notte stellata\"?",
             "risposte": [
                 "Edvard Munch",
                 "Paul Cézanne",
@@ -72,27 +72,27 @@
             "risposta_corretta": "Città del Vaticano"
         },
         {
-            "domanda": "Quale movimento artistico è noto per l'uso del chiaroscuro?",
+            "domanda": "Quale stile artistico, diffuso tra il Seicento e il primo Settecento, è caratterizzato da teatralità, movimento e forti contrasti di luce?",
             "risposte": [
-                "Surrealismo",
-                "Impressionismo",
-                "Cubismo",
-                "Barocco"
+                "Barocco",
+                "Rinascimento",
+                "Neoclassicismo",
+                "Romanticismo"
             ],
             "risposta_corretta": "Barocco"
         },
         {
-            "domanda": "Chi ha dipinto 'L'ultima cena'?",
+            "domanda": "Chi ha dipinto \"Il giardino delle delizie\"?",
             "risposte": [
-                "Caravaggio",
-                "Leonardo da Vinci",
-                "Sandro Botticelli",
-                "Raffaello Sanzio"
+                "Hieronymus Bosch",
+                "Pieter Bruegel il Vecchio",
+                "Jan van Eyck",
+                "Albrecht Dürer"
             ],
-            "risposta_corretta": "Leonardo da Vinci"
+            "risposta_corretta": "Hieronymus Bosch"
         },
         {
-            "domanda": "Chi è l'autore del 'Pensatore'?",
+            "domanda": "Chi è l'autore della scultura \"Il pensatore\"?",
             "risposte": [
                 "Michelangelo",
                 "Auguste Rodin",
@@ -102,14 +102,14 @@
             "risposta_corretta": "Auguste Rodin"
         },
         {
-            "domanda": "Quale movimento artistico è associato a Salvador Dalí?",
+            "domanda": "A quale movimento artistico appartiene Umberto Boccioni?",
             "risposte": [
                 "Cubismo",
                 "Futurismo",
                 "Impressionismo",
                 "Surrealismo"
             ],
-            "risposta_corretta": "Surrealismo"
+            "risposta_corretta": "Futurismo"
         },
         {
             "domanda": "Quale artista è noto per le sue composizioni di ballerine?",
@@ -122,7 +122,7 @@
             "risposta_corretta": "Edgar Degas"
         },
         {
-            "domanda": "Chi ha dipinto 'La nascita di Venere'?",
+            "domanda": "Chi ha dipinto \"La nascita di Venere\"?",
             "risposte": [
                 "Sandro Botticelli",
                 "Leonardo da Vinci",
@@ -142,14 +142,14 @@
             "risposta_corretta": "Museo del Louvre"
         },
         {
-            "domanda": "Chi ha scolpito 'La Pietà'?",
+            "domanda": "Chi ha dipinto la \"Vocazione di San Matteo\" nella chiesa di San Luigi dei Francesi a Roma?",
             "risposte": [
-                "Donatello",
-                "Michelangelo",
-                "Bernini",
-                "Canova"
+                "Caravaggio",
+                "Annibale Carracci",
+                "Guido Reni",
+                "Artemisia Gentileschi"
             ],
-            "risposta_corretta": "Michelangelo"
+            "risposta_corretta": "Caravaggio"
         },
         {
             "domanda": "Quale artista è famoso per le sue rappresentazioni di ninfee?",
@@ -162,21 +162,21 @@
             "risposta_corretta": "Claude Monet"
         },
         {
-            "domanda": "Quale opera è considerata il capolavoro di Leonardo da Vinci?",
+            "domanda": "Quale pittore spagnolo ha dipinto \"Las Meninas\"?",
             "risposte": [
-                "Annunciazione",
-                "L'ultima cena",
-                "Gioconda",
-                "San Girolamo"
+                "Diego Velázquez",
+                "Francisco Goya",
+                "El Greco",
+                "Bartolomé Esteban Murillo"
             ],
-            "risposta_corretta": "Gioconda"
+            "risposta_corretta": "Diego Velázquez"
         },
         {
-            "domanda": "Chi ha dipinto 'Il bacio'?",
+            "domanda": "Quale pittore austriaco ha dipinto \"Il bacio\", capolavoro del suo \"periodo d'oro\"?",
             "risposte": [
-                "Edvard Munch",
-                "Claude Monet",
-                "Paul Gauguin",
+                "Egon Schiele",
+                "Oskar Kokoschka",
+                "Koloman Moser",
                 "Gustav Klimt"
             ],
             "risposta_corretta": "Gustav Klimt"
@@ -192,27 +192,27 @@
             "risposta_corretta": "Firenze"
         },
         {
-            "domanda": "Chi ha scolpito 'Il Ratto di Proserpina'?",
+            "domanda": "Chi ha scolpito \"Il ratto di Proserpina\"?",
             "risposte": [
                 "Donatello",
-                "Canova",
+                "Antonio Canova",
                 "Michelangelo",
                 "Gian Lorenzo Bernini"
             ],
             "risposta_corretta": "Gian Lorenzo Bernini"
         },
         {
-            "domanda": "Quale pittore è associato ai girasoli?",
+            "domanda": "Quale pittore post-impressionista francese si trasferì a Tahiti, dove dipinse molte delle sue opere più note?",
             "risposte": [
-                "Edgar Degas",
-                "Vincent van Gogh",
-                "Claude Monet",
-                "Paul Cézanne"
+                "Paul Gauguin",
+                "Paul Cézanne",
+                "Georges Seurat",
+                "Henri de Toulouse-Lautrec"
             ],
-            "risposta_corretta": "Vincent van Gogh"
+            "risposta_corretta": "Paul Gauguin"
         },
         {
-            "domanda": "Quale artista è noto per le sue incisioni su rame?",
+            "domanda": "Quale pittore olandese del Seicento è celebre anche come maestro dell'acquaforte?",
             "risposte": [
                 "Vermeer",
                 "Van Dyck",
@@ -222,17 +222,17 @@
             "risposta_corretta": "Rembrandt"
         },
         {
-            "domanda": "Quale artista ha creato il 'Cubo di Rubik'?",
+            "domanda": "Quale opera di Marcel Duchamp consiste in un orinatoio capovolto firmato \"R. Mutt\"?",
             "risposte": [
-                "Marcel Duchamp",
-                "Kazimir Malevich",
-                "Piet Mondrian",
-                "Ernő Rubik"
+                "Fontana",
+                "Ruota di bicicletta",
+                "Il grande vetro",
+                "Scolabottiglie"
             ],
-            "risposta_corretta": "Ernő Rubik"
+            "risposta_corretta": "Fontana"
         },
         {
-            "domanda": "Chi ha dipinto 'Guernica'?",
+            "domanda": "Chi ha dipinto \"Guernica\"?",
             "risposte": [
                 "Salvador Dalí",
                 "Joan Miró",
@@ -242,17 +242,17 @@
             "risposta_corretta": "Pablo Picasso"
         },
         {
-            "domanda": "Quale movimento artistico ha fondato Wassily Kandinsky?",
+            "domanda": "Quale artista olandese è noto per le composizioni di linee nere e campiture di colori primari?",
             "risposte": [
-                "Surrealismo",
-                "Futurismo",
-                "Cubismo",
-                "Astrattismo"
+                "Piet Mondrian",
+                "Kazimir Malevich",
+                "Wassily Kandinsky",
+                "Paul Klee"
             ],
-            "risposta_corretta": "Astrattismo"
+            "risposta_corretta": "Piet Mondrian"
         },
         {
-            "domanda": "Chi ha dipinto 'La persistenza della memoria'?",
+            "domanda": "Chi ha dipinto \"La persistenza della memoria\"?",
             "risposte": [
                 "Max Ernst",
                 "Salvador Dalí",
@@ -262,7 +262,7 @@
             "risposta_corretta": "Salvador Dalí"
         },
         {
-            "domanda": "Quale artista è noto per le sue opere di arte pop?",
+            "domanda": "Quale artista pop ha realizzato le celebri serigrafie delle lattine di zuppa Campbell?",
             "risposte": [
                 "Roy Lichtenstein",
                 "Keith Haring",
@@ -272,7 +272,7 @@
             "risposta_corretta": "Andy Warhol"
         },
         {
-            "domanda": "Chi ha creato il famoso 'Urlo'?",
+            "domanda": "Chi ha dipinto \"L'urlo\"?",
             "risposte": [
                 "Vincent van Gogh",
                 "Pablo Picasso",
@@ -282,7 +282,7 @@
             "risposta_corretta": "Edvard Munch"
         },
         {
-            "domanda": "Quale artista ha creato il movimento 'Blue Rider'?",
+            "domanda": "Quale artista fondò nel 1911 a Monaco, insieme a Franz Marc, il gruppo \"Der Blaue Reiter\" (Il cavaliere azzurro)?",
             "risposte": [
                 "Piet Mondrian",
                 "Kazimir Malevich",
@@ -292,7 +292,7 @@
             "risposta_corretta": "Wassily Kandinsky"
         },
         {
-            "domanda": "Quale pittore olandese del Seicento è noto per l'opera 'La ragazza con l'orecchino di perla'?",
+            "domanda": "Quale pittore olandese del Seicento ha dipinto \"La ragazza con l'orecchino di perla\"?",
             "risposte": [
                 "Rembrandt van Rijn",
                 "Johannes Vermeer",

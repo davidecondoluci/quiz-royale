@@ -6,20 +6,20 @@
             "risposte": [
                 "Funzionalità",
                 "Prezzo",
-                "Colore",
-                "Creatività"
+                "Casualità",
+                "Pubblicità"
             ],
             "risposta_corretta": "Funzionalità"
         },
         {
-            "domanda": "Chi è considerato il padre del design industriale?",
+            "domanda": "Per quale azienda tedesca Dieter Rams è stato a lungo responsabile del design?",
             "risposte": [
-                "Charles Eames",
-                "Frank Lloyd Wright",
-                "Dieter Rams",
-                "Raymond Loewy"
+                "Braun",
+                "Siemens",
+                "Bosch",
+                "AEG"
             ],
-            "risposta_corretta": "Dieter Rams"
+            "risposta_corretta": "Braun"
         },
         {
             "domanda": "Cosa rappresenta il termine 'UX' nel design?",
@@ -52,24 +52,24 @@
             "risposta_corretta": "Semplicità"
         },
         {
-            "domanda": "Chi è l'architetto noto per il suo lavoro con il Bauhaus?",
+            "domanda": "Chi ha fondato la scuola del Bauhaus nel 1919?",
             "risposte": [
+                "Walter Gropius",
                 "Le Corbusier",
                 "Mies van der Rohe",
-                "Walter Gropius",
                 "Louis Kahn"
             ],
             "risposta_corretta": "Walter Gropius"
         },
         {
-            "domanda": "Qual è uno dei principi del design secondo Dieter Rams?",
+            "domanda": "Quale designer ha creato la lampada 'Arco' insieme al fratello Pier Giacomo?",
             "risposte": [
-                "Innovazione",
-                "Complessità",
-                "Sostenibilità",
-                "Semplicità"
+                "Achille Castiglioni",
+                "Gio Ponti",
+                "Ettore Sottsass",
+                "Joe Colombo"
             ],
-            "risposta_corretta": "Semplicità"
+            "risposta_corretta": "Achille Castiglioni"
         },
         {
             "domanda": "Cosa rappresenta il termine 'CMYK' nel design?",
@@ -132,14 +132,14 @@
             "risposta_corretta": "Jørn Utzon"
         },
         {
-            "domanda": "Quale è uno dei materiali più usati nel design del mobili moderno?",
+            "domanda": "Chi ha progettato la celebre 'Lounge Chair' del 1956 con poggiapiedi?",
             "risposte": [
-                "Acciaio inossidabile",
-                "Pietra naturale",
-                "Legno di quercia",
-                "Vetro colorato"
+                "Charles e Ray Eames",
+                "Arne Jacobsen",
+                "Eero Saarinen",
+                "Marcel Breuer"
             ],
-            "risposta_corretta": "Legno di quercia"
+            "risposta_corretta": "Charles e Ray Eames"
         },
         {
             "domanda": "Cosa è il 'Grid System' nel design grafico?",
@@ -184,12 +184,12 @@
         {
             "domanda": "Cosa rappresenta il termine 'Pantone' nel design?",
             "risposte": [
-                "Una tecnica di stampa a colori",
+                "Un sistema standardizzato di colori",
+                "Una tecnica di stampa a rilievo",
                 "Una tendenza nel design tessile",
-                "Un metodo di lavorazione della ceramica",
-                "Uno standard per il colore universale"
+                "Un metodo di lavorazione della ceramica"
             ],
-            "risposta_corretta": "Uno standard per il colore universale"
+            "risposta_corretta": "Un sistema standardizzato di colori"
         },
         {
             "domanda": "Qual è un principio chiave del design sostenibile?",
@@ -202,10 +202,10 @@
             "risposta_corretta": "Riciclaggio dei materiali"
         },
         {
-            "domanda": "Chi è l'architetto noto per la teoria delle 'cinque punti dell'architettura moderna'?",
+            "domanda": "Quale architetto ha formulato i 'cinque punti dell'architettura moderna'?",
             "risposte": [
-                "Frank Lloyd Wright",
                 "Le Corbusier",
+                "Frank Lloyd Wright",
                 "Louis Kahn",
                 "Oscar Niemeyer"
             ],
@@ -214,12 +214,12 @@
         {
             "domanda": "Cosa rappresenta il termine 'Branding' nel design?",
             "risposte": [
+                "Creazione dell'identità visiva di un'azienda",
                 "Progettazione di marchi di moda",
-                "Creazione di una identità visiva di un'azienda",
                 "Realizzazione di sculture monumentali",
                 "Produzione di gioielli personalizzati"
             ],
-            "risposta_corretta": "Creazione di una identità visiva di un'azienda"
+            "risposta_corretta": "Creazione dell'identità visiva di un'azienda"
         },
         {
             "domanda": "Qual è una caratteristica del design inclusivo?",
@@ -244,10 +244,10 @@
         {
             "domanda": "Qual è una delle caratteristiche del Bauhaus?",
             "risposte": [
-                "Decorazioni complesse",
                 "Integrazione delle arti",
+                "Decorazioni complesse",
                 "Orientamento al barocco",
-                "Pittura astratta"
+                "Rifiuto della produzione industriale"
             ],
             "risposta_corretta": "Integrazione delle arti"
         },
@@ -272,7 +272,7 @@
             "risposta_corretta": "Arial"
         },
         {
-            "domanda": "Chi è l'architetto noto per la 'Sedia Barcelona'?",
+            "domanda": "Chi ha progettato la sedia 'Barcelona'?",
             "risposte": [
                 "Mies van der Rohe",
                 "Alvar Aalto",
@@ -282,14 +282,14 @@
             "risposta_corretta": "Mies van der Rohe"
         },
         {
-            "domanda": "Cosa rappresenta il termine 'Responsive Design'?",
+            "domanda": "Cosa si intende per 'kerning' in tipografia?",
             "risposte": [
-                "Un tipo di design che utilizza colori vibranti",
-                "Un approccio al design che considera l'ergonomia",
-                "Una pratica che combina diverse tecniche artistiche",
-                "Un design che si adatta a diversi dispositivi e dimensioni dello schermo"
+                "La spaziatura tra coppie di lettere",
+                "Lo spessore del tratto",
+                "L'altezza delle lettere minuscole",
+                "L'inclinazione del carattere"
             ],
-            "risposta_corretta": "Un design che si adatta a diversi dispositivi e dimensioni dello schermo"
+            "risposta_corretta": "La spaziatura tra coppie di lettere"
         },
         {
             "domanda": "Qual è uno degli obiettivi del design centrato sull'utente?",

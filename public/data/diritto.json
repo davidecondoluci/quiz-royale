@@ -2,12 +2,12 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Qual è l'organo giurisdizionale supremo in Italia?",
+            "domanda": "Qual è il giudice di ultima istanza della giurisdizione ordinaria in Italia?",
             "risposte": [
-                "Corte Costituzionale",
                 "Corte di Cassazione",
                 "Consiglio di Stato",
-                "Tribunale Superiore"
+                "Corte d'Appello",
+                "Corte dei Conti"
             ],
             "risposta_corretta": "Corte di Cassazione"
         },
@@ -22,24 +22,24 @@
             "risposta_corretta": "Principio di legalità"
         },
         {
-            "domanda": "Chi nomina il Presidente della Repubblica Italiana?",
+            "domanda": "Da chi è eletto il Presidente della Repubblica Italiana?",
             "risposte": [
-                "Il Presidente del Consiglio",
-                "Il Parlamento",
-                "I giudici costituzionali",
-                "I cittadini italiani"
+                "Dal Parlamento in seduta comune con i delegati regionali",
+                "Dai cittadini con elezione diretta a suffragio universale",
+                "Dal Senato della Repubblica insieme ai presidenti di Regione",
+                "Dalla Corte Costituzionale riunita in seduta plenaria"
             ],
-            "risposta_corretta": "Il Parlamento"
+            "risposta_corretta": "Dal Parlamento in seduta comune con i delegati regionali"
         },
         {
-            "domanda": "Qual è il termine usato per indicare la rinuncia volontaria ad un diritto?",
+            "domanda": "Come si chiama l'acquisto della proprietà di un bene attraverso il possesso continuato nel tempo?",
             "risposte": [
-                "Esecuzione",
-                "Abuso",
-                "Riserva",
-                "Rinuncia"
+                "Usucapione",
+                "Prescrizione",
+                "Decadenza",
+                "Accessione"
             ],
-            "risposta_corretta": "Rinuncia"
+            "risposta_corretta": "Usucapione"
         },
         {
             "domanda": "Quale organo esercita la funzione legislativa in Italia?",
@@ -52,32 +52,32 @@
             "risposta_corretta": "Parlamento"
         },
         {
-            "domanda": "Qual è il massimo organo di governo dell'Unione Europea?",
+            "domanda": "Quale istituzione dell'Unione Europea riunisce i capi di Stato o di governo degli Stati membri?",
             "risposte": [
-                "Commissione Europea",
-                "Parlamento Europeo",
                 "Consiglio Europeo",
-                "Corte di Giustizia dell'Unione Europea"
+                "Consiglio dell'Unione Europea",
+                "Commissione Europea",
+                "Parlamento Europeo"
             ],
             "risposta_corretta": "Consiglio Europeo"
         },
         {
-            "domanda": "In quale documento è sancita la Dichiarazione Universale dei Diritti Umani?",
+            "domanda": "Quale organismo adottò nel 1948 la Dichiarazione universale dei diritti umani?",
             "risposte": [
-                "Trattato di Lisbona",
-                "Convenzione Europea per la Salvaguardia dei Diritti dell'Uomo",
-                "Costituzione Italiana",
-                "Dichiarazione delle Nazioni Unite"
+                "Assemblea generale dell'ONU",
+                "Consiglio d'Europa",
+                "Società delle Nazioni",
+                "Comunità Economica Europea"
             ],
-            "risposta_corretta": "Dichiarazione delle Nazioni Unite"
+            "risposta_corretta": "Assemblea generale dell'ONU"
         },
         {
-            "domanda": "Chi è responsabile della rappresentanza legale dello Stato italiano?",
+            "domanda": "Quale organo rappresenta e difende in giudizio le amministrazioni dello Stato italiano?",
             "risposte": [
-                "Presidente della Repubblica",
-                "Ministro della Giustizia",
-                "Capo dello Stato Maggiore della Difesa",
-                "Avvocatura dello Stato"
+                "Avvocatura dello Stato",
+                "Procura della Repubblica",
+                "Consiglio di Stato",
+                "Corte dei Conti"
             ],
             "risposta_corretta": "Avvocatura dello Stato"
         },
@@ -112,24 +112,24 @@
             "risposta_corretta": "Corte Costituzionale"
         },
         {
-            "domanda": "Che tipo di responsabilità prevede il reato di omicidio colposo?",
+            "domanda": "Cosa distingue l'omicidio colposo dall'omicidio doloso?",
             "risposte": [
-                "Responsabilità oggettiva",
-                "Responsabilità penale",
-                "Responsabilità civile",
-                "Responsabilità morale"
+                "L'assenza della volontà di uccidere",
+                "L'uso di un'arma da fuoco",
+                "La presenza della premeditazione",
+                "La minore età del colpevole"
             ],
-            "risposta_corretta": "Responsabilità penale"
+            "risposta_corretta": "L'assenza della volontà di uccidere"
         },
         {
-            "domanda": "Quale organo giudiziario si occupa di controllare la regolarità dei bilanci pubblici?",
+            "domanda": "Quale istituto consente ai cittadini di abrogare, in tutto o in parte, una legge?",
             "risposte": [
-                "Corte dei Conti",
-                "Corte di Appello",
-                "Corte Costituzionale",
-                "Corte di Giustizia Europea"
+                "Referendum abrogativo",
+                "Iniziativa legislativa popolare",
+                "Petizione alle Camere",
+                "Questione di fiducia"
             ],
-            "risposta_corretta": "Corte dei Conti"
+            "risposta_corretta": "Referendum abrogativo"
         },
         {
             "domanda": "Cosa si intende per nulla osta in ambito amministrativo?",
@@ -142,34 +142,34 @@
             "risposta_corretta": "Autorizzazione preventiva"
         },
         {
-            "domanda": "Qual è l'organo che ha il compito di controllare l'attuazione delle politiche dell'Unione Europea?",
+            "domanda": "In quale città ha sede ufficiale il Parlamento europeo?",
             "risposte": [
-                "Parlamento Europeo",
-                "Commissione Europea",
-                "Consiglio Europeo",
-                "Corte di Giustizia dell'Unione Europea"
+                "Strasburgo",
+                "Bruxelles",
+                "Lussemburgo",
+                "Francoforte"
             ],
-            "risposta_corretta": "Commissione Europea"
+            "risposta_corretta": "Strasburgo"
         },
         {
-            "domanda": "Quale organo giudiziario si occupa di controllare la legalità degli atti amministrativi in Italia?",
+            "domanda": "Quale principio, sancito dall'articolo 3 della Costituzione, afferma che tutti i cittadini sono uguali davanti alla legge?",
             "risposte": [
-                "Tribunale Amministrativo Regionale",
-                "Consiglio di Stato",
-                "Corte dei Conti",
-                "Corte di Appello"
+                "Principio di uguaglianza",
+                "Principio di sussidiarietà",
+                "Principio di legalità",
+                "Principio di solidarietà"
             ],
-            "risposta_corretta": "Tribunale Amministrativo Regionale"
+            "risposta_corretta": "Principio di uguaglianza"
         },
         {
-            "domanda": "Chi è responsabile della pubblicazione delle leggi in Italia?",
+            "domanda": "Chi promulga le leggi in Italia?",
             "risposte": [
                 "Presidente della Repubblica",
-                "Ministro della Giustizia",
                 "Presidente del Consiglio",
-                "Gazzetta Ufficiale"
+                "Presidente del Senato",
+                "Ministro della Giustizia"
             ],
-            "risposta_corretta": "Gazzetta Ufficiale"
+            "risposta_corretta": "Presidente della Repubblica"
         },
         {
             "domanda": "Quale organo giudiziario ha sede a Lussemburgo e si occupa dell'interpretazione e dell'applicazione del diritto dell'Unione Europea?",
@@ -182,14 +182,14 @@
             "risposta_corretta": "Corte di Giustizia dell'Unione Europea"
         },
         {
-            "domanda": "Che tipo di responsabilità si applica a chi arreca danni per colpa grave o imperizia?",
+            "domanda": "Quale articolo del Codice civile obbliga al risarcimento chi causa ad altri un danno ingiusto con dolo o colpa?",
             "risposte": [
-                "Responsabilità penale",
-                "Responsabilità civile",
-                "Responsabilità morale",
-                "Responsabilità oggettiva"
+                "Articolo 2043",
+                "Articolo 1218",
+                "Articolo 2059",
+                "Articolo 1453"
             ],
-            "risposta_corretta": "Responsabilità civile"
+            "risposta_corretta": "Articolo 2043"
         },
         {
             "domanda": "Qual è l'organo di controllo finanziario delle amministrazioni pubbliche in Italia?",
@@ -202,34 +202,34 @@
             "risposta_corretta": "Corte dei Conti"
         },
         {
-            "domanda": "Chi è il rappresentante dell'autorità giudiziaria all'interno di un processo penale?",
+            "domanda": "Chi esercita l'azione penale nel processo penale italiano?",
             "risposte": [
+                "Pubblico ministero",
+                "Giudice per le indagini preliminari",
                 "Avvocato difensore",
-                "Procuratore della Repubblica",
-                "Giudice di pace",
-                "Notaio"
+                "Polizia giudiziaria"
             ],
-            "risposta_corretta": "Procuratore della Repubblica"
+            "risposta_corretta": "Pubblico ministero"
         },
         {
-            "domanda": "Qual è il termine usato per indicare la revoca di un atto amministrativo?",
+            "domanda": "Come si chiama il ritiro di un atto amministrativo per sopravvenuti motivi di opportunità?",
             "risposte": [
-                "Annullamento",
+                "Revoca",
+                "Annullamento d'ufficio",
                 "Abrogazione",
-                "Decadenza",
-                "Revoca"
+                "Decadenza"
             ],
             "risposta_corretta": "Revoca"
         },
         {
-            "domanda": "Quale organo decide in via definitiva sui conflitti di attribuzione tra poteri dello Stato in Italia?",
+            "domanda": "In quale anno è entrata in vigore la Costituzione italiana?",
             "risposte": [
-                "Corte di Cassazione",
-                "Consiglio Superiore della Magistratura",
-                "Consiglio di Stato",
-                "Corte Costituzionale"
+                "1948",
+                "1946",
+                "1947",
+                "1950"
             ],
-            "risposta_corretta": "Corte Costituzionale"
+            "risposta_corretta": "1948"
         },
         {
             "domanda": "Cosa si intende per prescrizione in ambito penale?",
@@ -242,14 +242,14 @@
             "risposta_corretta": "Estinzione del reato per decorso del tempo"
         },
         {
-            "domanda": "Chi nomina il Presidente della Corte Costituzionale in Italia?",
+            "domanda": "Da chi è eletto il Presidente della Corte Costituzionale?",
             "risposte": [
-                "Il Presidente della Repubblica",
-                "Il Consiglio Superiore della Magistratura",
-                "Il Parlamento",
-                "I giudici costituzionali"
+                "Dai giudici costituzionali",
+                "Dal Presidente della Repubblica",
+                "Dal Consiglio Superiore della Magistratura",
+                "Dal Parlamento in seduta comune"
             ],
-            "risposta_corretta": "Il Parlamento"
+            "risposta_corretta": "Dai giudici costituzionali"
         },
         {
             "domanda": "Quale principio afferma che nessuno può essere giudicato due volte per lo stesso reato?",
@@ -272,31 +272,31 @@
             "risposta_corretta": "Comitato dei Ministri"
         },
         {
-            "domanda": "In quale sede si riuniscono i giudici della Corte di Giustizia dell'Unione Europea?",
+            "domanda": "Con quale trattato, firmato nel 1992, è nata l'Unione Europea?",
             "risposte": [
-                "Lussemburgo",
-                "Bruxelles",
-                "Strasburgo",
-                "Londra"
+                "Trattato di Maastricht",
+                "Trattato di Roma",
+                "Trattato di Lisbona",
+                "Trattato di Nizza"
             ],
-            "risposta_corretta": "Lussemburgo"
+            "risposta_corretta": "Trattato di Maastricht"
         },
         {
-            "domanda": "Quale organo si occupa di redigere il bilancio annuale dell'Unione Europea?",
+            "domanda": "Quale istituzione dell'Unione Europea presenta il progetto di bilancio annuale dell'Unione?",
             "risposte": [
-                "Parlamento Europeo",
                 "Commissione Europea",
+                "Parlamento Europeo",
                 "Consiglio dell'Unione Europea",
                 "Corte dei Conti Europea"
             ],
             "risposta_corretta": "Commissione Europea"
         },
         {
-            "domanda": "Qual è l'organo supremo della magistratura ordinaria in Italia?",
+            "domanda": "Quale organo di autogoverno della magistratura è presieduto dal Presidente della Repubblica?",
             "risposte": [
                 "Consiglio Superiore della Magistratura",
                 "Corte di Cassazione",
-                "Tribunale Superiore di Giustizia",
+                "Consiglio di Stato",
                 "Corte Costituzionale"
             ],
             "risposta_corretta": "Consiglio Superiore della Magistratura"

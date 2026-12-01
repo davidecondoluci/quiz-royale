@@ -32,11 +32,11 @@
             "risposta_corretta": "Saturno"
         },
         {
-            "domanda": "Qual è la stella più vicina alla Terra?",
+            "domanda": "Qual è la stella più vicina al Sistema Solare?",
             "risposte": [
-                "Alpha Centauri",
+                "Alpha Centauri A",
                 "Proxima Centauri",
-                "Sirius",
+                "Sirio",
                 "Betelgeuse"
             ],
             "risposta_corretta": "Proxima Centauri"
@@ -52,24 +52,24 @@
             "risposta_corretta": "Hubble"
         },
         {
-            "domanda": "Quale pianeta ha la maggiore quantità di satelliti naturali conosciuti?",
+            "domanda": "Quale sonda spaziale, lanciata nel 1977, è l'oggetto costruito dall'uomo più lontano dalla Terra?",
             "risposte": [
-                "Terra",
-                "Giove",
-                "Saturno",
-                "Marte"
+                "Voyager 1",
+                "Pioneer 10",
+                "New Horizons",
+                "Cassini"
             ],
-            "risposta_corretta": "Saturno"
+            "risposta_corretta": "Voyager 1"
         },
         {
             "domanda": "Qual è il nome della più grande luna di Saturno?",
             "risposte": [
-                "Europa",
-                "Titan",
-                "Ganimede",
-                "Io"
+                "Encelado",
+                "Titano",
+                "Rea",
+                "Mimas"
             ],
-            "risposta_corretta": "Titan"
+            "risposta_corretta": "Titano"
         },
         {
             "domanda": "Qual è il pianeta più grande del sistema solare?",
@@ -155,11 +155,11 @@
             "domanda": "Qual è la stella più luminosa nel cielo notturno?",
             "risposte": [
                 "Betelgeuse",
-                "Sirius",
-                "Polaris",
+                "Sirio",
+                "Stella Polare",
                 "Rigel"
             ],
-            "risposta_corretta": "Sirius"
+            "risposta_corretta": "Sirio"
         },
         {
             "domanda": "Qual è la distanza media tra la Terra e il Sole?",
@@ -172,7 +172,7 @@
             "risposta_corretta": "150 milioni di km"
         },
         {
-            "domanda": "Quale pianeta ha la maggiore inclinazione assiale?",
+            "domanda": "Quale pianeta ruota \"coricato su un fianco\", con l'asse inclinato di circa 98°?",
             "risposte": [
                 "Urano",
                 "Venere",
@@ -252,11 +252,11 @@
             "risposta_corretta": "Nettuno"
         },
         {
-            "domanda": "Qual è il nome del più grande vulcano del sistema solare?",
+            "domanda": "Qual è il nome del più grande vulcano conosciuto del Sistema Solare?",
             "risposte": [
                 "Mauna Kea",
                 "Olympus Mons",
-                "Vesuvius",
+                "Vesuvio",
                 "Etna"
             ],
             "risposta_corretta": "Olympus Mons"
@@ -292,12 +292,12 @@
             "risposta_corretta": "Mercurio"
         },
         {
-            "domanda": "Quale astronomo italiano fu il primo a puntare un telescopio verso il cielo?",
+            "domanda": "Quale astronomo italiano scoprì nel 1610 i quattro satelliti maggiori di Giove?",
             "risposte": [
-                "Copernico",
-                "Keplero",
+                "Giovanni Cassini",
+                "Giovanni Schiaparelli",
                 "Galileo Galilei",
-                "Tycho Brahe"
+                "Angelo Secchi"
             ],
             "risposta_corretta": "Galileo Galilei"
         }

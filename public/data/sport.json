@@ -2,54 +2,54 @@
     "playerImage": "/img/player_baseball_bat.webp",
     "questions": [
         {
-            "domanda": "Qual è il record mondiale dei 100 metri piani maschili?",
+            "domanda": "Con quale tempo Usain Bolt stabilì il record mondiale dei 100 metri piani ai Mondiali di Berlino 2009?",
             "risposte": [
                 "9.58 secondi",
-                "9.81 secondi",
+                "9.63 secondi",
                 "9.69 secondi",
-                "9.74 secondi"
+                "9.72 secondi"
             ],
             "risposta_corretta": "9.58 secondi"
         },
         {
-            "domanda": "Quale squadra di calcio ha vinto il maggior numero di Coppe del Mondo FIFA?",
+            "domanda": "Quale nazionale vinse la prima Coppa del Mondo FIFA nel 1930?",
             "risposte": [
-                "Italia",
+                "Uruguay",
                 "Argentina",
-                "Germania",
+                "Italia",
                 "Brasile"
             ],
-            "risposta_corretta": "Brasile"
+            "risposta_corretta": "Uruguay"
         },
         {
-            "domanda": "Chi è stato il primo giocatore di basket ad essere selezionato come numero 1 assoluto al draft NBA nel 2003?",
+            "domanda": "Chi fu la prima scelta assoluta al Draft NBA del 2003?",
             "risposte": [
-                "Chris Bosh",
                 "LeBron James",
+                "Chris Bosh",
                 "Dwyane Wade",
                 "Carmelo Anthony"
             ],
             "risposta_corretta": "LeBron James"
         },
         {
-            "domanda": "Qual è stato il primo sport olimpico ad accettare le donne come partecipanti?",
+            "domanda": "Quanti giocatori per squadra sono in campo in una partita di pallavolo?",
             "risposte": [
-                "Tennis",
-                "Atletica leggera",
-                "Nuoto",
-                "Ginnastica"
+                "6",
+                "5",
+                "7",
+                "9"
             ],
-            "risposta_corretta": "Tennis"
+            "risposta_corretta": "6"
         },
         {
-            "domanda": "Chi è considerato il miglior giocatore di cricket di tutti i tempi?",
+            "domanda": "Quanti set bisogna vincere per aggiudicarsi un incontro di singolare maschile in un torneo del Grande Slam?",
             "risposte": [
-                "Jacques Kallis",
-                "Ricky Ponting",
-                "Brian Lara",
-                "Sachin Tendulkar"
+                "3",
+                "2",
+                "4",
+                "5"
             ],
-            "risposta_corretta": "Sachin Tendulkar"
+            "risposta_corretta": "3"
         },
         {
             "domanda": "Qual è la distanza di una maratona olimpica?",
@@ -62,14 +62,14 @@
             "risposta_corretta": "42.195 chilometri"
         },
         {
-            "domanda": "Chi è stato il primo pilota di Formula 1 a vincere sette campionati mondiali?",
+            "domanda": "In quale paese è nato il judo?",
             "risposte": [
-                "Alain Prost",
-                "Lewis Hamilton",
-                "Michael Schumacher",
-                "Ayrton Senna"
+                "Giappone",
+                "Cina",
+                "Corea del Sud",
+                "Thailandia"
             ],
-            "risposta_corretta": "Michael Schumacher"
+            "risposta_corretta": "Giappone"
         },
         {
             "domanda": "In quale città si sono svolti i primi Giochi Olimpici moderni nel 1896?",
@@ -82,12 +82,12 @@
             "risposta_corretta": "Atene"
         },
         {
-            "domanda": "Chi ha vinto il Pallone d'Oro FIFA nel 2021?",
+            "domanda": "Chi ha vinto il Pallone d'Oro nel 2021?",
             "risposte": [
-                "Kylian Mbappé",
                 "Lionel Messi",
+                "Kylian Mbappé",
                 "Cristiano Ronaldo",
-                "Mohamed Salah"
+                "Robert Lewandowski"
             ],
             "risposta_corretta": "Lionel Messi"
         },
@@ -102,54 +102,54 @@
             "risposta_corretta": "Football americano"
         },
         {
-            "domanda": "Qual è il nome del trofeo assegnato al vincitore del campionato mondiale di rugby?",
+            "domanda": "Qual è il nome del trofeo assegnato al vincitore della Coppa del Mondo di rugby?",
             "risposte": [
                 "Coppa Webb Ellis",
-                "Coppa del Mondo di Rugby",
                 "Coppa Bledisloe",
-                "Coppa Six Nations"
+                "Calcutta Cup",
+                "Trofeo Sei Nazioni"
             ],
             "risposta_corretta": "Coppa Webb Ellis"
         },
         {
-            "domanda": "Quale giocatore di tennis ha vinto il maggior numero di titoli del Grande Slam nella storia?",
+            "domanda": "Su quale superficie si gioca il torneo di tennis del Roland Garros?",
             "risposte": [
-                "Novak Djokovic",
-                "Roger Federer",
-                "Rafael Nadal",
-                "Margaret Court"
+                "Terra battuta",
+                "Erba",
+                "Cemento",
+                "Sintetico indoor"
             ],
-            "risposta_corretta": "Margaret Court"
+            "risposta_corretta": "Terra battuta"
         },
         {
-            "domanda": "Quale squadra NBA ha vinto il maggior numero di campionati nella storia della lega?",
+            "domanda": "Con quale squadra NBA Michael Jordan vinse sei titoli negli anni '90?",
             "risposte": [
                 "Chicago Bulls",
                 "Los Angeles Lakers",
                 "Boston Celtics",
-                "Golden State Warriors"
+                "Detroit Pistons"
             ],
-            "risposta_corretta": "Boston Celtics"
+            "risposta_corretta": "Chicago Bulls"
         },
         {
-            "domanda": "Qual è il soprannome della squadra di calcio nazionale dell'Argentina?",
+            "domanda": "Qual è il soprannome della nazionale di calcio dell'Argentina?",
             "risposte": [
-                "Albicelestes",
+                "Albiceleste",
                 "Seleção",
                 "Los Cafeteros",
                 "La Roja"
             ],
-            "risposta_corretta": "Albicelestes"
+            "risposta_corretta": "Albiceleste"
         },
         {
-            "domanda": "Chi ha vinto il maggior numero di medaglie d'oro in una singola edizione delle Olimpiadi estive?",
+            "domanda": "Quante medaglie d'oro vinse Michael Phelps alle Olimpiadi di Pechino 2008?",
             "risposte": [
-                "Michael Phelps",
-                "Usain Bolt",
-                "Simone Biles",
-                "Larisa Latynina"
+                "8",
+                "6",
+                "7",
+                "9"
             ],
-            "risposta_corretta": "Michael Phelps"
+            "risposta_corretta": "8"
         },
         {
             "domanda": "Quale giocatore di golf è noto come 'The Golden Bear'?",
@@ -202,34 +202,34 @@
             "risposta_corretta": "Men in Blue"
         },
         {
-            "domanda": "Chi è stato il primo tennista ad ottenere il Career Grand Slam nel tennis maschile?",
+            "domanda": "Quale tennista australiano completò il Grande Slam in un anno solare sia nel 1962 sia nel 1969?",
             "risposte": [
-                "Roger Federer",
-                "Novak Djokovic",
-                "Rafael Nadal",
-                "Rod Laver"
+                "Rod Laver",
+                "Roy Emerson",
+                "Ken Rosewall",
+                "John Newcombe"
             ],
             "risposta_corretta": "Rod Laver"
         },
         {
-            "domanda": "Qual è il nome del trofeo assegnato al vincitore del campionato mondiale di Formula 1?",
+            "domanda": "In quale sport si assegna la Stanley Cup?",
             "risposte": [
-                "Coppa FIA",
-                "Coppa del Mondo di Formula 1",
-                "Coppa del Costruttori",
-                "Coppa del Campione"
+                "Hockey su ghiaccio",
+                "Baseball",
+                "Football americano",
+                "Basket"
             ],
-            "risposta_corretta": "Coppa del Campione"
+            "risposta_corretta": "Hockey su ghiaccio"
         },
         {
-            "domanda": "Qual è il nome del giocatore di football americano spesso indicato come 'GOAT' (Greatest Of All Time)?",
+            "domanda": "Quanti punti vale un touchdown nel football americano?",
             "risposte": [
-                "Tom Brady",
-                "Peyton Manning",
-                "Joe Montana",
-                "Brett Favre"
+                "6",
+                "3",
+                "7",
+                "2"
             ],
-            "risposta_corretta": "Tom Brady"
+            "risposta_corretta": "6"
         },
         {
             "domanda": "In quale città si è svolta la prima edizione dei Giochi Paralimpici nel 1960?",
@@ -242,24 +242,24 @@
             "risposta_corretta": "Roma"
         },
         {
-            "domanda": "Chi è stato il primo giocatore di golf a vincere tutti e quattro i major nella stessa stagione?",
+            "domanda": "Quante buche ha un percorso da golf regolamentare completo?",
             "risposte": [
-                "Tiger Woods",
-                "Rory McIlroy",
-                "Jack Nicklaus",
-                "Ben Hogan"
+                "18",
+                "9",
+                "12",
+                "24"
             ],
-            "risposta_corretta": "Ben Hogan"
+            "risposta_corretta": "18"
         },
         {
-            "domanda": "Quale squadra di calcio ha vinto il maggior numero di Coppe Libertadores?",
+            "domanda": "Quale nazionale vinse il primo Campionato europeo di calcio nel 1960?",
             "risposte": [
-                "São Paulo FC",
-                "Boca Juniors",
-                "River Plate",
-                "Independiente"
+                "Unione Sovietica",
+                "Jugoslavia",
+                "Spagna",
+                "Italia"
             ],
-            "risposta_corretta": "Independiente"
+            "risposta_corretta": "Unione Sovietica"
         },
         {
             "domanda": "Qual è il soprannome della squadra di rugby nazionale della Nuova Zelanda?",
@@ -272,12 +272,12 @@
             "risposta_corretta": "All Blacks"
         },
         {
-            "domanda": "Chi è stato il primo pilota di motociclismo a vincere dieci campionati del mondo nella categoria regina?",
+            "domanda": "Quale pilota italiano ha vinto 15 titoli mondiali nel motomondiale?",
             "risposte": [
-                "Valentino Rossi",
                 "Giacomo Agostini",
-                "Marc Marquez",
-                "Mike Hailwood"
+                "Valentino Rossi",
+                "Max Biaggi",
+                "Loris Capirossi"
             ],
             "risposta_corretta": "Giacomo Agostini"
         },

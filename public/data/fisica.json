@@ -47,7 +47,7 @@
                 "Neutrone",
                 "Elettrone",
                 "Protone",
-                "Quark"
+                "Neutrino"
             ],
             "risposta_corretta": "Protone"
         },
@@ -72,24 +72,24 @@
             "risposta_corretta": "Ohm"
         },
         {
-            "domanda": "Chi ha scoperto l'effetto fotoelettrico?",
+            "domanda": "Chi spiegò teoricamente l'effetto fotoelettrico, ottenendo per questo il Nobel nel 1921?",
             "risposte": [
                 "Marie Curie",
-                "Isaac Newton",
+                "Max Planck",
                 "Albert Einstein",
                 "Niels Bohr"
             ],
             "risposta_corretta": "Albert Einstein"
         },
         {
-            "domanda": "Qual è il nome della forza che oppone resistenza al movimento di un oggetto in un fluido?",
+            "domanda": "Come si chiama la forza diretta verso l'alto che un fluido esercita su un corpo immerso?",
             "risposte": [
+                "Spinta di Archimede",
+                "Forza di Coriolis",
                 "Forza centripeta",
-                "Forza centrifuga",
-                "Attrito",
-                "Viscosità"
+                "Forza elastica"
             ],
-            "risposta_corretta": "Viscosità"
+            "risposta_corretta": "Spinta di Archimede"
         },
         {
             "domanda": "Qual è la formula della seconda legge di Newton?",
@@ -132,24 +132,24 @@
             "risposta_corretta": "100°C"
         },
         {
-            "domanda": "Qual è la legge che descrive l'espansione termica dei solidi?",
+            "domanda": "Quale legge afferma che l'allungamento di una molla è proporzionale alla forza applicata?",
             "risposte": [
                 "Legge di Boyle",
-                "Legge di Gay-Lussac",
+                "Legge di Ohm",
                 "Legge di Hooke",
-                "Legge di Fourier"
+                "Legge di Coulomb"
             ],
             "risposta_corretta": "Legge di Hooke"
         },
         {
-            "domanda": "Quale fenomeno fisico è responsabile della formazione degli arcobaleni?",
+            "domanda": "Come si chiama la scomposizione della luce bianca nei suoi colori, come avviene in un prisma?",
             "risposte": [
-                "Diffrazione",
+                "Dispersione",
+                "Polarizzazione",
                 "Riflessione",
-                "Rifrazione",
-                "Interferenza"
+                "Diffusione"
             ],
-            "risposta_corretta": "Rifrazione"
+            "risposta_corretta": "Dispersione"
         },
         {
             "domanda": "Qual è l'unità di misura del lavoro in fisica?",
@@ -167,7 +167,7 @@
                 "Neutrone",
                 "Protone",
                 "Elettrone",
-                "Mesone"
+                "Neutrino"
             ],
             "risposta_corretta": "Elettrone"
         },
@@ -185,9 +185,9 @@
             "domanda": "Quale principio afferma che l'energia totale di un sistema chiuso rimane costante?",
             "risposte": [
                 "Principio di Archimede",
-                "Seconda legge di Newton",
                 "Principio di conservazione dell'energia",
-                "Legge di Boyle"
+                "Principio di indeterminazione",
+                "Principio di azione e reazione"
             ],
             "risposta_corretta": "Principio di conservazione dell'energia"
         },
@@ -232,14 +232,14 @@
             "risposta_corretta": "Legge di Boyle"
         },
         {
-            "domanda": "Quale fenomeno è descritto dall'equazione E = mc^2?",
+            "domanda": "A quale teoria appartiene l'equazione E = mc^2?",
             "risposte": [
-                "Effetto fotoelettrico",
-                "Teoria della relatività ristretta",
-                "Legge di gravitazione universale",
-                "Principio di Archimede"
+                "Meccanica newtoniana",
+                "Relatività ristretta",
+                "Elettromagnetismo classico",
+                "Termodinamica"
             ],
-            "risposta_corretta": "Teoria della relatività ristretta"
+            "risposta_corretta": "Relatività ristretta"
         },
         {
             "domanda": "Quale scienziato è noto per il principio di indeterminazione?",
@@ -282,14 +282,14 @@
             "risposta_corretta": "Rifrazione"
         },
         {
-            "domanda": "Qual è il principio secondo cui la pressione esercitata su un fluido in un contenitore chiuso è la stessa in tutte le direzioni?",
+            "domanda": "Qual è l'unità di misura della pressione nel Sistema Internazionale?",
             "risposte": [
-                "Principio di Pascal",
-                "Principio di Archimede",
-                "Legge di Boyle",
-                "Legge di Bernoulli"
+                "Pascal",
+                "Bar",
+                "Atmosfera",
+                "Newton"
             ],
-            "risposta_corretta": "Principio di Pascal"
+            "risposta_corretta": "Pascal"
         },
         {
             "domanda": "Quale fenomeno descrive la tendenza di un oggetto a resistere ai cambiamenti del suo stato di moto?",

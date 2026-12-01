@@ -2,7 +2,7 @@
     "playerImage": "/img/player_wizard_hat.webp",
     "questions": [
         {
-            "domanda": "Qual è il soprannome di Natasha Romanoff?",
+            "domanda": "Qual è il nome da supereroina di Natasha Romanoff?",
             "risposte": [
                 "Black Canary",
                 "Black Widow",
@@ -22,22 +22,22 @@
             "risposta_corretta": "Peter Parker"
         },
         {
-            "domanda": "Chi è il nemico principale di Spider-Man?",
+            "domanda": "Qual è il vero nome del primo Goblin, storico nemico di Spider-Man?",
             "risposte": [
-                "Venom",
-                "Green Goblin",
-                "Doctor Octopus",
-                "Magneto"
+                "Norman Osborn",
+                "Otto Octavius",
+                "Eddie Brock",
+                "Curt Connors"
             ],
-            "risposta_corretta": "Green Goblin"
+            "risposta_corretta": "Norman Osborn"
         },
         {
-            "domanda": "Qual è il colore predominante dell'abito di Iron Man?",
+            "domanda": "Oltre all'oro, qual è il colore principale dell'armatura classica di Iron Man?",
             "risposte": [
                 "Blu",
-                "Giallo",
+                "Verde",
                 "Rosso",
-                "Verde"
+                "Nero"
             ],
             "risposta_corretta": "Rosso"
         },
@@ -45,36 +45,36 @@
             "domanda": "Qual è il nome del pianeta natale di Superman?",
             "risposte": [
                 "Krypton",
-                "Tatooine",
-                "Mars",
-                "Earth"
+                "Apokolips",
+                "Thanagar",
+                "Oa"
             ],
             "risposta_corretta": "Krypton"
         },
         {
-            "domanda": "Chi è il principale avversario di Batman?",
+            "domanda": "Chi è l'arcinemico di Batman, noto come il \"Principe Pagliaccio del Crimine\"?",
             "risposte": [
-                "The Joker",
+                "Joker",
                 "Lex Luthor",
                 "Catwoman",
                 "Harley Quinn"
             ],
-            "risposta_corretta": "The Joker"
+            "risposta_corretta": "Joker"
         },
         {
-            "domanda": "Chi è il creatore di Spider-Man?",
+            "domanda": "Quale disegnatore ha co-creato Spider-Man insieme a Stan Lee?",
             "risposte": [
-                "Stan Lee",
-                "Bob Kane",
+                "Steve Ditko",
                 "Jack Kirby",
-                "Alan Moore"
+                "John Romita Sr.",
+                "Bob Kane"
             ],
-            "risposta_corretta": "Stan Lee"
+            "risposta_corretta": "Steve Ditko"
         },
         {
-            "domanda": "Qual è il simbolo che porta sul petto Superman?",
+            "domanda": "Quale simbolo porta sul petto Superman?",
             "risposte": [
-                "Una rana",
+                "Un pipistrello",
                 "Una stella",
                 "Una S",
                 "Un fulmine"
@@ -92,34 +92,34 @@
             "risposta_corretta": "Diana Prince"
         },
         {
-            "domanda": "Chi è il nemico di lunga data di Captain America?",
+            "domanda": "Con quale nome è conosciuto Johann Schmidt, nemico storico di Captain America?",
             "risposte": [
-                "Red Skull",
-                "Loki",
-                "Thanos",
-                "Ultron"
+                "Teschio Rosso",
+                "Barone Zemo",
+                "Arnim Zola",
+                "Crossbones"
             ],
-            "risposta_corretta": "Red Skull"
+            "risposta_corretta": "Teschio Rosso"
         },
         {
-            "domanda": "Qual è il vero nome di Thor?",
+            "domanda": "Quale membro dei Fantastici Quattro può allungare e deformare il proprio corpo come gomma?",
             "risposte": [
-                "Tony Stark",
+                "Mister Fantastic",
+                "La Cosa",
+                "Torcia Umana",
+                "Donna Invisibile"
+            ],
+            "risposta_corretta": "Mister Fantastic"
+        },
+        {
+            "domanda": "Qual è il vero nome di Hulk?",
+            "risposte": [
                 "Bruce Banner",
-                "Thor Odinson",
-                "Steve Rogers"
+                "Bruce Wayne",
+                "Reed Richards",
+                "Hank Pym"
             ],
-            "risposta_corretta": "Thor Odinson"
-        },
-        {
-            "domanda": "Chi è il creatore di Hulk?",
-            "risposte": [
-                "Jack Kirby",
-                "Stan Lee",
-                "Frank Miller",
-                "Todd McFarlane"
-            ],
-            "risposta_corretta": "Stan Lee"
+            "risposta_corretta": "Bruce Banner"
         },
         {
             "domanda": "Qual è il nome della città in cui si svolgono le avventure di Batman?",
@@ -132,67 +132,67 @@
             "risposta_corretta": "Gotham City"
         },
         {
-            "domanda": "Chi è il nemico principale di Flash?",
+            "domanda": "Come si chiama la giornalista del Daily Planet amata da Superman?",
             "risposte": [
-                "Reverse Flash",
-                "Zoom",
-                "Captain Cold",
-                "Gorilla Grodd"
+                "Lois Lane",
+                "Lana Lang",
+                "Vicki Vale",
+                "Iris West"
             ],
-            "risposta_corretta": "Reverse Flash"
+            "risposta_corretta": "Lois Lane"
         },
         {
-            "domanda": "Qual è il nome del mentor di Green Lantern?",
+            "domanda": "Come si chiama l'alieno morente che consegna l'anello del potere a Hal Jordan, Lanterna Verde?",
             "risposte": [
                 "Sinestro",
                 "Kilowog",
-                "Hal Jordan",
-                "Abin Sur"
+                "Abin Sur",
+                "Tomar-Re"
             ],
             "risposta_corretta": "Abin Sur"
         },
         {
-            "domanda": "Quale supereroe ha una cintura con gadget a forma di pipistrello?",
+            "domanda": "Quale supereroe usa una cintura piena di gadget e armi a forma di pipistrello?",
             "risposte": [
                 "Superman",
                 "Wonder Woman",
-                "Green Lantern",
+                "Lanterna Verde",
                 "Batman"
             ],
             "risposta_corretta": "Batman"
         },
         {
-            "domanda": "Qual è il nome del robot amico di Astro Boy?",
+            "domanda": "Chi è l'autore del manga \"Astro Boy\"?",
             "risposte": [
-                "Mazinger Z",
-                "Voltron",
-                "Gundam",
-                "Uran"
+                "Osamu Tezuka",
+                "Go Nagai",
+                "Akira Toriyama",
+                "Leiji Matsumoto"
             ],
-            "risposta_corretta": "Uran"
+            "risposta_corretta": "Osamu Tezuka"
         },
         {
-            "domanda": "Chi è il nemico di Wolverine noto per il rivestimento di adamantio?",
+            "domanda": "Quale mutante, dotato di artigli e di un fattore rigenerante, è l'acerrimo nemico di Wolverine?",
             "risposte": [
                 "Sabretooth",
                 "Magneto",
                 "Juggernaut",
-                "Mystique"
+                "Mystica"
             ],
             "risposta_corretta": "Sabretooth"
         },
         {
-            "domanda": "Qual è il nome della ragazza adolescente che può controllare il tempo?",
+            "domanda": "Quale membro degli X-Men è in grado di controllare gli agenti atmosferici?",
             "risposte": [
-                "Storm",
+                "Tempesta",
                 "Rogue",
                 "Jean Grey",
                 "Jubilee"
             ],
-            "risposta_corretta": "Storm"
+            "risposta_corretta": "Tempesta"
         },
         {
-            "domanda": "Chi è il creatore di Deadpool?",
+            "domanda": "Quale disegnatore ha creato Deadpool insieme allo sceneggiatore Fabian Nicieza?",
             "risposte": [
                 "Rob Liefeld",
                 "Jim Lee",
@@ -202,7 +202,7 @@
             "risposta_corretta": "Rob Liefeld"
         },
         {
-            "domanda": "Qual è il nome del fumetto dove appare Hellboy?",
+            "domanda": "Quale casa editrice pubblica i fumetti di Hellboy di Mike Mignola?",
             "risposte": [
                 "Dark Horse Comics",
                 "Marvel Comics",
@@ -212,34 +212,34 @@
             "risposta_corretta": "Dark Horse Comics"
         },
         {
-            "domanda": "Chi è il nemico principale di Daredevil?",
+            "domanda": "Chi ha fondato la scuola per giovani mutanti da cui nascono gli X-Men?",
             "risposte": [
-                "Kingpin",
-                "Bullseye",
-                "The Punisher",
-                "Elektra"
+                "Professor X",
+                "Magneto",
+                "Ciclope",
+                "Bestia"
             ],
-            "risposta_corretta": "Kingpin"
+            "risposta_corretta": "Professor X"
         },
         {
-            "domanda": "Qual è il nome dell'intelligenza artificiale che aiuta Tony Stark?",
+            "domanda": "Come si chiama l'intelligenza artificiale che assiste Tony Stark nei primi film di Iron Man del Marvel Cinematic Universe?",
             "risposte": [
-                "Jarvis",
+                "J.A.R.V.I.S.",
                 "Ultron",
-                "Vision",
-                "Friday"
+                "Visione",
+                "Karen"
             ],
-            "risposta_corretta": "Jarvis"
+            "risposta_corretta": "J.A.R.V.I.S."
         },
         {
-            "domanda": "Chi è il famoso acerrimo nemico di Captain America con il teschio rosso?",
+            "domanda": "Quale supereroe Marvel è il re del Wakanda?",
             "risposte": [
-                "Red Skull",
-                "Baron Zemo",
-                "Crossbones",
-                "Winter Soldier"
+                "Black Panther",
+                "Luke Cage",
+                "Falcon",
+                "Blade"
             ],
-            "risposta_corretta": "Red Skull"
+            "risposta_corretta": "Black Panther"
         },
         {
             "domanda": "Qual è il vero nome di Daredevil?",
@@ -262,37 +262,37 @@
             "risposta_corretta": "Todd McFarlane"
         },
         {
-            "domanda": "Qual è il nome del gruppo di supereroi di Marvel che include Iron Man, Thor, Captain America e Hulk?",
+            "domanda": "Come si chiama il gruppo di supereroi Marvel che include Iron Man, Thor, Captain America e Hulk?",
             "risposte": [
-                "The Avengers",
-                "The X-Men",
-                "The Defenders",
-                "The Fantastic Four"
+                "Avengers",
+                "X-Men",
+                "Defenders",
+                "Fantastici Quattro"
             ],
-            "risposta_corretta": "The Avengers"
+            "risposta_corretta": "Avengers"
         },
         {
-            "domanda": "Chi è il supereroe noto per essere il più veloce del mondo?",
+            "domanda": "Quale supereroe DC è noto come \"l'uomo più veloce del mondo\"?",
             "risposte": [
-                "The Flash",
-                "Quicksilver",
+                "Flash",
+                "Aquaman",
                 "Green Arrow",
-                "Silver Surfer"
+                "Cyborg"
             ],
-            "risposta_corretta": "The Flash"
+            "risposta_corretta": "Flash"
         },
         {
-            "domanda": "Qual è il nome del geniale villain dell'universo di Batman che è noto per le sue abilità nel criminale?",
+            "domanda": "Quale nemico di Batman lascia indovinelli sulla scena dei suoi crimini?",
             "risposte": [
                 "Joker",
-                "Riddler",
-                "Penguin",
+                "Enigmista",
+                "Pinguino",
                 "Mr. Freeze"
             ],
-            "risposta_corretta": "Riddler"
+            "risposta_corretta": "Enigmista"
         },
         {
-            "domanda": "Chi è il creatore di Wonder Woman?",
+            "domanda": "Chi ha ideato il personaggio di Wonder Woman?",
             "risposte": [
                 "William Moulton Marston",
                 "Bob Kane",

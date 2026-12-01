@@ -2,17 +2,17 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Qual è il romanzo italiano considerato il più grande di tutti i tempi?",
+            "domanda": "Chi ha scritto \"I promessi sposi\"?",
             "risposte": [
-                "`Cent'anni di solitudine` di Gabriel García Márquez",
-                "`I promessi sposi` di Alessandro Manzoni",
-                "`La Divina Commedia` di Dante Alighieri",
-                "`Il Gattopardo` di Giuseppe Tomasi di Lampedusa"
+                "Alessandro Manzoni",
+                "Giovanni Verga",
+                "Ugo Foscolo",
+                "Ippolito Nievo"
             ],
-            "risposta_corretta": "`I promessi sposi` di Alessandro Manzoni"
+            "risposta_corretta": "Alessandro Manzoni"
         },
         {
-            "domanda": "Chi è l'autore della celebre opera teatrale 'Amleto'?",
+            "domanda": "Chi è l'autore della tragedia \"Amleto\"?",
             "risposte": [
                 "William Shakespeare",
                 "Luigi Pirandello",
@@ -22,37 +22,37 @@
             "risposta_corretta": "William Shakespeare"
         },
         {
-            "domanda": "Quale movimento letterario si è sviluppato in Italia tra la fine del XIX secolo e l'inizio del XX secolo?",
+            "domanda": "Quale movimento letterario, sviluppatosi in Italia nella seconda metà dell'Ottocento, ebbe in Giovanni Verga il suo massimo esponente?",
             "risposte": [
+                "Verismo",
                 "Romanticismo",
-                "Realismo",
                 "Decadentismo",
                 "Futurismo"
             ],
-            "risposta_corretta": "Decadentismo"
+            "risposta_corretta": "Verismo"
         },
         {
-            "domanda": "Qual è il nome del personaggio principale del romanzo 'Don Chisciotte della Mancia'?",
+            "domanda": "Come si chiama lo scudiero di Don Chisciotte nel romanzo di Miguel de Cervantes?",
             "risposte": [
                 "Sancho Panza",
+                "Ronzinante",
                 "Dulcinea del Toboso",
-                "Don Chisciotte",
-                "Ronzino"
+                "Lazarillo de Tormes"
             ],
-            "risposta_corretta": "Don Chisciotte"
+            "risposta_corretta": "Sancho Panza"
         },
         {
-            "domanda": "Quale opera letteraria narra il viaggio di Dante Alighieri attraverso l'Inferno, il Purgatorio e il Paradiso?",
+            "domanda": "Quale opera letteraria narra il viaggio di Dante attraverso l'Inferno, il Purgatorio e il Paradiso?",
             "risposte": [
-                "`Il Decameron` di Giovanni Boccaccio",
-                "`La vita nova` di Dante Alighieri",
-                "`Rime e prose` di Giosuè Carducci",
-                "`La Divina Commedia` di Dante Alighieri"
+                "Decameron",
+                "Vita nova",
+                "Canzoniere",
+                "Divina Commedia"
             ],
-            "risposta_corretta": "`La Divina Commedia` di Dante Alighieri"
+            "risposta_corretta": "Divina Commedia"
         },
         {
-            "domanda": "Qual è il nome del poeta italiano considerato il padre della lingua italiana?",
+            "domanda": "Quale poeta è considerato il padre della lingua italiana?",
             "risposte": [
                 "Alessandro Manzoni",
                 "Giovanni Boccaccio",
@@ -62,7 +62,7 @@
             "risposta_corretta": "Dante Alighieri"
         },
         {
-            "domanda": "Quale genere letterario comprende opere di fantasia che raccontano storie inventate?",
+            "domanda": "Come si chiama il genere letterario che comprende romanzi e racconti, cioè opere in prosa che narrano storie inventate?",
             "risposte": [
                 "Saggistica",
                 "Narrativa",
@@ -72,7 +72,7 @@
             "risposta_corretta": "Narrativa"
         },
         {
-            "domanda": "Chi è l'autrice del romanzo 'Orgoglio e pregiudizio'?",
+            "domanda": "Chi è l'autrice del romanzo \"Orgoglio e pregiudizio\"?",
             "risposte": [
                 "Jane Austen",
                 "Charlotte Brontë",
@@ -82,7 +82,7 @@
             "risposta_corretta": "Jane Austen"
         },
         {
-            "domanda": "Quale premio letterario viene assegnato ogni anno al miglior romanzo scritto in lingua italiana?",
+            "domanda": "Quale premio letterario italiano viene assegnato ogni anno a Roma, nel Ninfeo di Villa Giulia?",
             "risposte": [
                 "Premio Strega",
                 "Premio Campiello",
@@ -92,27 +92,27 @@
             "risposta_corretta": "Premio Strega"
         },
         {
-            "domanda": "Qual è il nome della celebre raccolta di fiabe di Charles Perrault?",
+            "domanda": "Con quale titolo è nota in Italia la celebre raccolta di fiabe pubblicata da Charles Perrault nel 1697?",
             "risposte": [
+                "I racconti di Mamma Oca",
                 "Le mille e una notte",
                 "I racconti di Canterbury",
-                "Fiabe italiane",
-                "Le fiabe di Perrault"
+                "Fiabe italiane"
             ],
-            "risposta_corretta": "Le fiabe di Perrault"
+            "risposta_corretta": "I racconti di Mamma Oca"
         },
         {
-            "domanda": "In quale opera letteraria si narra la storia di un amore proibito tra due giovani di famiglie rivali?",
+            "domanda": "Quale tragedia narra l'amore proibito tra due giovani di Verona appartenenti a famiglie rivali?",
             "risposte": [
-                "`Romeo e Giulietta` di William Shakespeare",
-                "`I Promessi Sposi` di Alessandro Manzoni",
-                "`Orgoglio e Pregiudizio` di Jane Austen",
-                "`Madame Bovary` di Gustave Flaubert"
+                "Romeo e Giulietta",
+                "Otello",
+                "Macbeth",
+                "Re Lear"
             ],
-            "risposta_corretta": "`Romeo e Giulietta` di William Shakespeare"
+            "risposta_corretta": "Romeo e Giulietta"
         },
         {
-            "domanda": "Quale scrittore italiano è considerato il maestro del racconto breve?",
+            "domanda": "Quale scrittore italiano è l'autore della raccolta \"Novelle per un anno\"?",
             "risposte": [
                 "Luigi Pirandello",
                 "Italo Calvino",
@@ -122,37 +122,37 @@
             "risposta_corretta": "Luigi Pirandello"
         },
         {
-            "domanda": "Qual è il nome del detective creato dalla scrittrice inglese Agatha Christie?",
+            "domanda": "Come si chiama l'investigatore belga creato da Agatha Christie?",
             "risposte": [
                 "Hercule Poirot",
-                "Miss Marple",
+                "Jules Maigret",
                 "Sherlock Holmes",
-                "Tommy e Tuppence Beresford"
+                "Auguste Dupin"
             ],
             "risposta_corretta": "Hercule Poirot"
         },
         {
-            "domanda": "Quale poeta italiano ha scritto la poesia 'La sera fiesolana'?",
+            "domanda": "Quale poeta italiano ha scritto la poesia \"La sera fiesolana\"?",
             "risposte": [
                 "Giovanni Pascoli",
                 "Gabriele D'Annunzio",
                 "Guido Gozzano",
                 "Eugenio Montale"
             ],
-            "risposta_corretta": "Giovanni Pascoli"
+            "risposta_corretta": "Gabriele D'Annunzio"
         },
         {
-            "domanda": "Quale opera letteraria descrive le vicende di un gruppo di ragazzi reclusi in un collegio durante la Seconda Guerra Mondiale?",
+            "domanda": "Come si chiama il protagonista del romanzo \"Il giovane Holden\" di J.D. Salinger?",
             "risposte": [
-                "`Il giovane Holden` di J.D. Salinger",
-                "`Il ritratto di Dorian Gray` di Oscar Wilde",
-                "`L'isola del tesoro` di Robert Louis Stevenson",
-                "`Le avventure di Tom Sawyer` di Mark Twain"
+                "Holden Caulfield",
+                "Dean Moriarty",
+                "Jay Gatsby",
+                "Tom Sawyer"
             ],
-            "risposta_corretta": "`Il giovane Holden` di J.D. Salinger"
+            "risposta_corretta": "Holden Caulfield"
         },
         {
-            "domanda": "Qual è il nome del movimento letterario che si è sviluppato in Francia nella seconda metà del XIX secolo?",
+            "domanda": "Quale movimento letterario francese della seconda metà dell'Ottocento ebbe in Émile Zola il suo principale teorico?",
             "risposte": [
                 "Romanticismo",
                 "Realismo",
@@ -172,7 +172,7 @@
             "risposta_corretta": "Ernest Hemingway"
         },
         {
-            "domanda": "Qual è il nome del protagonista del romanzo 'Il processo' di Franz Kafka?",
+            "domanda": "Qual è il nome del protagonista del romanzo \"Il processo\" di Franz Kafka?",
             "risposte": [
                 "Gregor Samsa",
                 "Joseph K.",
@@ -182,17 +182,17 @@
             "risposta_corretta": "Joseph K."
         },
         {
-            "domanda": "Quale opera letteraria narra la storia di un uomo che si trasforma in insetto?",
+            "domanda": "Quale romanzo di George Orwell è ambientato in uno Stato totalitario sorvegliato dal Grande Fratello?",
             "risposte": [
-                "`La metamorfosi` di Franz Kafka",
-                "`Il ritratto di Dorian Gray` di Oscar Wilde",
-                "`Il giovane Holden` di J.D. Salinger",
-                "`L'uomo invisibile` di Ralph Ellison"
+                "1984",
+                "La fattoria degli animali",
+                "Il mondo nuovo",
+                "Fahrenheit 451"
             ],
-            "risposta_corretta": "`La metamorfosi` di Franz Kafka"
+            "risposta_corretta": "1984"
         },
         {
-            "domanda": "A quale genere letterario appartiene l'opera 'Cent'anni di solitudine' di Gabriel García Márquez?",
+            "domanda": "A quale corrente letteraria appartiene il romanzo \"Cent'anni di solitudine\" di Gabriel García Márquez?",
             "risposte": [
                 "Romanzo storico",
                 "Fantasy",
@@ -202,17 +202,17 @@
             "risposta_corretta": "Realismo magico"
         },
         {
-            "domanda": "Quale opera letteraria italiana narra le vicende di un uomo in fuga per un delitto non commesso?",
+            "domanda": "Chi ha scritto il romanzo \"Il Gattopardo\"?",
             "risposte": [
-                "`I Promessi Sposi` di Alessandro Manzoni",
-                "`Delitto e castigo` di Fëdor Dostoevskij",
-                "`I Malavoglia` di Giovanni Verga",
-                "`Pinocchio` di Carlo Collodi"
+                "Giuseppe Tomasi di Lampedusa",
+                "Leonardo Sciascia",
+                "Luigi Pirandello",
+                "Elio Vittorini"
             ],
-            "risposta_corretta": "`I Promessi Sposi` di Alessandro Manzoni"
+            "risposta_corretta": "Giuseppe Tomasi di Lampedusa"
         },
         {
-            "domanda": "Quale poeta italiano è considerato il padre del Futurismo?",
+            "domanda": "Quale poeta italiano è il fondatore del Futurismo?",
             "risposte": [
                 "Filippo Tommaso Marinetti",
                 "Gabriele D'Annunzio",
@@ -222,17 +222,17 @@
             "risposta_corretta": "Filippo Tommaso Marinetti"
         },
         {
-            "domanda": "A quale genere letterario appartiene l'opera 'Don Chisciotte della Mancia' di Miguel de Cervantes?",
+            "domanda": "Chi ha scritto il romanzo \"Il nome della rosa\"?",
             "risposte": [
-                "Romanzo di cavalleria",
-                "Satira",
-                "Romanzo picaresco",
-                "Fantascienza"
+                "Umberto Eco",
+                "Italo Calvino",
+                "Alberto Moravia",
+                "Leonardo Sciascia"
             ],
-            "risposta_corretta": "Romanzo picaresco"
+            "risposta_corretta": "Umberto Eco"
         },
         {
-            "domanda": "Quale scrittore italiano ha vinto il Premio Nobel per la Letteratura nel 1990?",
+            "domanda": "Quale scrittore italiano ha vinto il Premio Nobel per la Letteratura nel 1959?",
             "risposte": [
                 "Salvatore Quasimodo",
                 "Eugenio Montale",
@@ -242,27 +242,27 @@
             "risposta_corretta": "Salvatore Quasimodo"
         },
         {
-            "domanda": "Qual è il nome del protagonista del romanzo 'Moby Dick' di Herman Melville?",
+            "domanda": "Come si chiama il capitano della baleniera Pequod nel romanzo \"Moby Dick\" di Herman Melville?",
             "risposte": [
                 "Ishmael",
-                "Ahab",
-                "Moby Dick",
-                "Pip"
+                "Achab",
+                "Starbuck",
+                "Queequeg"
             ],
-            "risposta_corretta": "Ahab"
+            "risposta_corretta": "Achab"
         },
         {
-            "domanda": "Quale opera letteraria narra la storia di un amore impossibile tra due giovani di classi sociali diverse?",
+            "domanda": "Chi è l'autore de \"Il piccolo principe\"?",
             "risposte": [
-                "`Romeo e Giulietta` di William Shakespeare",
-                "`Orgoglio e Pregiudizio` di Jane Austen",
-                "`Cime tempestose` di Emily Brontë",
-                "`Madame Bovary` di Gustave Flaubert"
+                "Antoine de Saint-Exupéry",
+                "Jules Verne",
+                "Victor Hugo",
+                "Albert Camus"
             ],
-            "risposta_corretta": "`Cime tempestose` di Emily Brontë"
+            "risposta_corretta": "Antoine de Saint-Exupéry"
         },
         {
-            "domanda": "Quale scrittore è considerato il padre della letteratura americana?",
+            "domanda": "Chi ha scritto il romanzo \"La lettera scarlatta\"?",
             "risposte": [
                 "Nathaniel Hawthorne",
                 "Edgar Allan Poe",
@@ -272,7 +272,7 @@
             "risposta_corretta": "Nathaniel Hawthorne"
         },
         {
-            "domanda": "A quale movimento letterario appartiene l'opera 'Ulisse' di James Joyce?",
+            "domanda": "A quale movimento letterario appartiene il romanzo \"Ulisse\" di James Joyce?",
             "risposte": [
                 "Modernismo",
                 "Realismo",
@@ -282,22 +282,22 @@
             "risposta_corretta": "Modernismo"
         },
         {
-            "domanda": "Quale opera letteraria descrive le vicende di un gruppo di amici che intraprendono un viaggio on the road attraverso gli Stati Uniti?",
+            "domanda": "Quale romanzo di Jack Kerouac, manifesto della Beat Generation, racconta i viaggi di Sal Paradise attraverso gli Stati Uniti?",
             "risposte": [
-                "`On the Road` di Jack Kerouac",
-                "`L'altrove` di Louis Ferdinand Céline",
-                "`Cent'anni di solitudine` di Gabriel García Márquez",
-                "`Il giovane Holden` di J.D. Salinger"
+                "Sulla strada",
+                "I vagabondi del Dharma",
+                "Big Sur",
+                "I sotterranei"
             ],
-            "risposta_corretta": "`On the Road` di Jack Kerouac"
+            "risposta_corretta": "Sulla strada"
         },
         {
-            "domanda": "Quale poeta italiano ha scritto la poesia 'Il giorno della memoria'?",
+            "domanda": "Quale poeta italiano ha scritto la poesia \"Mattina\", composta dal solo verso \"M'illumino d'immenso\"?",
             "risposte": [
                 "Giuseppe Ungaretti",
                 "Salvatore Quasimodo",
                 "Eugenio Montale",
-                "Alessandro Manzoni"
+                "Umberto Saba"
             ],
             "risposta_corretta": "Giuseppe Ungaretti"
         }

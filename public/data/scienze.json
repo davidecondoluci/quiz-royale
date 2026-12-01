@@ -2,14 +2,14 @@
     "playerImage": "/img/player.webp",
     "questions": [
         {
-            "domanda": "Quale pianeta del Sistema Solare ha la temperatura superficiale più alta?",
+            "domanda": "Qual è l'organo più esteso del corpo umano?",
             "risposte": [
-                "Venere",
-                "Mercurio",
-                "Giove",
-                "Marte"
+                "Pelle",
+                "Fegato",
+                "Cervello",
+                "Polmoni"
             ],
-            "risposta_corretta": "Venere"
+            "risposta_corretta": "Pelle"
         },
         {
             "domanda": "Qual è il nome della forza che attrae qualsiasi oggetto con massa verso il centro della Terra?",
@@ -47,7 +47,7 @@
                 "Respirazione cellulare",
                 "Fotosintesi",
                 "Fermentazione",
-                "Mitrosi"
+                "Mitosi"
             ],
             "risposta_corretta": "Fotosintesi"
         },
@@ -62,14 +62,14 @@
             "risposta_corretta": "Teoria del Big Bang"
         },
         {
-            "domanda": "Quale gas è responsabile dell'effetto serra sulla Terra?",
+            "domanda": "Quale elemento chimico è il principale componente minerale di ossa e denti?",
             "risposte": [
-                "Ossigeno",
-                "Azoto",
-                "Anidride carbonica",
-                "Metano"
+                "Calcio",
+                "Ferro",
+                "Sodio",
+                "Potassio"
             ],
-            "risposta_corretta": "Anidride carbonica"
+            "risposta_corretta": "Calcio"
         },
         {
             "domanda": "Qual è il nome del processo che trasforma le rocce sedimentarie in rocce metamorfiche?",
@@ -92,14 +92,14 @@
             "risposta_corretta": "Elefante africano"
         },
         {
-            "domanda": "Quale continente ospita la maggior parte della biodiversità sulla Terra?",
+            "domanda": "Qual è l'osso più lungo del corpo umano?",
             "risposte": [
-                "Africa",
-                "Sud America",
-                "Asia",
-                "Antartide"
+                "Femore",
+                "Tibia",
+                "Omero",
+                "Perone"
             ],
-            "risposta_corretta": "Sud America"
+            "risposta_corretta": "Femore"
         },
         {
             "domanda": "Quale organello cellulare è responsabile della produzione di energia?",
@@ -122,54 +122,54 @@
             "risposta_corretta": "Interfase"
         },
         {
-            "domanda": "Qual è il nome della forza che tiene uniti gli atomi nelle molecole?",
+            "domanda": "Come si chiama il legame in cui due atomi condividono una o più coppie di elettroni?",
             "risposte": [
-                "Forza nucleare forte",
-                "Forza nucleare debole",
-                "Forza elettromagnetica",
-                "Legami chimici"
+                "Legame covalente",
+                "Legame ionico",
+                "Legame metallico",
+                "Legame a idrogeno"
             ],
-            "risposta_corretta": "Legami chimici"
+            "risposta_corretta": "Legame covalente"
         },
         {
-            "domanda": "Quale elemento chimico è essenziale per la fotosintesi?",
+            "domanda": "Quale pigmento verde permette alle piante di assorbire la luce per la fotosintesi?",
             "risposte": [
-                "Idrogeno",
-                "Carbonio",
-                "Ossigeno",
-                "Azoto"
+                "Clorofilla",
+                "Emoglobina",
+                "Melanina",
+                "Carotene"
             ],
-            "risposta_corretta": "Carbonio"
+            "risposta_corretta": "Clorofilla"
         },
         {
-            "domanda": "Quale tipo di onda trasporta l'energia del suono?",
+            "domanda": "In quale di questi mezzi il suono NON può propagarsi?",
             "risposte": [
-                "Onde longitudinali",
-                "Onde trasversali",
-                "Onde elettromagnetiche",
-                "Onde meccaniche"
+                "Vuoto",
+                "Acqua",
+                "Aria",
+                "Acciaio"
             ],
-            "risposta_corretta": "Onde meccaniche"
+            "risposta_corretta": "Vuoto"
         },
         {
-            "domanda": "Qual è il nome della forza che agisce su un oggetto in movimento circolare?",
+            "domanda": "Come si chiama la forza, diretta verso il centro, che mantiene un oggetto in moto circolare?",
             "risposte": [
-                "Forza centrifuga",
-                "Momento angolare",
-                "Forza gravitazionale",
-                "Forza nucleare forte"
+                "Forza centripeta",
+                "Forza peso",
+                "Forza elastica",
+                "Forza magnetica"
             ],
-            "risposta_corretta": "Forza centrifuga"
+            "risposta_corretta": "Forza centripeta"
         },
         {
-            "domanda": "Quale pianeta del Sistema Solare ha il maggior numero di lune?",
+            "domanda": "Come si chiama il passaggio diretto di una sostanza dallo stato solido a quello gassoso?",
             "risposte": [
-                "Giove",
-                "Saturno",
-                "Urano",
-                "Nettuno"
+                "Sublimazione",
+                "Evaporazione",
+                "Fusione",
+                "Condensazione"
             ],
-            "risposta_corretta": "Giove"
+            "risposta_corretta": "Sublimazione"
         },
         {
             "domanda": "Quale teoria spiega il comportamento della luce come onda e particella?",
@@ -182,14 +182,14 @@
             "risposta_corretta": "Teoria quantistica"
         },
         {
-            "domanda": "Quale gas è il più abbondante nell'atmosfera terrestre?",
+            "domanda": "Quale gas nobile produce la tipica luce rosso-arancio delle insegne luminose?",
             "risposte": [
-                "Ossigeno",
-                "Azoto",
-                "Anidride carbonica",
-                "Metano"
+                "Neon",
+                "Elio",
+                "Argon",
+                "Xeno"
             ],
-            "risposta_corretta": "Azoto"
+            "risposta_corretta": "Neon"
         },
         {
             "domanda": "Quale processo geologico è responsabile della formazione delle montagne?",
@@ -217,17 +217,17 @@
                 "Respirazione cellulare",
                 "Fotosintesi",
                 "Fermentazione",
-                "Mitrosi"
+                "Mitosi"
             ],
             "risposta_corretta": "Respirazione cellulare"
         },
         {
-            "domanda": "Qual è il nome della forza che tiene uniti i nucleoni all'interno di un atomo?",
+            "domanda": "Qual è il nome della forza che tiene uniti protoni e neutroni nel nucleo atomico?",
             "risposte": [
                 "Forza nucleare forte",
                 "Forza nucleare debole",
                 "Forza elettromagnetica",
-                "Legami chimici"
+                "Forza gravitazionale"
             ],
             "risposta_corretta": "Forza nucleare forte"
         },
@@ -242,54 +242,54 @@
             "risposta_corretta": "DNA"
         },
         {
-            "domanda": "Quale tipo di onda trasporta l'energia della luce?",
+            "domanda": "Che tipo di onda è la luce?",
             "risposte": [
-                "Onde longitudinali",
-                "Onde trasversali",
-                "Onde elettromagnetiche",
-                "Onde meccaniche"
+                "Onda elettromagnetica",
+                "Onda sonora",
+                "Onda sismica",
+                "Onda meccanica"
             ],
-            "risposta_corretta": "Onde elettromagnetiche"
+            "risposta_corretta": "Onda elettromagnetica"
         },
         {
-            "domanda": "Qual è il nome del processo che trasforma l'energia potenziale gravitazionale in energia cinetica?",
+            "domanda": "Qual è il simbolo chimico del sodio?",
             "risposte": [
-                "Teoria della relatività generale",
-                "Teoria del Big Bang",
-                "Teoria quantistica",
-                "Teoria della gravitazione universale"
+                "Na",
+                "So",
+                "S",
+                "Sd"
             ],
-            "risposta_corretta": "Teoria della gravitazione universale"
+            "risposta_corretta": "Na"
         },
         {
-            "domanda": "Quale pianeta del Sistema Solare ha la giornata più lunga?",
+            "domanda": "Quale gruppo sanguigno è considerato donatore universale di globuli rossi?",
             "risposte": [
-                "Venere",
-                "Mercurio",
-                "Giove",
-                "Marte"
+                "0 negativo",
+                "AB positivo",
+                "A negativo",
+                "B positivo"
             ],
-            "risposta_corretta": "Venere"
+            "risposta_corretta": "0 negativo"
         },
         {
-            "domanda": "Quale teoria spiega l'origine degli elementi chimici nell'universo?",
+            "domanda": "Qual è il pH dell'acqua pura a 25 °C?",
             "risposte": [
-                "Teoria della relatività generale",
-                "Teoria del Big Bang",
-                "Teoria quantistica",
-                "Teoria della gravitazione universale"
+                "7",
+                "5",
+                "9",
+                "14"
             ],
-            "risposta_corretta": "Teoria del Big Bang"
+            "risposta_corretta": "7"
         },
         {
-            "domanda": "Quale gas è responsabile dell'effetto serra su Marte?",
+            "domanda": "Quanti cromosomi contiene una cellula somatica umana?",
             "risposte": [
-                "Ossigeno",
-                "Azoto",
-                "Anidride carbonica",
-                "Metano"
+                "46",
+                "23",
+                "44",
+                "48"
             ],
-            "risposta_corretta": "Anidride carbonica"
+            "risposta_corretta": "46"
         },
         {
             "domanda": "Qual è il nome del processo che trasforma le rocce ignee in rocce sedimentarie?",

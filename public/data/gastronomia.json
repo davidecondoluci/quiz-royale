@@ -2,10 +2,10 @@
     "playerImage": "/img/player_chef_hat.webp",
     "questions": [
         {
-            "domanda": "Qual è l'ingrediente principale della carbonara?",
+            "domanda": "Quale salume si usa nella ricetta tradizionale della carbonara?",
             "risposte": [
-                "Pancetta",
                 "Guanciale",
+                "Pancetta",
                 "Prosciutto crudo",
                 "Salsiccia"
             ],
@@ -22,22 +22,22 @@
             "risposta_corretta": "Latte di mucca"
         },
         {
-            "domanda": "Qual è l'origine della paella?",
+            "domanda": "In quale regione spagnola è nata la paella?",
             "risposte": [
-                "Italia",
-                "Francia",
-                "Spagna",
-                "Portogallo"
+                "Comunità Valenciana",
+                "Andalusia",
+                "Catalogna",
+                "Galizia"
             ],
-            "risposta_corretta": "Spagna"
+            "risposta_corretta": "Comunità Valenciana"
         },
         {
-            "domanda": "Quale vino è tradizionalmente utilizzato per il risotto alla milanese?",
+            "domanda": "Quale spezia dà il tipico colore giallo al risotto alla milanese?",
             "risposte": [
-                "Barolo",
-                "Chianti",
-                "Sangiovese",
-                "Zafferano"
+                "Zafferano",
+                "Curcuma",
+                "Paprika",
+                "Cannella"
             ],
             "risposta_corretta": "Zafferano"
         },
@@ -52,24 +52,24 @@
             "risposta_corretta": "Marocchina"
         },
         {
-            "domanda": "Quale alimento è alla base del tzatziki greco?",
+            "domanda": "Quale formaggio si usa nell'insalata greca tradizionale?",
             "risposte": [
-                "Melanzane",
-                "Peperoni",
-                "Cetrioli",
-                "Zucchine"
+                "Feta",
+                "Halloumi",
+                "Ricotta",
+                "Mozzarella"
             ],
-            "risposta_corretta": "Cetrioli"
+            "risposta_corretta": "Feta"
         },
         {
-            "domanda": "Qual è il formaggio principale della fonduta svizzera?",
+            "domanda": "Come si chiama il piatto svizzero di formaggio fuso servito con patate e sottaceti?",
             "risposte": [
-                "Gruyère",
-                "Emmental",
-                "Fontina",
-                "Provolone"
+                "Raclette",
+                "Rösti",
+                "Tartiflette",
+                "Fonduta"
             ],
-            "risposta_corretta": "Emmental"
+            "risposta_corretta": "Raclette"
         },
         {
             "domanda": "A quale regione italiana appartiene il prosciutto di Parma?",
@@ -112,14 +112,14 @@
             "risposta_corretta": "Cipolle"
         },
         {
-            "domanda": "Qual è l'ingrediente principale del ceviche peruviano?",
+            "domanda": "In quale succo viene marinato il pesce crudo del ceviche peruviano?",
             "risposte": [
-                "Gamberi",
-                "Pollo",
-                "Salmone",
-                "Pesce crudo"
+                "Lime",
+                "Arancia",
+                "Pomodoro",
+                "Mela"
             ],
-            "risposta_corretta": "Pesce crudo"
+            "risposta_corretta": "Lime"
         },
         {
             "domanda": "Quale alimento è alla base del gazpacho spagnolo?",
@@ -132,14 +132,14 @@
             "risposta_corretta": "Pomodori"
         },
         {
-            "domanda": "A quale paese è originario il sushi?",
+            "domanda": "Come si chiama il piatto giapponese di fettine di pesce crudo servite senza riso?",
             "risposte": [
-                "Giappone",
-                "Corea del Sud",
-                "Cina",
-                "Vietnam"
+                "Sashimi",
+                "Nigiri",
+                "Tempura",
+                "Ramen"
             ],
-            "risposta_corretta": "Giappone"
+            "risposta_corretta": "Sashimi"
         },
         {
             "domanda": "Qual è l'ingrediente principale della moussaka greca?",
@@ -152,14 +152,14 @@
             "risposta_corretta": "Melanzane"
         },
         {
-            "domanda": "Qual è l'origine del curry indiano?",
+            "domanda": "Da quale paese proviene il kimchi?",
             "risposte": [
+                "Corea",
+                "Giappone",
                 "Cina",
-                "Thailandia",
-                "India",
-                "Indonesia"
+                "Thailandia"
             ],
-            "risposta_corretta": "India"
+            "risposta_corretta": "Corea"
         },
         {
             "domanda": "Quale vino è tradizionalmente utilizzato per il coq au vin francese?",
@@ -172,14 +172,14 @@
             "risposta_corretta": "Pinot Noir"
         },
         {
-            "domanda": "Qual è l'ingrediente principale del dolce crème brûlée?",
+            "domanda": "Cosa ricopre la superficie della crème brûlée?",
             "risposte": [
-                "Cioccolato",
-                "Vaniglia",
-                "Caramello",
-                "Crema"
+                "Zucchero caramellato",
+                "Panna montata",
+                "Cacao in polvere",
+                "Granella di nocciole"
             ],
-            "risposta_corretta": "Vaniglia"
+            "risposta_corretta": "Zucchero caramellato"
         },
         {
             "domanda": "A quale regione italiana appartiene la bistecca alla fiorentina?",
@@ -192,44 +192,44 @@
             "risposta_corretta": "Toscana"
         },
         {
-            "domanda": "Quale tipo di pesce è utilizzato nel fish and chips inglese?",
+            "domanda": "Quale tipo di pesce è tradizionalmente utilizzato nel fish and chips inglese?",
             "risposte": [
-                "Salmone",
-                "Baccalà",
                 "Merluzzo",
+                "Salmone",
+                "Sgombro",
                 "Tonno"
             ],
             "risposta_corretta": "Merluzzo"
         },
         {
-            "domanda": "Quale ingrediente non può mancare nella salsa bolognese italiana?",
+            "domanda": "Quale ingrediente NON fa parte del ragù alla bolognese tradizionale?",
             "risposte": [
+                "Zucchine",
                 "Carote",
                 "Sedano",
-                "Pomodori",
-                "Zucchine"
+                "Pomodoro"
             ],
             "risposta_corretta": "Zucchine"
         },
         {
-            "domanda": "Qual è l'ingrediente principale della crema catalana spagnola?",
+            "domanda": "Qual è l'ingrediente principale dell'hummus?",
             "risposte": [
-                "Zucchero",
-                "Uova",
-                "Latte",
-                "Vaniglia"
+                "Ceci",
+                "Lenticchie",
+                "Fave",
+                "Fagioli"
             ],
-            "risposta_corretta": "Uova"
+            "risposta_corretta": "Ceci"
         },
         {
-            "domanda": "Da quale regione italiana proviene il formaggio pecorino?",
+            "domanda": "Quale formaggio è tipico della Valle d'Aosta?",
             "risposte": [
-                "Sardegna",
-                "Lazio",
-                "Calabria",
-                "Puglia"
+                "Fontina",
+                "Asiago",
+                "Taleggio",
+                "Castelmagno"
             ],
-            "risposta_corretta": "Sardegna"
+            "risposta_corretta": "Fontina"
         },
         {
             "domanda": "Qual è l'ingrediente principale delle arepas venezuelane?",
@@ -242,24 +242,24 @@
             "risposta_corretta": "Mais"
         },
         {
-            "domanda": "Quale ingrediente è fondamentale nella paella valenciana spagnola?",
+            "domanda": "Da quale regione italiana proviene il pesto alla genovese?",
             "risposte": [
-                "Riso",
-                "Orzo",
-                "Fregola",
-                "Quinoa"
+                "Liguria",
+                "Piemonte",
+                "Toscana",
+                "Lombardia"
             ],
-            "risposta_corretta": "Riso"
+            "risposta_corretta": "Liguria"
         },
         {
-            "domanda": "A quale paese è originaria la salsa tzatziki?",
+            "domanda": "Quali sono gli ingredienti base dello tzatziki greco?",
             "risposte": [
-                "Italia",
-                "Grecia",
-                "Libano",
-                "Turchia"
+                "Yogurt e cetrioli",
+                "Melanzane e tahina",
+                "Ceci e tahina",
+                "Pomodori e peperoni"
             ],
-            "risposta_corretta": "Grecia"
+            "risposta_corretta": "Yogurt e cetrioli"
         },
         {
             "domanda": "Qual è l'ingrediente principale della poutine canadese?",
@@ -272,24 +272,24 @@
             "risposta_corretta": "Patatine fritte"
         },
         {
-            "domanda": "Quale ingrediente non può mancare nelle enchiladas messicane?",
+            "domanda": "Quale ingrediente è indispensabile per preparare le enchiladas messicane?",
             "risposte": [
-                "Salsa verde",
-                "Salsa rossa",
                 "Tortillas di mais",
-                "Fagioli neri"
+                "Fagioli neri",
+                "Riso",
+                "Guacamole"
             ],
-            "risposta_corretta": "Fagioli neri"
+            "risposta_corretta": "Tortillas di mais"
         },
         {
-            "domanda": "Qual è l'ingrediente principale del sushi sashimi giapponese?",
+            "domanda": "Come si chiama la pasta piccante verde servita con il sushi?",
             "risposte": [
-                "Pesce crudo",
-                "Riso",
-                "Alga nori",
-                "Wasabi"
+                "Wasabi",
+                "Miso",
+                "Teriyaki",
+                "Tahina"
             ],
-            "risposta_corretta": "Pesce crudo"
+            "risposta_corretta": "Wasabi"
         },
         {
             "domanda": "A quale cucina è associata la salsa chimichurri?",

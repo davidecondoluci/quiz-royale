@@ -32,12 +32,12 @@
             "risposta_corretta": "Antartide"
         },
         {
-            "domanda": "Qual è l'uccello più veloce del mondo?",
+            "domanda": "Qual è l'uccello più veloce in picchiata?",
             "risposte": [
                 "Aquila reale",
                 "Falco pellegrino",
                 "Colibrì",
-                "Struzzo"
+                "Rondone"
             ],
             "risposta_corretta": "Falco pellegrino"
         },
@@ -52,22 +52,22 @@
             "risposta_corretta": "Ghepardo"
         },
         {
-            "domanda": "Qual è l'animale più velenoso del mondo?",
+            "domanda": "A quale gruppo di animali appartiene la vespa di mare (Chironex fleckeri)?",
             "risposte": [
-                "Serpente a sonagli",
-                "Rana freccia",
-                "Medusa scatola",
-                "Scorpione"
+                "Meduse",
+                "Insetti",
+                "Pesci",
+                "Serpenti marini"
             ],
-            "risposta_corretta": "Medusa scatola"
+            "risposta_corretta": "Meduse"
         },
         {
-            "domanda": "Qual è l'unico mammifero capace di volare?",
+            "domanda": "Qual è l'unico mammifero capace di volo attivo, battendo le ali?",
             "risposte": [
                 "Pipistrello",
                 "Scoiattolo volante",
-                "Aquila",
-                "Colibrì"
+                "Petauro dello zucchero",
+                "Colugo"
             ],
             "risposta_corretta": "Pipistrello"
         },
@@ -92,14 +92,14 @@
             "risposta_corretta": "Polpo"
         },
         {
-            "domanda": "Qual è l'animale più longevo del mondo?",
+            "domanda": "Quanti cuori ha un polpo?",
             "risposte": [
-                "Elefante",
-                "Balena della Groenlandia",
-                "Tartaruga gigante delle Galápagos",
-                "Carpa koi"
+                "1",
+                "2",
+                "3",
+                "4"
             ],
-            "risposta_corretta": "Tartaruga gigante delle Galápagos"
+            "risposta_corretta": "3"
         },
         {
             "domanda": "Quale di questi animali è noto per cambiare colore?",
@@ -122,24 +122,24 @@
             "risposta_corretta": "Bradipo"
         },
         {
-            "domanda": "Qual è il mammifero marino più intelligente?",
+            "domanda": "Come si chiama il sistema con cui delfini e pipistrelli si orientano tramite l'eco dei suoni che emettono?",
             "risposte": [
-                "Delfino",
-                "Squalo",
-                "Balena",
-                "Foca"
+                "Ecolocalizzazione",
+                "Bioluminescenza",
+                "Termoregolazione",
+                "Mimetismo"
             ],
-            "risposta_corretta": "Delfino"
+            "risposta_corretta": "Ecolocalizzazione"
         },
         {
-            "domanda": "Quale di questi animali ha la lingua più lunga rispetto al corpo?",
+            "domanda": "Di cosa si nutre principalmente il formichiere gigante?",
             "risposte": [
-                "Formichiere",
-                "Elefante",
-                "Giraffa",
-                "Serpente"
+                "Formiche e termiti",
+                "Frutta e bacche",
+                "Pesci e crostacei",
+                "Foglie e germogli"
             ],
-            "risposta_corretta": "Formichiere"
+            "risposta_corretta": "Formiche e termiti"
         },
         {
             "domanda": "Qual è l'animale simbolo dell'Australia?",
@@ -174,12 +174,12 @@
         {
             "domanda": "Qual è il serpente più lungo del mondo?",
             "risposte": [
-                "Serpente a sonagli",
+                "Anaconda verde",
                 "Mamba nero",
-                "Anaconda",
-                "Cobra"
+                "Pitone reticolato",
+                "Cobra reale"
             ],
-            "risposta_corretta": "Anaconda"
+            "risposta_corretta": "Pitone reticolato"
         },
         {
             "domanda": "Quale animale è noto per la sua memoria eccezionale?",
@@ -192,14 +192,14 @@
             "risposta_corretta": "Elefante"
         },
         {
-            "domanda": "Qual è l'animale più piccolo del mondo?",
+            "domanda": "Qual è l'uccello più piccolo del mondo?",
             "risposte": [
-                "Colibrì",
-                "Insetto foglia",
-                "Pipistrello calabrone",
-                "Rana di Monte Iberia"
+                "Colibrì ape",
+                "Scricciolo",
+                "Regolo",
+                "Passero"
             ],
-            "risposta_corretta": "Rana di Monte Iberia"
+            "risposta_corretta": "Colibrì ape"
         },
         {
             "domanda": "Quale di questi animali è un carnivoro?",
@@ -212,14 +212,14 @@
             "risposta_corretta": "Leone"
         },
         {
-            "domanda": "Qual è l'animale più grande mai esistito sulla Terra?",
+            "domanda": "Quale di questi mammiferi depone le uova?",
             "risposte": [
-                "Dinosauro",
-                "Balena blu",
-                "Elefante",
-                "Squalo bianco"
+                "Ornitorinco",
+                "Canguro",
+                "Koala",
+                "Vombato"
             ],
-            "risposta_corretta": "Balena blu"
+            "risposta_corretta": "Ornitorinco"
         },
         {
             "domanda": "Quale di questi animali vive in gruppo chiamato 'branco'?",
@@ -262,7 +262,7 @@
             "risposta_corretta": "Lemure"
         },
         {
-            "domanda": "Qual è il mammifero che dorme di più?",
+            "domanda": "Quale di questi mammiferi dorme più ore al giorno?",
             "risposte": [
                 "Gatto",
                 "Elefante",
@@ -292,14 +292,14 @@
             "risposta_corretta": "Panda gigante"
         },
         {
-            "domanda": "Quale di questi animali è noto per la sua capacità di mimetizzarsi?",
+            "domanda": "Quale di questi animali è un anfibio?",
             "risposte": [
-                "Serpente",
-                "Tigre",
-                "Camaleonte",
-                "Elefante"
+                "Salamandra",
+                "Lucertola",
+                "Iguana",
+                "Geco"
             ],
-            "risposta_corretta": "Camaleonte"
+            "risposta_corretta": "Salamandra"
         }
     ]
 }
