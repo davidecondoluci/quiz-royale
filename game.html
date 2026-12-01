@@ -1,320 +1,234 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quiz Royale - Game</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#9FD8E9" />
+    <meta name="description" content="Rispondi alle domande e sconfiggi il boss!" />
+    <title>Quiz Royale - Gioco</title>
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>"
     />
+    <link rel="preload" href="/img/bg_game.webp" as="image" type="image/webp" />
+    <link rel="preload" href="/img/boss.webp" as="image" type="image/webp" />
+    <link rel="preload" href="/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/PPMondwest-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="./style.css" />
     <script type="module" src="./main.js"></script>
   </head>
   <body class="bg-white">
-    <main x-data="quiz()" class="flex flex-col w-full lg:flex-row h-dvh">
-      <!-- Sidebar -->
+    <main
+      x-data="quiz()"
+      class="flex flex-col w-full overflow-hidden h-dvh lg:flex-row land:flex-row"
+    >
+      <!-- Arena -->
       <div
         id="game-view"
-        class="flex flex-col w-full lg:w-1/2 h-2/5 md:h-1/2 lg:h-full justify-between items-center p-2 md:p-4 lg:p-16 bg-cyan bg-[url('/img/bg_game.webp')] bg-bottom bg-no-repeat bg-cover"
+        class="flex flex-col items-center justify-between w-full p-2 h-2/5 md:h-1/2 md:p-4 lg:w-1/2 lg:h-full lg:p-12 xl:p-16 short:lg:p-8 land:w-1/2 land:h-full land:p-3 bg-cyan bg-[url('/img/bg_game.webp')] bg-bottom bg-no-repeat bg-cover"
       >
         <!-- Boss -->
         <div
-          class="flex flex-col items-center justify-start w-full space-y-1 h-1/2 md:space-y-2 lg:space-y-4"
+          class="flex flex-col items-center justify-start w-full min-h-0 space-y-1 h-1/2 md:space-y-2 lg:space-y-4"
         >
           <div
             id="boss-hp"
             class="flex flex-wrap items-center justify-center gap-1"
+            role="img"
+            :aria-label="'Punti vita del boss: ' + bossHp + ' su 30'"
           >
             <template x-for="heart in bossHp">
-              <img src="/img/hp_1.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_1.webp" alt="" width="80" height="74" class="w-4 h-4 lg:w-8 lg:h-8 short:lg:w-6 short:lg:h-6" />
             </template>
             <template x-for="heart in bossDamage">
-              <img src="/img/hp_0.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_0.webp" alt="" width="80" height="74" class="w-4 h-4 lg:w-8 lg:h-8 short:lg:w-6 short:lg:h-6" />
             </template>
           </div>
           <img
             id="boss-img"
             src="/img/boss.webp"
-            :src="currentQuestionIndex >= 30 ? '/img/injured_boss.webp' : '/img/boss.webp'"
-            class="w-auto mx-auto h-2/3"
+            :src="state === 'win' ? '/img/injured_boss.webp' : '/img/boss.webp'"
+            alt="Il boss"
+            width="780"
+            height="607"
+            class="object-contain w-auto min-h-0 mx-auto h-2/3"
           />
         </div>
         <!-- Player -->
         <div
-          class="flex flex-col items-center justify-end w-full space-y-1 h-1/2 md:space-y-2 lg:space-y-4"
+          class="flex flex-col items-center justify-end w-full min-h-0 space-y-1 h-1/2 md:space-y-2 lg:space-y-4"
         >
           <img
             id="player-img"
+            x-show="playerImage"
             :src="playerImage"
-            class="flex w-auto mx-auto h-2/4 top-4"
+            alt="Il tuo personaggio"
+            width="680"
+            height="710"
+            class="object-contain w-auto min-h-0 mx-auto h-2/4"
           />
           <div
             id="player-hp"
             class="flex flex-wrap items-center justify-center gap-1"
+            role="img"
+            :aria-label="'I tuoi punti vita: ' + playerHp + ' su 10'"
           >
             <template x-for="heart in playerHp">
-              <img src="/img/hp_1.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_1.webp" alt="" width="80" height="74" class="w-4 h-4 lg:w-8 lg:h-8 short:lg:w-6 short:lg:h-6" />
             </template>
             <template x-for="heart in playerDamage">
-              <img src="/img/hp_0.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_0.webp" alt="" width="80" height="74" class="w-4 h-4 lg:w-8 lg:h-8 short:lg:w-6 short:lg:h-6" />
             </template>
           </div>
         </div>
       </div>
+
       <!-- Quiz -->
       <div
         id="quiz-view"
-        x-show="state == 'game'"
-        class="flex flex-col items-center justify-between w-full p-3 bg-white h-3/5 md:h-1/2 lg:w-1/2 lg:h-full md:p-6 lg:p-16"
+        x-show="state === 'game' || state === 'loading'"
+        class="flex flex-col items-center w-full min-h-0 p-3 bg-white h-3/5 md:h-1/2 md:p-6 lg:w-1/2 lg:h-full lg:p-12 xl:p-16 short:lg:p-8 land:w-1/2 land:h-full land:p-3"
       >
         <!-- Logo -->
         <a
           href="index.html"
-          class="block w-full max-w-[200px] md:max-w-[180px] lg:max-w-xs"
+          aria-label="Torna alla home"
+          class="block w-full shrink-0 max-w-[160px] md:max-w-[180px] lg:max-w-xs short:lg:max-w-[220px] tiny:hidden land:hidden"
         >
           <h1>
             <svg
-              class="w-full overflow-visible"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 594 150"
-              fill="none"
+            class="w-full overflow-visible"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 594 150"
+            fill="none"
             >
-              <g fill="#000">
-                <path
-                  d="M52 89v-5h9v-4h5v-5h4v-9h5V38h-5V28h-4v-5h-5v-4h-9v-5H23v5h-9v4H9v5H5v10H0v28h5v9h4v5h5v4h9v5h5v5h5v4h9v5h14v5h19v-5H61v-5h-9v-4h-5v-5h5Zm-24-5v-4h-5v-5h-4v-9h-5V38h5V28h4v-5h5v-4h19v4h5v5h4v10h5v28h-5v9h-4v5h-5v4H28Z"
-                />
-                <path
-                  d="M141 84v5h-19v-9h-5v-5h5V42h-5v-4h19v46h5Zm-28 0h4v-4h-4v4Zm-5-4h-5V38H84v4h5v38h5v4h4v5h15v-5h-5v-4Z"
-                />
-                <path
-                  d="M167 84h4v5h-23v-5h4V52h-4v-5h4v-5h5v-4h5v-5h4v51h1Zm0-70h-15v14h15V14Z"
-                />
-                <path
-                  d="M223 80h-5v4h-26v-4h5v-5h5v-5h4v-4h5v-5h5v-5h4v-4h5V38h-37v-5h-5v9h-5v10h5v-5h5v-5h28v5h-5v5h-5v4h-4v5h-5v5h-5v4h-4v5h-5v5h-5v9h45v-5h4v-9h-4v5Z"
-                />
-                <path
-                  d="M324 80h-5v-5h-5v-5h-4v-4h-5v-5h-5v-5h10v-4h4v-5h5V23h-5v-4h-4v-5h-52v5h9v65h-9v5h33v-5h-10V61h5v5h5v4h5v5h4v5h5v4h5v5h23v-5h-9v-4Zm-43-28V19h19v4h5v24h-5v5h-19Z"
-                />
-                <path
-                  d="M387 47h-5v-5h-9v-4h-19v4h-9v5h-5v9h-5v14h5v10h5v4h9v5h19v-5h9v-4h5V70h5V56h-5v-9Zm-9 23h-5v10h-5v4h-9v-4h-5V70h-5V56h5v-9h5v-5h9v5h5v9h5v14Z"
-                />
-                <path
-                  d="M425 77h4v12h-4v9h-5v-9h-5V77h-5V66h-4V54h-5V42h-7v-4h28v4h-7v12h5v12h5v11Zm4 0h5V66h-5v11Zm3-35h7v12h4V42h7v-4h-18v4Zm2 24h5V54h-5v12Zm-19 37h-5v5h-14v9h14v-4h5v-5h5V98h-5v5Z"
-                />
-                <path
-                  d="M492 89v-5h-9v-4h5V61h-5v-5h5v-9h-5v-5h-9v5h-5v5h-14v-5h5v-5h4v-4h28v4h5v5h5v37h5v5h-15Zm-18-9h-5V70h5v-4h9v-5h-14v5h-9v4h-5v10h5v4h4v5h19v-5h-9v-4Z"
-                />
-                <path
-                  d="M551 103h-5v5h-9v-5h-5V0h-4v5h-5v4h-5v5h-4v5h4v84h-4v5h-10v-5h-4v14h-5v10h5v-5h4v-5h5v-5h9v29h3v9h9v-9h2v-29h10v5h4v5h5v5h5v-10h-5v-14Z"
-                />
-                <path
-                  d="M593 80h-4v-5h4v5Zm-37-24v14h5v10h4v4h19v5h-28v-5h-5v-4h-5V70h-4V56h4v-9h5v-5h5v-4h28v4h5v5h4v9h-37Zm0-4h23v-5h-4v-5h-14v5h-5v5Zm33 28h-5v4h5v-4Z"
-                />
-              </g>
+            <g fill="#000">
+              <path
+                d="M52 89v-5h9v-4h5v-5h4v-9h5V38h-5V28h-4v-5h-5v-4h-9v-5H23v5h-9v4H9v5H5v10H0v28h5v9h4v5h5v4h9v5h5v5h5v4h9v5h14v5h19v-5H61v-5h-9v-4h-5v-5h5Zm-24-5v-4h-5v-5h-4v-9h-5V38h5V28h4v-5h5v-4h19v4h5v5h4v10h5v28h-5v9h-4v5h-5v4H28Z"
+              />
+              <path
+                d="M141 84v5h-19v-9h-5v-5h5V42h-5v-4h19v46h5Zm-28 0h4v-4h-4v4Zm-5-4h-5V38H84v4h5v38h5v4h4v5h15v-5h-5v-4Z"
+              />
+              <path
+                d="M167 84h4v5h-23v-5h4V52h-4v-5h4v-5h5v-4h5v-5h4v51h1Zm0-70h-15v14h15V14Z"
+              />
+              <path
+                d="M223 80h-5v4h-26v-4h5v-5h5v-5h4v-4h5v-5h5v-5h4v-4h5V38h-37v-5h-5v9h-5v10h5v-5h5v-5h28v5h-5v5h-5v4h-4v5h-5v5h-5v4h-4v5h-5v5h-5v9h45v-5h4v-9h-4v5Z"
+              />
+              <path
+                d="M324 80h-5v-5h-5v-5h-4v-4h-5v-5h-5v-5h10v-4h4v-5h5V23h-5v-4h-4v-5h-52v5h9v65h-9v5h33v-5h-10V61h5v5h5v4h5v5h4v5h5v4h5v5h23v-5h-9v-4Zm-43-28V19h19v4h5v24h-5v5h-19Z"
+              />
+              <path
+                d="M387 47h-5v-5h-9v-4h-19v4h-9v5h-5v9h-5v14h5v10h5v4h9v5h19v-5h9v-4h5V70h5V56h-5v-9Zm-9 23h-5v10h-5v4h-9v-4h-5V70h-5V56h5v-9h5v-5h9v5h5v9h5v14Z"
+              />
+              <path
+                d="M425 77h4v12h-4v9h-5v-9h-5V77h-5V66h-4V54h-5V42h-7v-4h28v4h-7v12h5v12h5v11Zm4 0h5V66h-5v11Zm3-35h7v12h4V42h7v-4h-18v4Zm2 24h5V54h-5v12Zm-19 37h-5v5h-14v9h14v-4h5v-5h5V98h-5v5Z"
+              />
+              <path
+                d="M492 89v-5h-9v-4h5V61h-5v-5h5v-9h-5v-5h-9v5h-5v5h-14v-5h5v-5h4v-4h28v4h5v5h5v37h5v5h-15Zm-18-9h-5V70h5v-4h9v-5h-14v5h-9v4h-5v10h5v4h4v5h19v-5h-9v-4Z"
+              />
+              <path
+                d="M551 103h-5v5h-9v-5h-5V0h-4v5h-5v4h-5v5h-4v5h4v84h-4v5h-10v-5h-4v14h-5v10h5v-5h4v-5h5v-5h9v29h3v9h9v-9h2v-29h10v5h4v5h5v5h5v-10h-5v-14Z"
+              />
+              <path
+                d="M593 80h-4v-5h4v5Zm-37-24v14h5v10h4v4h19v5h-28v-5h-5v-4h-5V70h-4V56h4v-9h5v-5h5v-4h28v4h5v5h4v9h-37Zm0-4h23v-5h-4v-5h-14v5h-5v5Zm33 28h-5v4h5v-4Z"
+              />
+            </g>
             </svg>
           </h1>
         </a>
-        <!-- Questions and Answers -->
-        <div class="flex flex-col w-full space-y-2 md:space-y-3 lg:space-y-4">
-          <h2
-            x-text="currentQuestion ? currentQuestion.domanda : ''"
-            class="text-sm text-center md:text-xl lg:text-2xl min-h-12 md:min-h-16 lg:min-h-24"
-          ></h2>
+        <!-- Domanda e risposte (scrollabile se il testo è lungo) -->
+        <div class="flex flex-col flex-1 w-full min-h-0 py-2 overflow-y-auto md:py-4">
+          <div class="flex flex-col w-full my-auto space-y-2 md:space-y-3 lg:space-y-4 2xl:space-y-6">
+            <h2
+              x-text="currentQuestion ? currentQuestion.domanda : ''"
+              aria-live="polite"
+              class="text-sm text-center md:text-xl lg:text-xl xl:text-2xl 2xl:text-3xl short:lg:text-lg land:text-sm"
+            ></h2>
 
-          <template x-if="currentQuestion">
-            <template x-for="answer in currentQuestion.risposte">
-              <button
-                id="answer"
-                x-text="answer"
-                @click="answerQuestion(answer)"
-                class="text-sm md:text-lg lg:text-2xl font-serif px-3 py-1.5 md:px-4 md:py-2 lg:px-16 lg:py-4 bg-midgray text-white border-2 border-darkgray hover:bg-darkgray hover:text-white transition-colors duration-300 ease-in-out"
-              ></button>
-            </template>
-          </template>
-        </div>
-        <!-- Number of questions and Exit -->
-        <div class="flex flex-row items-center justify-between w-full">
-          <div x-show="state == 'game'" class="flex w-1/2">
-            <p class="font-sans text-xs md:text-sm lg:text-base">
-              Domanda <span x-text="questionCounter"></span>/30
-            </p>
+            <!-- Su schermi larghi e alti le risposte vanno in griglia 2x2 -->
+            <div class="grid grid-cols-1 gap-2 md:gap-3 lg:gap-4 tall:xl:grid-cols-2">
+              <template x-for="(answer, i) in (currentQuestion ? currentQuestion.risposte : [])" :key="currentQuestionIndex + '-' + i">
+                <button
+                  type="button"
+                  x-text="answer"
+                  @click="answerQuestion(answer)"
+                  :class="answerClass(answer)"
+                  :aria-disabled="picked !== null"
+                  class="font-serif text-sm transition-colors duration-200 ease-in-out border-2 md:text-lg lg:text-lg xl:text-2xl short:lg:text-base land:text-sm px-3 py-1.5 md:px-4 md:py-2 lg:px-6 lg:py-3 xl:py-4 short:lg:py-2 land:py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-darkblue"
+                ></button>
+              </template>
+            </div>
           </div>
-          <a
+        </div>
+        <!-- Contatore e uscita -->
+        <div class="flex flex-row items-center justify-between w-full shrink-0">
+          <p class="font-sans text-xs md:text-sm lg:text-base">
+            Domanda <span x-text="questionCounter"></span>/30
+          </p>
+          <button
+            type="button"
             @click="exitGame"
-            class="font-serif text-xs md:text-sm lg:text-base px-4 py-1.5 md:px-8 md:py-2 bg-red text-white hover:bg-darkred transition-colors duration-300 ease-in-out cursor-pointer"
+            class="font-serif text-xs md:text-sm lg:text-base px-4 py-1.5 md:px-8 md:py-2 bg-red text-white hover:bg-darkred transition-colors duration-300 ease-in-out"
           >
             Esci
-          </a>
+          </button>
         </div>
       </div>
 
-      <!-- Game over -->
+      <!-- Fine partita (vittoria / sconfitta) -->
       <div
-        x-show="state == 'lose'"
+        x-show="state === 'win' || state === 'lose'"
         x-cloak
-        class="flex flex-col items-center justify-center w-full p-4 space-y-4 text-center text-black bg-white h-3/5 md:h-1/2 lg:w-1/2 lg:h-full lg:justify-start lg:p-16 md:space-y-8 lg:space-y-12"
+        class="flex flex-col items-center justify-center w-full min-h-0 p-4 overflow-y-auto text-center text-black bg-white h-3/5 md:h-1/2 md:p-8 lg:w-1/2 lg:h-full lg:p-12 xl:p-16 land:w-1/2 land:h-full land:p-3"
       >
-        <!-- Logo -->
-        <a
-          href="index.html"
-          class="block w-full max-w-[140px] md:max-w-[180px] lg:max-w-xs"
-        >
-          <h1>
-            <svg
-              class="w-full overflow-visible"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 594 150"
-              fill="none"
-            >
-              <g fill="#000">
-                <path
-                  d="M52 89v-5h9v-4h5v-5h4v-9h5V38h-5V28h-4v-5h-5v-4h-9v-5H23v5h-9v4H9v5H5v10H0v28h5v9h4v5h5v4h9v5h5v5h5v4h9v5h14v5h19v-5H61v-5h-9v-4h-5v-5h5Zm-24-5v-4h-5v-5h-4v-9h-5V38h5V28h4v-5h5v-4h19v4h5v5h4v10h5v28h-5v9h-4v5h-5v4H28Z"
-                />
-                <path
-                  d="M141 84v5h-19v-9h-5v-5h5V42h-5v-4h19v46h5Zm-28 0h4v-4h-4v4Zm-5-4h-5V38H84v4h5v38h5v4h4v5h15v-5h-5v-4Z"
-                />
-                <path
-                  d="M167 84h4v5h-23v-5h4V52h-4v-5h4v-5h5v-4h5v-5h4v51h1Zm0-70h-15v14h15V14Z"
-                />
-                <path
-                  d="M223 80h-5v4h-26v-4h5v-5h5v-5h4v-4h5v-5h5v-5h4v-4h5V38h-37v-5h-5v9h-5v10h5v-5h5v-5h28v5h-5v5h-5v4h-4v5h-5v5h-5v4h-4v5h-5v5h-5v9h45v-5h4v-9h-4v5Z"
-                />
-                <path
-                  d="M324 80h-5v-5h-5v-5h-4v-4h-5v-5h-5v-5h10v-4h4v-5h5V23h-5v-4h-4v-5h-52v5h9v65h-9v5h33v-5h-10V61h5v5h5v4h5v5h4v5h5v4h5v5h23v-5h-9v-4Zm-43-28V19h19v4h5v24h-5v5h-19Z"
-                />
-                <path
-                  d="M387 47h-5v-5h-9v-4h-19v4h-9v5h-5v9h-5v14h5v10h5v4h9v5h19v-5h9v-4h5V70h5V56h-5v-9Zm-9 23h-5v10h-5v4h-9v-4h-5V70h-5V56h5v-9h5v-5h9v5h5v9h5v14Z"
-                />
-                <path
-                  d="M425 77h4v12h-4v9h-5v-9h-5V77h-5V66h-4V54h-5V42h-7v-4h28v4h-7v12h5v12h5v11Zm4 0h5V66h-5v11Zm3-35h7v12h4V42h7v-4h-18v4Zm2 24h5V54h-5v12Zm-19 37h-5v5h-14v9h14v-4h5v-5h5V98h-5v5Z"
-                />
-                <path
-                  d="M492 89v-5h-9v-4h5V61h-5v-5h5v-9h-5v-5h-9v5h-5v5h-14v-5h5v-5h4v-4h28v4h5v5h5v37h5v5h-15Zm-18-9h-5V70h5v-4h9v-5h-14v5h-9v4h-5v10h5v4h4v5h19v-5h-9v-4Z"
-                />
-                <path
-                  d="M551 103h-5v5h-9v-5h-5V0h-4v5h-5v4h-5v5h-4v5h4v84h-4v5h-10v-5h-4v14h-5v10h5v-5h4v-5h5v-5h9v29h3v9h9v-9h2v-29h10v5h4v5h5v5h5v-10h-5v-14Z"
-                />
-                <path
-                  d="M593 80h-4v-5h4v5Zm-37-24v14h5v10h4v4h19v5h-28v-5h-5v-4h-5V70h-4V56h4v-9h5v-5h5v-4h28v4h5v5h4v9h-37Zm0-4h23v-5h-4v-5h-14v5h-5v5Zm33 28h-5v4h5v-4Z"
-                />
-              </g>
-            </svg>
-          </h1>
-        </a>
-        <!-- Game over message -->
-        <div class="flex flex-col space-y-2 md:space-y-6 lg:space-y-8">
-          <h3 class="text-4xl md:text-7xl lg:text-9xl">Hai perso!</h3>
-          <p class="text-xs md:text-sm lg:text-base">
-            Non scoraggiarti, puoi sempre riprovare o cambiare argomento
-          </p>
-          <!-- Buttons -->
-          <div
-            class="flex flex-col flex-wrap items-center justify-center w-full gap-2 lg:flex-row md:gap-4"
-          >
-            <button
-              @click="restartGame"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-blue text-white hover:bg-darkblue transition-colors duration-300 ease-in-out"
-            >
-              Ricomincia
-            </button>
-            <button
-              @click="changeTopic"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-green text-white hover:bg-darkgreen transition-colors duration-300 ease-in-out"
-            >
-              Cambia Argomento
-            </button>
-            <button
-              @click="exitGame"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-red text-white hover:bg-darkred transition-colors duration-300 ease-in-out cursor-pointer"
-            >
-              Esci
-            </button>
+        <div class="flex flex-col items-center w-full max-w-xl my-auto space-y-4 md:space-y-6 xl:space-y-8 land:space-y-2">
+          <h2
+            class="font-serif text-5xl leading-none whitespace-nowrap md:text-6xl xl:text-7xl 2xl:text-8xl land:text-4xl"
+            :class="state === 'win' ? 'text-darkgreen' : 'text-darkred'"
+            x-text="endTitle"
+          ></h2>
+
+          <!-- Riepilogo -->
+          <div class="grid w-full grid-cols-2 gap-2 md:gap-4">
+            <div class="flex flex-col items-center p-2 border-2 md:p-4 border-midgray land:p-1">
+              <span class="text-2xl md:text-4xl xl:text-5xl land:text-xl" x-text="bossDamage + '/30'"></span>
+              <span class="text-xs md:text-sm">risposte corrette</span>
+            </div>
+            <div class="flex flex-col items-center p-2 border-2 md:p-4 border-midgray land:p-1">
+              <span class="flex items-center gap-2 text-2xl md:text-4xl xl:text-5xl land:text-xl">
+                <img src="/img/hp_1.webp" alt="" width="80" height="74" class="w-5 h-5 md:w-8 md:h-8 xl:w-10 xl:h-10 land:w-4 land:h-4" />
+                <span x-text="playerHp + '/10'"></span>
+              </span>
+              <span class="text-xs md:text-sm">punti vita rimasti</span>
+            </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Victory -->
-      <div
-        x-show="state == 'win'"
-        x-cloak
-        class="flex flex-col items-center justify-center w-full p-3 space-y-3 text-center text-black bg-white h-3/5 md:h-1/2 lg:w-1/2 lg:h-full md:p-6 lg:p-16 md:space-y-6 lg:space-y-12"
-      >
-        <!-- Logo -->
-        <a
-          href="index.html"
-          class="block w-full max-w-[120px] md:max-w-[180px] lg:max-w-xs"
-        >
-          <h1>
-            <svg
-              class="w-full overflow-visible"
-              xmlns="http://www.w3.org/2000/svg"
-              viewBox="0 0 594 150"
-              fill="none"
-            >
-              <g fill="#000">
-                <path
-                  d="M52 89v-5h9v-4h5v-5h4v-9h5V38h-5V28h-4v-5h-5v-4h-9v-5H23v5h-9v4H9v5H5v10H0v28h5v9h4v5h5v4h9v5h5v5h5v4h9v5h14v5h19v-5H61v-5h-9v-4h-5v-5h5Zm-24-5v-4h-5v-5h-4v-9h-5V38h5V28h4v-5h5v-4h19v4h5v5h4v10h5v28h-5v9h-4v5h-5v4H28Z"
-                />
-                <path
-                  d="M141 84v5h-19v-9h-5v-5h5V42h-5v-4h19v46h5Zm-28 0h4v-4h-4v4Zm-5-4h-5V38H84v4h5v38h5v4h4v5h15v-5h-5v-4Z"
-                />
-                <path
-                  d="M167 84h4v5h-23v-5h4V52h-4v-5h4v-5h5v-4h5v-5h4v51h1Zm0-70h-15v14h15V14Z"
-                />
-                <path
-                  d="M223 80h-5v4h-26v-4h5v-5h5v-5h4v-4h5v-5h5v-5h4v-4h5V38h-37v-5h-5v9h-5v10h5v-5h5v-5h28v5h-5v5h-5v4h-4v5h-5v5h-5v4h-4v5h-5v5h-5v9h45v-5h4v-9h-4v5Z"
-                />
-                <path
-                  d="M324 80h-5v-5h-5v-5h-4v-4h-5v-5h-5v-5h10v-4h4v-5h5V23h-5v-4h-4v-5h-52v5h9v65h-9v5h33v-5h-10V61h5v5h5v4h5v5h4v5h5v4h5v5h23v-5h-9v-4Zm-43-28V19h19v4h5v24h-5v5h-19Z"
-                />
-                <path
-                  d="M387 47h-5v-5h-9v-4h-19v4h-9v5h-5v9h-5v14h5v10h5v4h9v5h19v-5h9v-4h5V70h5V56h-5v-9Zm-9 23h-5v10h-5v4h-9v-4h-5V70h-5V56h5v-9h5v-5h9v5h5v9h5v14Z"
-                />
-                <path
-                  d="M425 77h4v12h-4v9h-5v-9h-5V77h-5V66h-4V54h-5V42h-7v-4h28v4h-7v12h5v12h5v11Zm4 0h5V66h-5v11Zm3-35h7v12h4V42h7v-4h-18v4Zm2 24h5V54h-5v12Zm-19 37h-5v5h-14v9h14v-4h5v-5h5V98h-5v5Z"
-                />
-                <path
-                  d="M492 89v-5h-9v-4h5V61h-5v-5h5v-9h-5v-5h-9v5h-5v5h-14v-5h5v-5h4v-4h28v4h5v5h5v37h5v5h-15Zm-18-9h-5V70h5v-4h9v-5h-14v5h-9v4h-5v10h5v4h4v5h19v-5h-9v-4Z"
-                />
-                <path
-                  d="M551 103h-5v5h-9v-5h-5V0h-4v5h-5v4h-5v5h-4v5h4v84h-4v5h-10v-5h-4v14h-5v10h5v-5h4v-5h5v-5h9v29h3v9h9v-9h2v-29h10v5h4v5h5v5h5v-10h-5v-14Z"
-                />
-                <path
-                  d="M593 80h-4v-5h4v5Zm-37-24v14h5v10h4v4h19v5h-28v-5h-5v-4h-5V70h-4V56h4v-9h5v-5h5v-4h28v4h5v5h4v9h-37Zm0-4h23v-5h-4v-5h-14v5h-5v5Zm33 28h-5v4h5v-4Z"
-                />
-              </g>
-            </svg>
-          </h1>
-        </a>
-        <!-- Victory message -->
-        <div class="flex flex-col space-y-2 md:space-y-6 lg:space-y-8">
-          <h3 class="text-4xl md:text-7xl lg:text-9xl">Hai vinto!</h3>
-          <p class="text-xs md:text-sm lg:text-base">
-            Complimenti, sei riuscito a sconfiggere il boss
-          </p>
-          <!-- Buttons -->
-          <div
-            class="flex flex-col flex-wrap items-center justify-center w-full gap-2 lg:flex-row md:gap-4"
-          >
+          <p class="text-xs md:text-sm lg:text-base" x-text="endMessage"></p>
+
+          <!-- Bottoni -->
+          <div class="flex flex-col items-stretch w-full gap-2 sm:flex-row sm:justify-center md:gap-3">
             <button
+              type="button"
               @click="restartGame"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-blue text-white hover:bg-darkblue transition-colors duration-300 ease-in-out"
+              class="text-sm md:text-lg xl:text-xl font-serif whitespace-nowrap px-6 py-2 md:px-8 bg-blue text-white hover:bg-darkblue transition-colors duration-300 ease-in-out land:py-1"
             >
               Ricomincia
             </button>
             <button
+              type="button"
               @click="changeTopic"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-green text-white hover:bg-darkgreen transition-colors duration-300 ease-in-out"
+              class="text-sm md:text-lg xl:text-xl font-serif whitespace-nowrap px-6 py-2 md:px-8 bg-green text-white hover:bg-darkgreen transition-colors duration-300 ease-in-out land:py-1"
             >
-              Cambia Argomento
+              Cambia argomento
             </button>
-            <a
+            <button
+              type="button"
               @click="exitGame"
-              class="text-sm md:text-lg lg:text-2xl font-serif px-6 py-1.5 md:px-8 md:py-2 bg-red text-white hover:bg-darkred transition-colors duration-300 ease-in-out cursor-pointer"
+              class="text-sm md:text-lg xl:text-xl font-serif whitespace-nowrap px-6 py-2 md:px-8 bg-red text-white hover:bg-darkred transition-colors duration-300 ease-in-out land:py-1"
             >
               Esci
-            </a>
+            </button>
           </div>
         </div>
       </div>

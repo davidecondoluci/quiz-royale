@@ -1,11 +1,26 @@
 /** @type {import('tailwindcss').Config} */
-const defaultTheme = require("tailwindcss/defaultTheme");
+import defaultTheme from "tailwindcss/defaultTheme";
+
 export default {
-  content: ["./**/*.{html,js}"],
+  content: ["./index.html", "./topics.html", "./game.html", "./main.js"],
+  future: {
+    // Evita l'hover "appiccicoso" sui dispositivi touch
+    hoverOnlyWhenSupported: true,
+  },
   theme: {
     extend: {
+      screens: {
+        // Smartphone in orizzontale (poca altezza)
+        land: { raw: "(orientation: landscape) and (max-height: 540px)" },
+        // Schermi bassi (es. laptop 1366x768 o finestre ridotte)
+        short: { raw: "(max-height: 760px)" },
+        // Telefoni molto bassi (es. iPhone SE 1ª gen.)
+        // Schermi abbastanza alti per la griglia di risposte 2x2
+        tall: { raw: "(min-height: 820px)" },
+        tiny: { raw: "(max-height: 600px) and (orientation: portrait)" },
+      },
       fontFamily: {
-        sans: ['"JetBrains"', ...defaultTheme.fontFamily.sans],
+        sans: ['"JetBrains"', ...defaultTheme.fontFamily.mono],
         serif: ['"Mondwest"', ...defaultTheme.fontFamily.serif],
       },
       colors: {
