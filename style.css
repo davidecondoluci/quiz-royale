@@ -51,14 +51,17 @@
 }
 
 .marquee-track-left {
-  animation: marquee-left 30s linear infinite;
+  animation: marquee-left 40s linear infinite;
 }
 
 .marquee-track-right {
-  animation: marquee-right 30s linear infinite;
+  animation: marquee-right 40s linear infinite;
 }
 
-.marquee-track:hover {
+/* Passando sopra (o navigando da tastiera) tutte le righe si fermano,
+   così è facile cliccare l'argomento */
+.marquee-area:hover .marquee-track,
+.marquee-area:focus-within .marquee-track {
   animation-play-state: paused;
 }
 
@@ -68,9 +71,17 @@
   }
 }
 
-@media (min-width: 1024px) {
-  .marquee-track {
-    gap: 2rem;
+
+/* Niente riquadro grigio al tap su mobile */
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Rispetta chi ha disattivato le animazioni a livello di sistema */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track-left,
+  .marquee-track-right {
+    animation-duration: 120s;
   }
 }
 

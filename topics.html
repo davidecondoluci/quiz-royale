@@ -2,14 +2,17 @@
 <html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Quiz Royale - Topics</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#9FD8E9" />
+    <meta name="description" content="Scegli l'argomento della tua sfida a Quiz Royale." />
+    <title>Quiz Royale - Argomenti</title>
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚔️</text></svg>"
     />
+    <link rel="preload" href="/fonts/JetBrainsMono-Regular.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="/style.css" />
-    <script type="module" src="./main.js" defer></script>
+    <script type="module" src="./main.js"></script>
   </head>
   <body class="bg-cyan">
     <main
@@ -18,6 +21,7 @@
       <!-- Logo -->
       <a
         href="index.html"
+        aria-label="Torna alla home"
         class="block w-full max-w-[260px] md:max-w-sm lg:max-w-lg"
       >
         <h1>
@@ -92,7 +96,7 @@
 
         <!-- Desktop: marquee infinite scroll -->
         <div
-          class="flex-col items-center justify-center hidden w-full space-y-8 cursor-pointer lg:flex whitespace-nowrap"
+          class="flex-col items-center justify-center hidden w-full space-y-8 cursor-pointer marquee-area lg:flex whitespace-nowrap"
         >
           <!-- Row 1 - scrolls right -->
           <div class="marquee-container">
@@ -106,6 +110,8 @@
               </template>
               <template x-for="(topic, index) in row1" :key="'r1b-' + index">
                 <a
+                  aria-hidden="true"
+                  tabindex="-1"
                   class="px-4 py-2 font-sans text-2xl text-black transition-colors duration-300 ease-in-out bg-white border-2 border-white hover:border-darkblue"
                   x-text="topic.label"
                   :href="'game.html?topic=' + topic.slug"
@@ -126,6 +132,8 @@
               </template>
               <template x-for="(topic, index) in row2" :key="'r2b-' + index">
                 <a
+                  aria-hidden="true"
+                  tabindex="-1"
                   class="px-4 py-2 font-sans text-2xl text-black transition-colors duration-300 ease-in-out bg-white border-2 border-white hover:border-darkblue"
                   x-text="topic.label"
                   :href="'game.html?topic=' + topic.slug"
@@ -146,6 +154,8 @@
               </template>
               <template x-for="(topic, index) in row3" :key="'r3b-' + index">
                 <a
+                  aria-hidden="true"
+                  tabindex="-1"
                   class="px-4 py-2 font-sans text-2xl text-black transition-colors duration-300 ease-in-out bg-white border-2 border-white hover:border-darkblue"
                   x-text="topic.label"
                   :href="'game.html?topic=' + topic.slug"
