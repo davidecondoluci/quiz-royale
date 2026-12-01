@@ -16,7 +16,7 @@
       <!-- Sidebar -->
       <div
         id="game-view"
-        class="flex flex-col w-full lg:w-1/2 h-2/5 md:h-1/2 lg:h-full justify-between items-center p-2 md:p-4 lg:p-16 bg-cyan bg-[url('/img/bg_game.png')] bg-bottom bg-no-repeat bg-cover"
+        class="flex flex-col w-full lg:w-1/2 h-2/5 md:h-1/2 lg:h-full justify-between items-center p-2 md:p-4 lg:p-16 bg-cyan bg-[url('/img/bg_game.webp')] bg-bottom bg-no-repeat bg-cover"
       >
         <!-- Boss -->
         <div
@@ -27,16 +27,16 @@
             class="flex flex-wrap items-center justify-center gap-1"
           >
             <template x-for="heart in bossHp">
-              <img src="/img/hp_1.png" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_1.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
             </template>
             <template x-for="heart in bossDamage">
-              <img src="/img/hp_0.png" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_0.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
             </template>
           </div>
           <img
             id="boss-img"
-            src="/img/boss.png"
-            :src="currentQuestionIndex >= 30 ? '/img/injured_boss.png' : '/img/boss.png'"
+            src="/img/boss.webp"
+            :src="currentQuestionIndex >= 30 ? '/img/injured_boss.webp' : '/img/boss.webp'"
             class="w-auto mx-auto h-2/3"
           />
         </div>
@@ -54,10 +54,10 @@
             class="flex flex-wrap items-center justify-center gap-1"
           >
             <template x-for="heart in playerHp">
-              <img src="/img/hp_1.png" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_1.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
             </template>
             <template x-for="heart in playerDamage">
-              <img src="/img/hp_0.png" class="w-4 h-4 lg:w-8 lg:h-8" />
+              <img src="/img/hp_0.webp" class="w-4 h-4 lg:w-8 lg:h-8" />
             </template>
           </div>
         </div>

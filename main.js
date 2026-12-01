@@ -241,7 +241,6 @@ Alpine.data("quiz", () => ({
   playerDamageSound: new Audio("/music/player_damage.mp3"),
   winSound: new Audio("/music/win.mp3"),
   loseSound: new Audio("/music/lose.mp3"),
-  clickSound: new Audio("/music/click.mp3"),
 
   playThemeMusic(volume = 0.1) {
     if (this.state === "game") {
